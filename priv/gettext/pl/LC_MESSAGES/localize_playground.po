@@ -145,7 +145,7 @@ msgstr "Język, pismo, terytorium"
 msgid "Script"
 msgstr "Pismo"
 
-#: lib/localize_playground_web/live/calendars_live.ex:339
+#: lib/localize_playground_web/live/calendars_live.ex:343
 #: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Territory"
@@ -196,7 +196,7 @@ msgstr "Format CLDR, np. #,##0.00;(#,##0.00)"
 msgid "CLDR pattern; quote literals with single quotes."
 msgstr "Wzorzec CLDR; literały obejmij pojedynczymi cudzysłowami."
 
-#: lib/localize_playground_web/live/calendars_live.ex:261
+#: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
@@ -218,8 +218,8 @@ msgstr "Opcje sortowania"
 msgid "Collation variant"
 msgstr "Wariant sortowania"
 
-#: lib/localize_playground_web/live/calendars_live.ex:362
-#: lib/localize_playground_web/live/calendars_live.ex:367
+#: lib/localize_playground_web/live/calendars_live.ex:366
+#: lib/localize_playground_web/live/calendars_live.ex:371
 #: lib/localize_playground_web/live/collation_live.ex:551
 #: lib/localize_playground_web/live/dates_live.ex:553
 #: lib/localize_playground_web/live/dates_live.ex:560
@@ -233,8 +233,8 @@ msgstr "Wariant sortowania"
 #: lib/localize_playground_web/live/messages_live.ex:501
 #: lib/localize_playground_web/live/messages_live.ex:506
 #: lib/localize_playground_web/live/numbers_live.ex:521
-#: lib/localize_playground_web/live/units_live.ex:459
 #: lib/localize_playground_web/live/units_live.ex:464
+#: lib/localize_playground_web/live/units_live.ex:469
 #, elixir-autogen, icu-format
 msgid "Copy"
 msgstr "Kopiuj"
@@ -292,7 +292,7 @@ msgstr "Data (RRRR-MM-DD)"
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
 #: lib/localize_playground_web/live/numbers_live.ex:367
-#: lib/localize_playground_web/live/units_live.ex:485
+#: lib/localize_playground_web/live/units_live.ex:490
 #, elixir-autogen, icu-format
 msgid "Error:"
 msgstr "Błąd:"
@@ -306,7 +306,7 @@ msgstr "Rodzina"
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
 #: lib/localize_playground_web/live/intervals_live.ex:204
-#: lib/localize_playground_web/live/units_live.ex:310
+#: lib/localize_playground_web/live/units_live.ex:315
 #, elixir-autogen, icu-format
 msgid "Format"
 msgstr "Format"
@@ -349,7 +349,7 @@ msgstr "Sformatowana liczba"
 #: lib/localize_playground_web/live/dates_live.ex:473
 #: lib/localize_playground_web/live/lists_live.ex:192
 #: lib/localize_playground_web/live/messages_live.ex:332
-#: lib/localize_playground_web/live/units_live.ex:349
+#: lib/localize_playground_web/live/units_live.ex:354
 #, elixir-autogen, icu-format
 msgid "Formatted output"
 msgstr "Sformatowane wyjście"
@@ -375,7 +375,7 @@ msgstr "Kod ISO 4217"
 msgid "Input mode"
 msgstr "Tryb wejścia"
 
-#: lib/localize_playground_web/live/calendars_live.ex:254
+#: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
@@ -385,7 +385,7 @@ msgstr "Tryb wejścia"
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
 #: lib/localize_playground_web/live/numbers_live.ex:16
-#: lib/localize_playground_web/live/units_live.ex:294
+#: lib/localize_playground_web/live/units_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Locale"
 msgstr "Ustawienia regionalne"
@@ -437,7 +437,7 @@ msgstr "Nieprawidłowe ustawienia regionalne:"
 
 #: lib/localize_playground_web/live/inputs_live.ex:233
 #: lib/localize_playground_web/live/numbers_live.ex:30
-#: lib/localize_playground_web/live/units_live.ex:305
+#: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Number"
 msgstr "Liczba"
@@ -770,13 +770,13 @@ msgstr "Wprowadź ciąg formatu CLDR"
 msgid "Exponential"
 msgstr "Wykładniczy"
 
-#: lib/localize_playground_web/live/calendars_live.ex:331
+#: lib/localize_playground_web/live/calendars_live.ex:335
 #: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "Pole"
 
-#: lib/localize_playground_web/live/calendars_live.ex:341
+#: lib/localize_playground_web/live/calendars_live.ex:345
 #: lib/localize_playground_web/views/locale_view.ex:29
 #, elixir-autogen, icu-format
 msgid "First day of week"
@@ -868,7 +868,7 @@ msgstr "Łamanie linii"
 msgid "List separator"
 msgstr "Separator listy"
 
-#: lib/localize_playground_web/live/units_live.ex:419
+#: lib/localize_playground_web/live/units_live.ex:424
 #: lib/localize_playground_web/views/locale_view.ex:36
 #, elixir-autogen, icu-format
 msgid "Measurement system"
@@ -1081,7 +1081,7 @@ msgstr "Normalizuj ciągi znaków w Unicode przed sortowaniem — true / false."
 msgid "Unit of length used in unit-aware messages."
 msgstr "Jednostka długości używana w komunikatach uwzględniających jednostki."
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #: lib/localize_playground_web/live/numbers_live.ex:606
 #: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
@@ -1474,19 +1474,19 @@ msgstr "Które klasy znaków są traktowane jako o zmiennej wadze gdy alternate 
 msgid "(none)"
 msgstr "(brak)"
 
-#: lib/localize_playground_web/live/units_live.ex:335
-#: lib/localize_playground_web/live/units_live.ex:365
-#: lib/localize_playground_web/live/units_live.ex:396
+#: lib/localize_playground_web/live/units_live.ex:340
+#: lib/localize_playground_web/live/units_live.ex:370
+#: lib/localize_playground_web/live/units_live.ex:401
 #, elixir-autogen, icu-format
 msgid "Category"
 msgstr "Kategoria"
 
-#: lib/localize_playground_web/live/units_live.ex:355
+#: lib/localize_playground_web/live/units_live.ex:360
 #, elixir-autogen, icu-format
 msgid "Display name"
 msgstr "Nazwa wyświetlana"
 
-#: lib/localize_playground_web/live/units_live.ex:433
+#: lib/localize_playground_web/live/units_live.ex:438
 #, elixir-autogen, icu-format
 msgid "Locale {$locale} → measurement system {$system}."
 msgstr "Ustawienia regionalne {$locale} → system miar {$system}."
@@ -1496,19 +1496,19 @@ msgstr "Ustawienia regionalne {$locale} → system miar {$system}."
 msgid "Metric (SI)"
 msgstr "Metryczny (SI)"
 
-#: lib/localize_playground_web/live/units_live.ex:319
-#: lib/localize_playground_web/live/units_live.ex:380
+#: lib/localize_playground_web/live/units_live.ex:324
+#: lib/localize_playground_web/live/units_live.ex:385
 #, elixir-autogen, icu-format
 msgid "Power"
 msgstr "Potęga"
 
-#: lib/localize_playground_web/live/units_live.ex:327
-#: lib/localize_playground_web/live/units_live.ex:388
+#: lib/localize_playground_web/live/units_live.ex:332
+#: lib/localize_playground_web/live/units_live.ex:393
 #, elixir-autogen, icu-format
 msgid "Prefix"
 msgstr "Przedrostek"
 
-#: lib/localize_playground_web/live/units_live.ex:410
+#: lib/localize_playground_web/live/units_live.ex:415
 #, elixir-autogen, icu-format
 msgid "Target unit"
 msgstr "Jednostka docelowa"
@@ -1523,15 +1523,15 @@ msgstr "Imperialny (UK)"
 msgid "US customary"
 msgstr "Amerykański (US)"
 
-#: lib/localize_playground_web/live/units_live.ex:292
-#: lib/localize_playground_web/live/units_live.ex:303
-#: lib/localize_playground_web/live/units_live.ex:341
-#: lib/localize_playground_web/live/units_live.ex:402
+#: lib/localize_playground_web/live/units_live.ex:297
+#: lib/localize_playground_web/live/units_live.ex:308
+#: lib/localize_playground_web/live/units_live.ex:346
+#: lib/localize_playground_web/live/units_live.ex:407
 #, elixir-autogen, icu-format
 msgid "Unit"
 msgstr "Jednostka"
 
-#: lib/localize_playground_web/live/units_live.ex:353
+#: lib/localize_playground_web/live/units_live.ex:358
 #, elixir-autogen, icu-format
 msgid "Unit name"
 msgstr "Nazwa jednostki"
@@ -1794,12 +1794,12 @@ msgstr "„A, B i C” — domyślna lista łącząca (długa szerokość)."
 msgid "\"A, B, or C\" — default disjunctive list."
 msgstr "„A, B lub C” — domyślna lista rozłączna."
 
-#: lib/localize_playground_web/live/calendars_live.ex:322
+#: lib/localize_playground_web/live/calendars_live.ex:326
 #, elixir-autogen, icu-format
 msgid "AM/PM plus CLDR's flexible day-period set: :morning1, :afternoon1, :evening1, :night1, etc. Not every locale defines every period."
 msgstr "AM/PM oraz elastyczny zestaw pór dnia z CLDR: :morning1, :afternoon1, :evening1, :night1 itd. Nie każde ustawienie regionalne definiuje każdą porę."
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Affects capitalisation + choice of variant."
 msgstr "Wpływa na wielkość liter i wybór wariantu."
@@ -1814,42 +1814,42 @@ msgstr "Wzorce list CLDR używają czterech slotów — początek, środek, koni
 msgid "CLDR provides three list families — standard (conjunctive), or (disjunctive), and unit (measurement) — each in three widths. Pick a style below to see how the join pattern changes."
 msgstr "CLDR udostępnia trzy rodziny list — standard (łączną), or (rozłączną) i unit (miarową) — każdą w trzech szerokościach. Wybierz styl poniżej, aby zobaczyć, jak zmienia się wzorzec łączenia."
 
-#: lib/localize_playground_web/live/calendars_live.ex:336
+#: lib/localize_playground_web/live/calendars_live.ex:340
 #, elixir-autogen, icu-format
 msgid "CLDR tracks per-territory week conventions: which day starts the week, how many days the first week of the year must contain, and which days are weekend."
 msgstr "CLDR rejestruje konwencje tygodniowe dla poszczególnych terytoriów: który dzień rozpoczyna tydzień, ile dni musi zawierać pierwszy tydzień roku i które dni stanowią weekend."
 
-#: lib/localize_playground_web/live/calendars_live.ex:287
+#: lib/localize_playground_web/live/calendars_live.ex:291
 #, elixir-autogen, icu-format
 msgid "Calendar system"
 msgstr "System kalendarza"
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Context"
 msgstr "Kontekst"
 
-#: lib/localize_playground_web/live/calendars_live.ex:327
+#: lib/localize_playground_web/live/calendars_live.ex:331
 #, elixir-autogen, icu-format
 msgid "Date-time field names"
 msgstr "Nazwy pól daty-godziny"
 
-#: lib/localize_playground_web/live/calendars_live.ex:306
+#: lib/localize_playground_web/live/calendars_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Day"
 msgstr "Dzień"
 
-#: lib/localize_playground_web/live/calendars_live.ex:320
+#: lib/localize_playground_web/live/calendars_live.ex:324
 #, elixir-autogen, icu-format
 msgid "Day periods"
 msgstr "Pory dnia"
 
-#: lib/localize_playground_web/live/calendars_live.ex:302
+#: lib/localize_playground_web/live/calendars_live.ex:306
 #, elixir-autogen, icu-format
 msgid "Days of week"
 msgstr "Dni tygodnia"
 
-#: lib/localize_playground_web/live/calendars_live.ex:315
+#: lib/localize_playground_web/live/calendars_live.ex:319
 #, elixir-autogen, icu-format
 msgid "Each calendar defines its own era sequence. E.g., :japanese has Meiji, Taisho, Shōwa, Heisei, Reiwa; :gregorian has BC / AD."
 msgstr "Każdy kalendarz definiuje własną sekwencję er. Na przykład :japanese ma Meiji, Taishō, Shōwa, Heisei i Reiwa; :gregorian ma p.n.e. / n.e."
@@ -1864,17 +1864,17 @@ msgstr "Każdy wiersz staje się jednym elementem listy."
 msgid "End"
 msgstr "Koniec"
 
-#: lib/localize_playground_web/live/calendars_live.ex:317
+#: lib/localize_playground_web/live/calendars_live.ex:321
 #, elixir-autogen, icu-format
 msgid "Era"
 msgstr "Era"
 
-#: lib/localize_playground_web/live/calendars_live.ex:313
+#: lib/localize_playground_web/live/calendars_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Eras"
 msgstr "Ery"
 
-#: lib/localize_playground_web/live/calendars_live.ex:304
+#: lib/localize_playground_web/live/calendars_live.ex:308
 #, elixir-autogen, icu-format
 msgid "ISO 8601 day numbers: 1 = Monday through 7 = Sunday. The first day varies by locale — see the Week info panel below."
 msgstr "Numery dni według ISO 8601: 1 = poniedziałek do 7 = niedziela. Pierwszy dzień zależy od ustawień regionalnych — zobacz panel informacji o tygodniu poniżej."
@@ -1889,17 +1889,17 @@ msgstr "Elementy (jeden na linię)"
 msgid "List style"
 msgstr "Styl listy"
 
-#: lib/localize_playground_web/live/calendars_live.ex:252
+#: lib/localize_playground_web/live/calendars_live.ex:256
 #, elixir-autogen, icu-format
 msgid "Locale & calendar"
 msgstr "Ustawienia regionalne i kalendarz"
 
-#: lib/localize_playground_web/live/calendars_live.ex:329
+#: lib/localize_playground_web/live/calendars_live.ex:333
 #, elixir-autogen, icu-format
 msgid "Localized labels for the individual fields — useful for form captions, error messages, and chrono-aware UIs."
 msgstr "Zlokalizowane etykiety poszczególnych pól — przydatne w podpisach formularzy, komunikatach o błędach i interfejsach uwzględniających czas."
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #, elixir-autogen, icu-format
 msgid "Localized name"
 msgstr "Nazwa zlokalizowana"
@@ -1909,22 +1909,22 @@ msgstr "Nazwa zlokalizowana"
 msgid "Middle"
 msgstr "Środek"
 
-#: lib/localize_playground_web/live/calendars_live.ex:343
+#: lib/localize_playground_web/live/calendars_live.ex:347
 #, elixir-autogen, icu-format
 msgid "Minimum days in first week"
 msgstr "Minimalna liczba dni w pierwszym tygodniu"
 
-#: lib/localize_playground_web/live/calendars_live.ex:299
+#: lib/localize_playground_web/live/calendars_live.ex:303
 #, elixir-autogen, icu-format
 msgid "Month"
 msgstr "Miesiąc"
 
-#: lib/localize_playground_web/live/calendars_live.ex:297
+#: lib/localize_playground_web/live/calendars_live.ex:301
 #, elixir-autogen, icu-format
 msgid "Month numbers are 1-based. Some calendars (e.g. Hebrew) have 13 months."
 msgstr "Numery miesięcy zaczynają się od 1. Niektóre kalendarze (na przykład hebrajski) mają 13 miesięcy."
 
-#: lib/localize_playground_web/live/calendars_live.ex:295
+#: lib/localize_playground_web/live/calendars_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Months"
 msgstr "Miesiące"
@@ -1944,17 +1944,17 @@ msgstr "Najwęższa forma rozłączna."
 msgid "Pattern for this locale × style"
 msgstr "Wzorzec dla tych ustawień regionalnych × stylu"
 
-#: lib/localize_playground_web/live/calendars_live.ex:324
+#: lib/localize_playground_web/live/calendars_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Period"
 msgstr "Okres"
 
-#: lib/localize_playground_web/live/calendars_live.ex:310
+#: lib/localize_playground_web/live/calendars_live.ex:314
 #, elixir-autogen, icu-format
 msgid "Quarter"
 msgstr "Kwartał"
 
-#: lib/localize_playground_web/live/calendars_live.ex:309
+#: lib/localize_playground_web/live/calendars_live.ex:313
 #, elixir-autogen, icu-format
 msgid "Quarters"
 msgstr "Kwartały"
@@ -1974,12 +1974,12 @@ msgstr "Krótsza forma interpunkcji i spójnika dla standard."
 msgid "Start"
 msgstr "Początek"
 
-#: lib/localize_playground_web/live/calendars_live.ex:269
+#: lib/localize_playground_web/live/calendars_live.ex:273
 #, elixir-autogen, icu-format
 msgid "Style / width"
 msgstr "Styl / szerokość"
 
-#: lib/localize_playground_web/live/calendars_live.ex:289
+#: lib/localize_playground_web/live/calendars_live.ex:293
 #, elixir-autogen, icu-format
 msgid "The localized display name of the calendar system itself — derived from CLDR via Localize.Calendar.display_name/3."
 msgstr "Zlokalizowana nazwa wyświetlana samego systemu kalendarzowego — pochodzi z CLDR poprzez Localize.Calendar.display_name/3."
@@ -1994,18 +1994,18 @@ msgstr "Traktuj ostatni łącznik jako środkowy (pomiń końcowy spójnik)"
 msgid "Two (special)"
 msgstr "Dwa (specjalne)"
 
-#: lib/localize_playground_web/live/calendars_live.ex:334
+#: lib/localize_playground_web/live/calendars_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Week info for the locale's territory"
 msgstr "Informacje o tygodniu dla obszaru ustawień regionalnych"
 
-#: lib/localize_playground_web/live/calendars_live.ex:347
+#: lib/localize_playground_web/live/calendars_live.ex:351
 #: lib/localize_playground_web/live/lists_live.ex:40
 #, elixir-autogen, icu-format
 msgid "Weekdays"
 msgstr "Dni powszednie"
 
-#: lib/localize_playground_web/live/calendars_live.ex:345
+#: lib/localize_playground_web/live/calendars_live.ex:349
 #, elixir-autogen, icu-format
 msgid "Weekend"
 msgstr "Weekend"
@@ -2305,22 +2305,22 @@ msgstr "Funkcje wbudowane"
 msgid "Completion"
 msgstr "Uzupełnianie"
 
-#: lib/localize_playground_web/live/units_live.ex:378
+#: lib/localize_playground_web/live/units_live.ex:383
 #, elixir-autogen, icu-format
 msgid "Convert to"
 msgstr "Przelicz na"
 
-#: lib/localize_playground_web/live/units_live.ex:418
+#: lib/localize_playground_web/live/units_live.ex:423
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for measurement system"
 msgstr "Przelicz na preferowaną jednostkę systemu miar"
 
-#: lib/localize_playground_web/live/units_live.ex:431
+#: lib/localize_playground_web/live/units_live.ex:436
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for the locale's territory"
 msgstr "Przelicz na preferowaną jednostkę terytorium ustawień regionalnych"
 
-#: lib/localize_playground_web/live/units_live.ex:312
+#: lib/localize_playground_web/live/units_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Display width — to_string/2 takes it as :format, display_name/2 as :style"
 msgstr "Szerokość wyświetlania — to_string/2 przyjmuje ją jako :format, a display_name/2 jako :style"

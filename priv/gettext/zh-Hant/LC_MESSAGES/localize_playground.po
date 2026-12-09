@@ -145,7 +145,7 @@ msgstr "語言、文字、地區"
 msgid "Script"
 msgstr "文字"
 
-#: lib/localize_playground_web/live/calendars_live.ex:339
+#: lib/localize_playground_web/live/calendars_live.ex:343
 #: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Territory"
@@ -196,7 +196,7 @@ msgstr "CLDR 格式，例如 #,##0.00;(#,##0.00)"
 msgid "CLDR pattern; quote literals with single quotes."
 msgstr "CLDR 樣式；以單引號括住字面文字。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:261
+#: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
@@ -218,8 +218,8 @@ msgstr "排序選項"
 msgid "Collation variant"
 msgstr "排序變體"
 
-#: lib/localize_playground_web/live/calendars_live.ex:362
-#: lib/localize_playground_web/live/calendars_live.ex:367
+#: lib/localize_playground_web/live/calendars_live.ex:366
+#: lib/localize_playground_web/live/calendars_live.ex:371
 #: lib/localize_playground_web/live/collation_live.ex:551
 #: lib/localize_playground_web/live/dates_live.ex:553
 #: lib/localize_playground_web/live/dates_live.ex:560
@@ -233,8 +233,8 @@ msgstr "排序變體"
 #: lib/localize_playground_web/live/messages_live.ex:501
 #: lib/localize_playground_web/live/messages_live.ex:506
 #: lib/localize_playground_web/live/numbers_live.ex:521
-#: lib/localize_playground_web/live/units_live.ex:459
 #: lib/localize_playground_web/live/units_live.ex:464
+#: lib/localize_playground_web/live/units_live.ex:469
 #, elixir-autogen, icu-format
 msgid "Copy"
 msgstr "複製"
@@ -292,7 +292,7 @@ msgstr "日期 (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
 #: lib/localize_playground_web/live/numbers_live.ex:367
-#: lib/localize_playground_web/live/units_live.ex:485
+#: lib/localize_playground_web/live/units_live.ex:490
 #, elixir-autogen, icu-format
 msgid "Error:"
 msgstr "錯誤："
@@ -306,7 +306,7 @@ msgstr "系列"
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
 #: lib/localize_playground_web/live/intervals_live.ex:204
-#: lib/localize_playground_web/live/units_live.ex:310
+#: lib/localize_playground_web/live/units_live.ex:315
 #, elixir-autogen, icu-format
 msgid "Format"
 msgstr "格式"
@@ -349,7 +349,7 @@ msgstr "格式化的數字"
 #: lib/localize_playground_web/live/dates_live.ex:473
 #: lib/localize_playground_web/live/lists_live.ex:192
 #: lib/localize_playground_web/live/messages_live.ex:332
-#: lib/localize_playground_web/live/units_live.ex:349
+#: lib/localize_playground_web/live/units_live.ex:354
 #, elixir-autogen, icu-format
 msgid "Formatted output"
 msgstr "格式化的輸出"
@@ -375,7 +375,7 @@ msgstr "ISO 4217 代碼"
 msgid "Input mode"
 msgstr "輸入模式"
 
-#: lib/localize_playground_web/live/calendars_live.ex:254
+#: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
@@ -385,7 +385,7 @@ msgstr "輸入模式"
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
 #: lib/localize_playground_web/live/numbers_live.ex:16
-#: lib/localize_playground_web/live/units_live.ex:294
+#: lib/localize_playground_web/live/units_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Locale"
 msgstr "地區設定"
@@ -437,7 +437,7 @@ msgstr "尚非有效的地區設定："
 
 #: lib/localize_playground_web/live/inputs_live.ex:233
 #: lib/localize_playground_web/live/numbers_live.ex:30
-#: lib/localize_playground_web/live/units_live.ex:305
+#: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Number"
 msgstr "數字"
@@ -770,13 +770,13 @@ msgstr "輸入 CLDR 格式字串"
 msgid "Exponential"
 msgstr "指數"
 
-#: lib/localize_playground_web/live/calendars_live.ex:331
+#: lib/localize_playground_web/live/calendars_live.ex:335
 #: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "欄位"
 
-#: lib/localize_playground_web/live/calendars_live.ex:341
+#: lib/localize_playground_web/live/calendars_live.ex:345
 #: lib/localize_playground_web/views/locale_view.ex:29
 #, elixir-autogen, icu-format
 msgid "First day of week"
@@ -868,7 +868,7 @@ msgstr "換行"
 msgid "List separator"
 msgstr "列表分隔符號"
 
-#: lib/localize_playground_web/live/units_live.ex:419
+#: lib/localize_playground_web/live/units_live.ex:424
 #: lib/localize_playground_web/views/locale_view.ex:36
 #, elixir-autogen, icu-format
 msgid "Measurement system"
@@ -1081,7 +1081,7 @@ msgstr "排序前對字串進行 Unicode 正規化 —— true / false。"
 msgid "Unit of length used in unit-aware messages."
 msgstr "在涉及單位的訊息中使用的長度單位。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #: lib/localize_playground_web/live/numbers_live.ex:606
 #: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
@@ -1474,19 +1474,19 @@ msgstr "當 alternate = shifted 時，哪些字元類別被視為可變權重。
 msgid "(none)"
 msgstr "(無)"
 
-#: lib/localize_playground_web/live/units_live.ex:335
-#: lib/localize_playground_web/live/units_live.ex:365
-#: lib/localize_playground_web/live/units_live.ex:396
+#: lib/localize_playground_web/live/units_live.ex:340
+#: lib/localize_playground_web/live/units_live.ex:370
+#: lib/localize_playground_web/live/units_live.ex:401
 #, elixir-autogen, icu-format
 msgid "Category"
 msgstr "類別"
 
-#: lib/localize_playground_web/live/units_live.ex:355
+#: lib/localize_playground_web/live/units_live.ex:360
 #, elixir-autogen, icu-format
 msgid "Display name"
 msgstr "顯示名稱"
 
-#: lib/localize_playground_web/live/units_live.ex:433
+#: lib/localize_playground_web/live/units_live.ex:438
 #, elixir-autogen, icu-format
 msgid "Locale {$locale} → measurement system {$system}."
 msgstr "地區設定 {$locale} → 度量系統 {$system}。"
@@ -1496,19 +1496,19 @@ msgstr "地區設定 {$locale} → 度量系統 {$system}。"
 msgid "Metric (SI)"
 msgstr "公制 (SI)"
 
-#: lib/localize_playground_web/live/units_live.ex:319
-#: lib/localize_playground_web/live/units_live.ex:380
+#: lib/localize_playground_web/live/units_live.ex:324
+#: lib/localize_playground_web/live/units_live.ex:385
 #, elixir-autogen, icu-format
 msgid "Power"
 msgstr "次方"
 
-#: lib/localize_playground_web/live/units_live.ex:327
-#: lib/localize_playground_web/live/units_live.ex:388
+#: lib/localize_playground_web/live/units_live.ex:332
+#: lib/localize_playground_web/live/units_live.ex:393
 #, elixir-autogen, icu-format
 msgid "Prefix"
 msgstr "前綴"
 
-#: lib/localize_playground_web/live/units_live.ex:410
+#: lib/localize_playground_web/live/units_live.ex:415
 #, elixir-autogen, icu-format
 msgid "Target unit"
 msgstr "目標單位"
@@ -1523,15 +1523,15 @@ msgstr "英制"
 msgid "US customary"
 msgstr "美制"
 
-#: lib/localize_playground_web/live/units_live.ex:292
-#: lib/localize_playground_web/live/units_live.ex:303
-#: lib/localize_playground_web/live/units_live.ex:341
-#: lib/localize_playground_web/live/units_live.ex:402
+#: lib/localize_playground_web/live/units_live.ex:297
+#: lib/localize_playground_web/live/units_live.ex:308
+#: lib/localize_playground_web/live/units_live.ex:346
+#: lib/localize_playground_web/live/units_live.ex:407
 #, elixir-autogen, icu-format
 msgid "Unit"
 msgstr "單位"
 
-#: lib/localize_playground_web/live/units_live.ex:353
+#: lib/localize_playground_web/live/units_live.ex:358
 #, elixir-autogen, icu-format
 msgid "Unit name"
 msgstr "單位名稱"
@@ -1794,12 +1794,12 @@ msgstr "「A、B 和 C」 — 預設連接列表（長寬度）。"
 msgid "\"A, B, or C\" — default disjunctive list."
 msgstr "「A、B 或 C」 — 預設分離列表。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:322
+#: lib/localize_playground_web/live/calendars_live.ex:326
 #, elixir-autogen, icu-format
 msgid "AM/PM plus CLDR's flexible day-period set: :morning1, :afternoon1, :evening1, :night1, etc. Not every locale defines every period."
 msgstr "AM/PM 以及 CLDR 靈活的一日時段集合：:morning1、:afternoon1、:evening1、:night1 等。並非每個地區設定都定義了全部時段。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Affects capitalisation + choice of variant."
 msgstr "影響大小寫形式與變體選擇。"
@@ -1814,42 +1814,42 @@ msgstr "CLDR 列表樣式使用四個槽位 — 開頭、中間、結尾，以�
 msgid "CLDR provides three list families — standard (conjunctive), or (disjunctive), and unit (measurement) — each in three widths. Pick a style below to see how the join pattern changes."
 msgstr "CLDR 提供三種清單系列 —— standard（並列）、or（選擇）與 unit（度量）—— 各有三種寬度。請在下方選擇一種樣式，即可看到連接模式如何變化。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:336
+#: lib/localize_playground_web/live/calendars_live.ex:340
 #, elixir-autogen, icu-format
 msgid "CLDR tracks per-territory week conventions: which day starts the week, how many days the first week of the year must contain, and which days are weekend."
 msgstr "CLDR 記錄各地區的週慣例：一週從星期幾開始、一年的第一週須包含多少天，以及哪些日子算週末。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:287
+#: lib/localize_playground_web/live/calendars_live.ex:291
 #, elixir-autogen, icu-format
 msgid "Calendar system"
 msgstr "曆法系統"
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Context"
 msgstr "內容"
 
-#: lib/localize_playground_web/live/calendars_live.ex:327
+#: lib/localize_playground_web/live/calendars_live.ex:331
 #, elixir-autogen, icu-format
 msgid "Date-time field names"
 msgstr "日期-時間欄位名稱"
 
-#: lib/localize_playground_web/live/calendars_live.ex:306
+#: lib/localize_playground_web/live/calendars_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Day"
 msgstr "日"
 
-#: lib/localize_playground_web/live/calendars_live.ex:320
+#: lib/localize_playground_web/live/calendars_live.ex:324
 #, elixir-autogen, icu-format
 msgid "Day periods"
 msgstr "時段"
 
-#: lib/localize_playground_web/live/calendars_live.ex:302
+#: lib/localize_playground_web/live/calendars_live.ex:306
 #, elixir-autogen, icu-format
 msgid "Days of week"
 msgstr "星期"
 
-#: lib/localize_playground_web/live/calendars_live.ex:315
+#: lib/localize_playground_web/live/calendars_live.ex:319
 #, elixir-autogen, icu-format
 msgid "Each calendar defines its own era sequence. E.g., :japanese has Meiji, Taisho, Shōwa, Heisei, Reiwa; :gregorian has BC / AD."
 msgstr "每種曆法都定義自己的紀元序列。例如 :japanese 有明治、大正、昭和、平成、令和；:gregorian 有西元前 / 西元。"
@@ -1864,17 +1864,17 @@ msgstr "每一行成為清單中的一個元素。"
 msgid "End"
 msgstr "結尾"
 
-#: lib/localize_playground_web/live/calendars_live.ex:317
+#: lib/localize_playground_web/live/calendars_live.ex:321
 #, elixir-autogen, icu-format
 msgid "Era"
 msgstr "紀元"
 
-#: lib/localize_playground_web/live/calendars_live.ex:313
+#: lib/localize_playground_web/live/calendars_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Eras"
 msgstr "紀元"
 
-#: lib/localize_playground_web/live/calendars_live.ex:304
+#: lib/localize_playground_web/live/calendars_live.ex:308
 #, elixir-autogen, icu-format
 msgid "ISO 8601 day numbers: 1 = Monday through 7 = Sunday. The first day varies by locale — see the Week info panel below."
 msgstr "ISO 8601 日期編號：1 = 星期一至 7 = 星期日。首日因地區設定而異 —— 請參閱下方的週資訊面板。"
@@ -1889,17 +1889,17 @@ msgstr "項目（每行一個）"
 msgid "List style"
 msgstr "列表樣式"
 
-#: lib/localize_playground_web/live/calendars_live.ex:252
+#: lib/localize_playground_web/live/calendars_live.ex:256
 #, elixir-autogen, icu-format
 msgid "Locale & calendar"
 msgstr "地區設定與曆法"
 
-#: lib/localize_playground_web/live/calendars_live.ex:329
+#: lib/localize_playground_web/live/calendars_live.ex:333
 #, elixir-autogen, icu-format
 msgid "Localized labels for the individual fields — useful for form captions, error messages, and chrono-aware UIs."
 msgstr "各個欄位的在地化標籤 —— 適用於表單標題、錯誤訊息與涉及時間的介面。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #, elixir-autogen, icu-format
 msgid "Localized name"
 msgstr "本地化名稱"
@@ -1909,22 +1909,22 @@ msgstr "本地化名稱"
 msgid "Middle"
 msgstr "中間"
 
-#: lib/localize_playground_web/live/calendars_live.ex:343
+#: lib/localize_playground_web/live/calendars_live.ex:347
 #, elixir-autogen, icu-format
 msgid "Minimum days in first week"
 msgstr "第一週最少天數"
 
-#: lib/localize_playground_web/live/calendars_live.ex:299
+#: lib/localize_playground_web/live/calendars_live.ex:303
 #, elixir-autogen, icu-format
 msgid "Month"
 msgstr "月"
 
-#: lib/localize_playground_web/live/calendars_live.ex:297
+#: lib/localize_playground_web/live/calendars_live.ex:301
 #, elixir-autogen, icu-format
 msgid "Month numbers are 1-based. Some calendars (e.g. Hebrew) have 13 months."
 msgstr "月份編號從 1 開始。某些曆法（例如希伯來曆）有 13 個月。"
 
-#: lib/localize_playground_web/live/calendars_live.ex:295
+#: lib/localize_playground_web/live/calendars_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Months"
 msgstr "月份"
@@ -1944,17 +1944,17 @@ msgstr "最窄的分離形式。"
 msgid "Pattern for this locale × style"
 msgstr "此地區設定 × 樣式的樣式"
 
-#: lib/localize_playground_web/live/calendars_live.ex:324
+#: lib/localize_playground_web/live/calendars_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Period"
 msgstr "時段"
 
-#: lib/localize_playground_web/live/calendars_live.ex:310
+#: lib/localize_playground_web/live/calendars_live.ex:314
 #, elixir-autogen, icu-format
 msgid "Quarter"
 msgstr "季度"
 
-#: lib/localize_playground_web/live/calendars_live.ex:309
+#: lib/localize_playground_web/live/calendars_live.ex:313
 #, elixir-autogen, icu-format
 msgid "Quarters"
 msgstr "季度"
@@ -1974,12 +1974,12 @@ msgstr "standard 的更短的標點與連接形式。"
 msgid "Start"
 msgstr "開頭"
 
-#: lib/localize_playground_web/live/calendars_live.ex:269
+#: lib/localize_playground_web/live/calendars_live.ex:273
 #, elixir-autogen, icu-format
 msgid "Style / width"
 msgstr "樣式 / 寬度"
 
-#: lib/localize_playground_web/live/calendars_live.ex:289
+#: lib/localize_playground_web/live/calendars_live.ex:293
 #, elixir-autogen, icu-format
 msgid "The localized display name of the calendar system itself — derived from CLDR via Localize.Calendar.display_name/3."
 msgstr "曆法系統本身的在地化顯示名稱 —— 透過 Localize.Calendar.display_name/3 自 CLDR 衍生。"
@@ -1994,18 +1994,18 @@ msgstr "將最後一個連接視為中間（省略最終連接詞）"
 msgid "Two (special)"
 msgstr "二（特殊）"
 
-#: lib/localize_playground_web/live/calendars_live.ex:334
+#: lib/localize_playground_web/live/calendars_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Week info for the locale's territory"
 msgstr "地區設定領域的週資訊"
 
-#: lib/localize_playground_web/live/calendars_live.ex:347
+#: lib/localize_playground_web/live/calendars_live.ex:351
 #: lib/localize_playground_web/live/lists_live.ex:40
 #, elixir-autogen, icu-format
 msgid "Weekdays"
 msgstr "平日"
 
-#: lib/localize_playground_web/live/calendars_live.ex:345
+#: lib/localize_playground_web/live/calendars_live.ex:349
 #, elixir-autogen, icu-format
 msgid "Weekend"
 msgstr "週末"
@@ -2305,22 +2305,22 @@ msgstr "內建函式"
 msgid "Completion"
 msgstr "自動完成"
 
-#: lib/localize_playground_web/live/units_live.ex:378
+#: lib/localize_playground_web/live/units_live.ex:383
 #, elixir-autogen, icu-format
 msgid "Convert to"
 msgstr "轉換為"
 
-#: lib/localize_playground_web/live/units_live.ex:418
+#: lib/localize_playground_web/live/units_live.ex:423
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for measurement system"
 msgstr "轉換為該度量系統的偏好單位"
 
-#: lib/localize_playground_web/live/units_live.ex:431
+#: lib/localize_playground_web/live/units_live.ex:436
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for the locale's territory"
 msgstr "轉換為該地區設定所屬地區的偏好單位"
 
-#: lib/localize_playground_web/live/units_live.ex:312
+#: lib/localize_playground_web/live/units_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Display width — to_string/2 takes it as :format, display_name/2 as :style"
 msgstr "顯示寬度 — to_string/2 將其視為 :format，display_name/2 則為 :style"

@@ -182,16 +182,8 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
 
     preferred_code = build_preferred_code(source_name, a.system, locale, a.format)
 
-    territory_system = territory_system_for_locale(locale)
-
-    territory_result =
-      case source_unit_struct do
-        nil ->
-          nil
-
-        unit ->
-          UnitView.convert_measurement_system(unit, territory_system, locale, a.format)
-      end
+    locale_system = Localize.Unit.measurement_system_from_locale(locale)
+    territory_result = locale_system_result(source_unit_struct, locale_system, locale, a.format)
 
     territory_code = build_territory_system_code(source_name, locale, a.format)
 
@@ -209,17 +201,30 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
     |> assign(:preferred_call_code, preferred_code)
     |> assign(:territory_result, territory_result)
     |> assign(:territory_call_code, territory_code)
-    |> assign(:territory_system, territory_system)
+    |> assign(:territory_system, system_name(locale_system))
   end
 
-  defp territory_system_for_locale(locale) do
-    case Localize.LanguageTag.canonicalize(locale) do
-      {:ok, %{territory: territory}} when not is_nil(territory) ->
-        Localize.Unit.measurement_system_for_territory(territory)
+  # The locale's measurement system comes from `-u-ms`, then the region
+  # of `-u-rg`, then the territory, which likely subtags supply for a
+  # bare language such as `en`. An invalid locale shows its error.
+  defp locale_system_result(nil, _locale_system, _locale, _format) do
+    nil
+  end
 
-      _other ->
-        :metric
-    end
+  defp locale_system_result(_unit, {:error, exception}, _locale, _format) do
+    {:error, Exception.message(exception)}
+  end
+
+  defp locale_system_result(unit, {:ok, system}, locale, format) do
+    UnitView.convert_measurement_system(unit, system, locale, format)
+  end
+
+  defp system_name({:ok, system}) do
+    system
+  end
+
+  defp system_name({:error, _exception}) do
+    nil
   end
 
   # Trailing option list for the generated snippets. Each option is
@@ -279,7 +284,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
     locale_str = to_string(locale)
     locale_opt = options_suffix(locale, format, :format)
 
-    ~s|system = Localize.Unit.measurement_system_for_territory(territory_for(#{inspect(locale_str)}))
+    ~s|{:ok, system} = Localize.Unit.measurement_system_from_locale(#{inspect(locale_str)})
 {:ok, unit} = Localize.Unit.new(value, #{inspect(source_name)})
 {:ok, converted} = Localize.Unit.convert_measurement_system(unit, system)
 Localize.Unit.to_string(converted#{locale_opt})|
@@ -429,7 +434,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
       </.section>
 
       <.section title={~t"Convert to preferred unit for the locale's territory"}>
-        <p class="lp-muted">
+        <p :if={@territory_system} class="lp-muted">
           {raw(~t"Locale #{locale = "<code>#{@locale}</code>"} → measurement system #{system = "<code>#{@territory_system}</code>"}.")}
         </p>
 

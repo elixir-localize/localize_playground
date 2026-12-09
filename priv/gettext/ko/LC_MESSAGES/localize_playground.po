@@ -145,7 +145,7 @@ msgstr "언어, 스크립트, 지역"
 msgid "Script"
 msgstr "스크립트"
 
-#: lib/localize_playground_web/live/calendars_live.ex:339
+#: lib/localize_playground_web/live/calendars_live.ex:343
 #: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Territory"
@@ -196,7 +196,7 @@ msgstr "CLDR 형식, 예: #,##0.00;(#,##0.00)"
 msgid "CLDR pattern; quote literals with single quotes."
 msgstr "CLDR 패턴; 리터럴은 작은따옴표로 감싸세요."
 
-#: lib/localize_playground_web/live/calendars_live.ex:261
+#: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
@@ -218,8 +218,8 @@ msgstr "정렬 옵션"
 msgid "Collation variant"
 msgstr "정렬 변형"
 
-#: lib/localize_playground_web/live/calendars_live.ex:362
-#: lib/localize_playground_web/live/calendars_live.ex:367
+#: lib/localize_playground_web/live/calendars_live.ex:366
+#: lib/localize_playground_web/live/calendars_live.ex:371
 #: lib/localize_playground_web/live/collation_live.ex:551
 #: lib/localize_playground_web/live/dates_live.ex:553
 #: lib/localize_playground_web/live/dates_live.ex:560
@@ -233,8 +233,8 @@ msgstr "정렬 변형"
 #: lib/localize_playground_web/live/messages_live.ex:501
 #: lib/localize_playground_web/live/messages_live.ex:506
 #: lib/localize_playground_web/live/numbers_live.ex:521
-#: lib/localize_playground_web/live/units_live.ex:459
 #: lib/localize_playground_web/live/units_live.ex:464
+#: lib/localize_playground_web/live/units_live.ex:469
 #, elixir-autogen, icu-format
 msgid "Copy"
 msgstr "복사"
@@ -292,7 +292,7 @@ msgstr "날짜 (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
 #: lib/localize_playground_web/live/numbers_live.ex:367
-#: lib/localize_playground_web/live/units_live.ex:485
+#: lib/localize_playground_web/live/units_live.ex:490
 #, elixir-autogen, icu-format
 msgid "Error:"
 msgstr "오류:"
@@ -306,7 +306,7 @@ msgstr "패밀리"
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
 #: lib/localize_playground_web/live/intervals_live.ex:204
-#: lib/localize_playground_web/live/units_live.ex:310
+#: lib/localize_playground_web/live/units_live.ex:315
 #, elixir-autogen, icu-format
 msgid "Format"
 msgstr "형식"
@@ -349,7 +349,7 @@ msgstr "형식화된 숫자"
 #: lib/localize_playground_web/live/dates_live.ex:473
 #: lib/localize_playground_web/live/lists_live.ex:192
 #: lib/localize_playground_web/live/messages_live.ex:332
-#: lib/localize_playground_web/live/units_live.ex:349
+#: lib/localize_playground_web/live/units_live.ex:354
 #, elixir-autogen, icu-format
 msgid "Formatted output"
 msgstr "형식화된 출력"
@@ -375,7 +375,7 @@ msgstr "ISO 4217 코드"
 msgid "Input mode"
 msgstr "입력 모드"
 
-#: lib/localize_playground_web/live/calendars_live.ex:254
+#: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
@@ -385,7 +385,7 @@ msgstr "입력 모드"
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
 #: lib/localize_playground_web/live/numbers_live.ex:16
-#: lib/localize_playground_web/live/units_live.ex:294
+#: lib/localize_playground_web/live/units_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Locale"
 msgstr "로케일"
@@ -437,7 +437,7 @@ msgstr "아직 유효한 로케일이 아닙니다:"
 
 #: lib/localize_playground_web/live/inputs_live.ex:233
 #: lib/localize_playground_web/live/numbers_live.ex:30
-#: lib/localize_playground_web/live/units_live.ex:305
+#: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Number"
 msgstr "숫자"
@@ -770,13 +770,13 @@ msgstr "CLDR 형식 문자열 입력"
 msgid "Exponential"
 msgstr "지수"
 
-#: lib/localize_playground_web/live/calendars_live.ex:331
+#: lib/localize_playground_web/live/calendars_live.ex:335
 #: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "필드"
 
-#: lib/localize_playground_web/live/calendars_live.ex:341
+#: lib/localize_playground_web/live/calendars_live.ex:345
 #: lib/localize_playground_web/views/locale_view.ex:29
 #, elixir-autogen, icu-format
 msgid "First day of week"
@@ -868,7 +868,7 @@ msgstr "줄 바꿈"
 msgid "List separator"
 msgstr "목록 구분자"
 
-#: lib/localize_playground_web/live/units_live.ex:419
+#: lib/localize_playground_web/live/units_live.ex:424
 #: lib/localize_playground_web/views/locale_view.ex:36
 #, elixir-autogen, icu-format
 msgid "Measurement system"
@@ -1081,7 +1081,7 @@ msgstr "정렬 전에 문자열을 유니코드 정규화 — true / false."
 msgid "Unit of length used in unit-aware messages."
 msgstr "단위를 인식하는 메시지에서 사용하는 길이 단위."
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #: lib/localize_playground_web/live/numbers_live.ex:606
 #: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
@@ -1474,19 +1474,19 @@ msgstr "alternate = shifted일 때 가변 가중치로 취급될 문자 분류."
 msgid "(none)"
 msgstr "(없음)"
 
-#: lib/localize_playground_web/live/units_live.ex:335
-#: lib/localize_playground_web/live/units_live.ex:365
-#: lib/localize_playground_web/live/units_live.ex:396
+#: lib/localize_playground_web/live/units_live.ex:340
+#: lib/localize_playground_web/live/units_live.ex:370
+#: lib/localize_playground_web/live/units_live.ex:401
 #, elixir-autogen, icu-format
 msgid "Category"
 msgstr "카테고리"
 
-#: lib/localize_playground_web/live/units_live.ex:355
+#: lib/localize_playground_web/live/units_live.ex:360
 #, elixir-autogen, icu-format
 msgid "Display name"
 msgstr "표시 이름"
 
-#: lib/localize_playground_web/live/units_live.ex:433
+#: lib/localize_playground_web/live/units_live.ex:438
 #, elixir-autogen, icu-format
 msgid "Locale {$locale} → measurement system {$system}."
 msgstr "로케일 {$locale} → 측정 시스템 {$system}."
@@ -1496,19 +1496,19 @@ msgstr "로케일 {$locale} → 측정 시스템 {$system}."
 msgid "Metric (SI)"
 msgstr "미터법 (SI)"
 
-#: lib/localize_playground_web/live/units_live.ex:319
-#: lib/localize_playground_web/live/units_live.ex:380
+#: lib/localize_playground_web/live/units_live.ex:324
+#: lib/localize_playground_web/live/units_live.ex:385
 #, elixir-autogen, icu-format
 msgid "Power"
 msgstr "거듭제곱"
 
-#: lib/localize_playground_web/live/units_live.ex:327
-#: lib/localize_playground_web/live/units_live.ex:388
+#: lib/localize_playground_web/live/units_live.ex:332
+#: lib/localize_playground_web/live/units_live.ex:393
 #, elixir-autogen, icu-format
 msgid "Prefix"
 msgstr "접두어"
 
-#: lib/localize_playground_web/live/units_live.ex:410
+#: lib/localize_playground_web/live/units_live.ex:415
 #, elixir-autogen, icu-format
 msgid "Target unit"
 msgstr "대상 단위"
@@ -1523,15 +1523,15 @@ msgstr "영국식"
 msgid "US customary"
 msgstr "미국 관습"
 
-#: lib/localize_playground_web/live/units_live.ex:292
-#: lib/localize_playground_web/live/units_live.ex:303
-#: lib/localize_playground_web/live/units_live.ex:341
-#: lib/localize_playground_web/live/units_live.ex:402
+#: lib/localize_playground_web/live/units_live.ex:297
+#: lib/localize_playground_web/live/units_live.ex:308
+#: lib/localize_playground_web/live/units_live.ex:346
+#: lib/localize_playground_web/live/units_live.ex:407
 #, elixir-autogen, icu-format
 msgid "Unit"
 msgstr "단위"
 
-#: lib/localize_playground_web/live/units_live.ex:353
+#: lib/localize_playground_web/live/units_live.ex:358
 #, elixir-autogen, icu-format
 msgid "Unit name"
 msgstr "단위 이름"
@@ -1794,12 +1794,12 @@ msgstr "\"A, B 및 C\" — 기본 연접 목록(긴 너비)."
 msgid "\"A, B, or C\" — default disjunctive list."
 msgstr "\"A, B 또는 C\" — 기본 분리 목록."
 
-#: lib/localize_playground_web/live/calendars_live.ex:322
+#: lib/localize_playground_web/live/calendars_live.ex:326
 #, elixir-autogen, icu-format
 msgid "AM/PM plus CLDR's flexible day-period set: :morning1, :afternoon1, :evening1, :night1, etc. Not every locale defines every period."
 msgstr "AM/PM과 CLDR의 유연한 하루 시간대 집합: :morning1, :afternoon1, :evening1, :night1 등. 모든 로캘이 모든 시간대를 정의하지는 않습니다."
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Affects capitalisation + choice of variant."
 msgstr "대소문자 표기와 변형 선택에 영향을 줍니다."
@@ -1814,42 +1814,42 @@ msgstr "CLDR 목록 패턴은 시작, 중간, 끝, 정확히 2개 항목 목록�
 msgid "CLDR provides three list families — standard (conjunctive), or (disjunctive), and unit (measurement) — each in three widths. Pick a style below to see how the join pattern changes."
 msgstr "CLDR은 세 가지 목록 계열 — standard(연결), or(선택), unit(측정) — 을 각각 세 가지 너비로 제공합니다. 아래에서 스타일을 선택하면 결합 패턴이 어떻게 바뀌는지 볼 수 있습니다."
 
-#: lib/localize_playground_web/live/calendars_live.ex:336
+#: lib/localize_playground_web/live/calendars_live.ex:340
 #, elixir-autogen, icu-format
 msgid "CLDR tracks per-territory week conventions: which day starts the week, how many days the first week of the year must contain, and which days are weekend."
 msgstr "CLDR은 지역별 주 규칙을 관리합니다. 주가 시작되는 요일, 그 해 첫 주에 포함되어야 하는 일수, 주말에 해당하는 요일입니다."
 
-#: lib/localize_playground_web/live/calendars_live.ex:287
+#: lib/localize_playground_web/live/calendars_live.ex:291
 #, elixir-autogen, icu-format
 msgid "Calendar system"
 msgstr "달력 체계"
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Context"
 msgstr "컨텍스트"
 
-#: lib/localize_playground_web/live/calendars_live.ex:327
+#: lib/localize_playground_web/live/calendars_live.ex:331
 #, elixir-autogen, icu-format
 msgid "Date-time field names"
 msgstr "날짜-시간 필드 이름"
 
-#: lib/localize_playground_web/live/calendars_live.ex:306
+#: lib/localize_playground_web/live/calendars_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Day"
 msgstr "일"
 
-#: lib/localize_playground_web/live/calendars_live.ex:320
+#: lib/localize_playground_web/live/calendars_live.ex:324
 #, elixir-autogen, icu-format
 msgid "Day periods"
 msgstr "하루 시간대"
 
-#: lib/localize_playground_web/live/calendars_live.ex:302
+#: lib/localize_playground_web/live/calendars_live.ex:306
 #, elixir-autogen, icu-format
 msgid "Days of week"
 msgstr "요일"
 
-#: lib/localize_playground_web/live/calendars_live.ex:315
+#: lib/localize_playground_web/live/calendars_live.ex:319
 #, elixir-autogen, icu-format
 msgid "Each calendar defines its own era sequence. E.g., :japanese has Meiji, Taisho, Shōwa, Heisei, Reiwa; :gregorian has BC / AD."
 msgstr "각 달력은 고유한 연호 순서를 정의합니다. 예를 들어 :japanese에는 메이지, 다이쇼, 쇼와, 헤이세이, 레이와가 있고 :gregorian에는 기원전 / 서기가 있습니다."
@@ -1864,17 +1864,17 @@ msgstr "각 줄이 목록의 한 요소가 됩니다."
 msgid "End"
 msgstr "끝"
 
-#: lib/localize_playground_web/live/calendars_live.ex:317
+#: lib/localize_playground_web/live/calendars_live.ex:321
 #, elixir-autogen, icu-format
 msgid "Era"
 msgstr "시대"
 
-#: lib/localize_playground_web/live/calendars_live.ex:313
+#: lib/localize_playground_web/live/calendars_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Eras"
 msgstr "시대"
 
-#: lib/localize_playground_web/live/calendars_live.ex:304
+#: lib/localize_playground_web/live/calendars_live.ex:308
 #, elixir-autogen, icu-format
 msgid "ISO 8601 day numbers: 1 = Monday through 7 = Sunday. The first day varies by locale — see the Week info panel below."
 msgstr "ISO 8601 요일 번호: 1 = 월요일부터 7 = 일요일까지. 첫 요일은 로캘에 따라 다릅니다 — 아래의 주 정보 패널을 참조하세요."
@@ -1889,17 +1889,17 @@ msgstr "항목 (한 줄에 하나)"
 msgid "List style"
 msgstr "목록 스타일"
 
-#: lib/localize_playground_web/live/calendars_live.ex:252
+#: lib/localize_playground_web/live/calendars_live.ex:256
 #, elixir-autogen, icu-format
 msgid "Locale & calendar"
 msgstr "로케일 및 달력"
 
-#: lib/localize_playground_web/live/calendars_live.ex:329
+#: lib/localize_playground_web/live/calendars_live.ex:333
 #, elixir-autogen, icu-format
 msgid "Localized labels for the individual fields — useful for form captions, error messages, and chrono-aware UIs."
 msgstr "개별 필드의 현지화된 레이블 — 양식 캡션, 오류 메시지, 시간을 다루는 UI에 유용합니다."
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #, elixir-autogen, icu-format
 msgid "Localized name"
 msgstr "지역화된 이름"
@@ -1909,22 +1909,22 @@ msgstr "지역화된 이름"
 msgid "Middle"
 msgstr "중간"
 
-#: lib/localize_playground_web/live/calendars_live.ex:343
+#: lib/localize_playground_web/live/calendars_live.ex:347
 #, elixir-autogen, icu-format
 msgid "Minimum days in first week"
 msgstr "첫 주의 최소 일수"
 
-#: lib/localize_playground_web/live/calendars_live.ex:299
+#: lib/localize_playground_web/live/calendars_live.ex:303
 #, elixir-autogen, icu-format
 msgid "Month"
 msgstr "월"
 
-#: lib/localize_playground_web/live/calendars_live.ex:297
+#: lib/localize_playground_web/live/calendars_live.ex:301
 #, elixir-autogen, icu-format
 msgid "Month numbers are 1-based. Some calendars (e.g. Hebrew) have 13 months."
 msgstr "월 번호는 1부터 시작합니다. 일부 달력(예: 히브리력)에는 13개월이 있습니다."
 
-#: lib/localize_playground_web/live/calendars_live.ex:295
+#: lib/localize_playground_web/live/calendars_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Months"
 msgstr "월"
@@ -1944,17 +1944,17 @@ msgstr "가장 좁은 분리 형식."
 msgid "Pattern for this locale × style"
 msgstr "이 로케일 × 스타일의 패턴"
 
-#: lib/localize_playground_web/live/calendars_live.ex:324
+#: lib/localize_playground_web/live/calendars_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Period"
 msgstr "시간대"
 
-#: lib/localize_playground_web/live/calendars_live.ex:310
+#: lib/localize_playground_web/live/calendars_live.ex:314
 #, elixir-autogen, icu-format
 msgid "Quarter"
 msgstr "분기"
 
-#: lib/localize_playground_web/live/calendars_live.ex:309
+#: lib/localize_playground_web/live/calendars_live.ex:313
 #, elixir-autogen, icu-format
 msgid "Quarters"
 msgstr "분기"
@@ -1974,12 +1974,12 @@ msgstr "standard의 구두점 및 접속사 축약형."
 msgid "Start"
 msgstr "시작"
 
-#: lib/localize_playground_web/live/calendars_live.ex:269
+#: lib/localize_playground_web/live/calendars_live.ex:273
 #, elixir-autogen, icu-format
 msgid "Style / width"
 msgstr "스타일 / 너비"
 
-#: lib/localize_playground_web/live/calendars_live.ex:289
+#: lib/localize_playground_web/live/calendars_live.ex:293
 #, elixir-autogen, icu-format
 msgid "The localized display name of the calendar system itself — derived from CLDR via Localize.Calendar.display_name/3."
 msgstr "달력 체계 자체의 현지화된 표시 이름 — Localize.Calendar.display_name/3을 통해 CLDR에서 파생됩니다."
@@ -1994,18 +1994,18 @@ msgstr "마지막 접합자를 중간으로 취급 (최종 접속사 생략)"
 msgid "Two (special)"
 msgstr "둘 (특수)"
 
-#: lib/localize_playground_web/live/calendars_live.ex:334
+#: lib/localize_playground_web/live/calendars_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Week info for the locale's territory"
 msgstr "로케일 지역의 주 정보"
 
-#: lib/localize_playground_web/live/calendars_live.ex:347
+#: lib/localize_playground_web/live/calendars_live.ex:351
 #: lib/localize_playground_web/live/lists_live.ex:40
 #, elixir-autogen, icu-format
 msgid "Weekdays"
 msgstr "평일"
 
-#: lib/localize_playground_web/live/calendars_live.ex:345
+#: lib/localize_playground_web/live/calendars_live.ex:349
 #, elixir-autogen, icu-format
 msgid "Weekend"
 msgstr "주말"
@@ -2305,22 +2305,22 @@ msgstr "내장 함수"
 msgid "Completion"
 msgstr "자동 완성"
 
-#: lib/localize_playground_web/live/units_live.ex:378
+#: lib/localize_playground_web/live/units_live.ex:383
 #, elixir-autogen, icu-format
 msgid "Convert to"
 msgstr "변환 대상"
 
-#: lib/localize_playground_web/live/units_live.ex:418
+#: lib/localize_playground_web/live/units_live.ex:423
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for measurement system"
 msgstr "측정 체계의 선호 단위로 변환"
 
-#: lib/localize_playground_web/live/units_live.ex:431
+#: lib/localize_playground_web/live/units_live.ex:436
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for the locale's territory"
 msgstr "로캘 지역의 선호 단위로 변환"
 
-#: lib/localize_playground_web/live/units_live.ex:312
+#: lib/localize_playground_web/live/units_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Display width — to_string/2 takes it as :format, display_name/2 as :style"
 msgstr "표시 너비 — to_string/2는 :format으로, display_name/2는 :style로 받습니다"

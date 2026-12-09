@@ -145,7 +145,7 @@ msgstr "भाषा, लिपि, क्षेत्र"
 msgid "Script"
 msgstr "लिपि"
 
-#: lib/localize_playground_web/live/calendars_live.ex:339
+#: lib/localize_playground_web/live/calendars_live.ex:343
 #: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Territory"
@@ -196,7 +196,7 @@ msgstr "CLDR प्रारूप, जैसे #,##0.00;(#,##0.00)"
 msgid "CLDR pattern; quote literals with single quotes."
 msgstr "CLDR पैटर्न; शाब्दिक मानों को एकल उद्धरणों से घेरें।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:261
+#: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
@@ -218,8 +218,8 @@ msgstr "क्रमबद्धता विकल्प"
 msgid "Collation variant"
 msgstr "क्रमबद्धता प्रकार"
 
-#: lib/localize_playground_web/live/calendars_live.ex:362
-#: lib/localize_playground_web/live/calendars_live.ex:367
+#: lib/localize_playground_web/live/calendars_live.ex:366
+#: lib/localize_playground_web/live/calendars_live.ex:371
 #: lib/localize_playground_web/live/collation_live.ex:551
 #: lib/localize_playground_web/live/dates_live.ex:553
 #: lib/localize_playground_web/live/dates_live.ex:560
@@ -233,8 +233,8 @@ msgstr "क्रमबद्धता प्रकार"
 #: lib/localize_playground_web/live/messages_live.ex:501
 #: lib/localize_playground_web/live/messages_live.ex:506
 #: lib/localize_playground_web/live/numbers_live.ex:521
-#: lib/localize_playground_web/live/units_live.ex:459
 #: lib/localize_playground_web/live/units_live.ex:464
+#: lib/localize_playground_web/live/units_live.ex:469
 #, elixir-autogen, icu-format
 msgid "Copy"
 msgstr "कॉपी करें"
@@ -292,7 +292,7 @@ msgstr "तिथि (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
 #: lib/localize_playground_web/live/numbers_live.ex:367
-#: lib/localize_playground_web/live/units_live.ex:485
+#: lib/localize_playground_web/live/units_live.ex:490
 #, elixir-autogen, icu-format
 msgid "Error:"
 msgstr "त्रुटि:"
@@ -306,7 +306,7 @@ msgstr "परिवार"
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
 #: lib/localize_playground_web/live/intervals_live.ex:204
-#: lib/localize_playground_web/live/units_live.ex:310
+#: lib/localize_playground_web/live/units_live.ex:315
 #, elixir-autogen, icu-format
 msgid "Format"
 msgstr "प्रारूप"
@@ -349,7 +349,7 @@ msgstr "स्वरूपित संख्या"
 #: lib/localize_playground_web/live/dates_live.ex:473
 #: lib/localize_playground_web/live/lists_live.ex:192
 #: lib/localize_playground_web/live/messages_live.ex:332
-#: lib/localize_playground_web/live/units_live.ex:349
+#: lib/localize_playground_web/live/units_live.ex:354
 #, elixir-autogen, icu-format
 msgid "Formatted output"
 msgstr "स्वरूपित आउटपुट"
@@ -375,7 +375,7 @@ msgstr "ISO 4217 कोड"
 msgid "Input mode"
 msgstr "इनपुट मोड"
 
-#: lib/localize_playground_web/live/calendars_live.ex:254
+#: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
@@ -385,7 +385,7 @@ msgstr "इनपुट मोड"
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
 #: lib/localize_playground_web/live/numbers_live.ex:16
-#: lib/localize_playground_web/live/units_live.ex:294
+#: lib/localize_playground_web/live/units_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Locale"
 msgstr "लोकेल"
@@ -437,7 +437,7 @@ msgstr "अभी तक मान्य लोकेल नहीं:"
 
 #: lib/localize_playground_web/live/inputs_live.ex:233
 #: lib/localize_playground_web/live/numbers_live.ex:30
-#: lib/localize_playground_web/live/units_live.ex:305
+#: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Number"
 msgstr "संख्या"
@@ -770,13 +770,13 @@ msgstr "CLDR फ़ॉर्मैट स्ट्रिंग दर्ज क�
 msgid "Exponential"
 msgstr "घातीय"
 
-#: lib/localize_playground_web/live/calendars_live.ex:331
+#: lib/localize_playground_web/live/calendars_live.ex:335
 #: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "फ़ील्ड"
 
-#: lib/localize_playground_web/live/calendars_live.ex:341
+#: lib/localize_playground_web/live/calendars_live.ex:345
 #: lib/localize_playground_web/views/locale_view.ex:29
 #, elixir-autogen, icu-format
 msgid "First day of week"
@@ -868,7 +868,7 @@ msgstr "लाइन ब्रेक"
 msgid "List separator"
 msgstr "सूची विभाजक"
 
-#: lib/localize_playground_web/live/units_live.ex:419
+#: lib/localize_playground_web/live/units_live.ex:424
 #: lib/localize_playground_web/views/locale_view.ex:36
 #, elixir-autogen, icu-format
 msgid "Measurement system"
@@ -1081,7 +1081,7 @@ msgstr "क्रमबद्ध करने से पहले स्ट्�
 msgid "Unit of length used in unit-aware messages."
 msgstr "इकाई-सजग संदेशों में प्रयुक्त लंबाई की इकाई।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #: lib/localize_playground_web/live/numbers_live.ex:606
 #: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
@@ -1474,19 +1474,19 @@ msgstr "alternate = shifted होने पर किस अक्षर वर
 msgid "(none)"
 msgstr "(कोई नहीं)"
 
-#: lib/localize_playground_web/live/units_live.ex:335
-#: lib/localize_playground_web/live/units_live.ex:365
-#: lib/localize_playground_web/live/units_live.ex:396
+#: lib/localize_playground_web/live/units_live.ex:340
+#: lib/localize_playground_web/live/units_live.ex:370
+#: lib/localize_playground_web/live/units_live.ex:401
 #, elixir-autogen, icu-format
 msgid "Category"
 msgstr "श्रेणी"
 
-#: lib/localize_playground_web/live/units_live.ex:355
+#: lib/localize_playground_web/live/units_live.ex:360
 #, elixir-autogen, icu-format
 msgid "Display name"
 msgstr "प्रदर्शन नाम"
 
-#: lib/localize_playground_web/live/units_live.ex:433
+#: lib/localize_playground_web/live/units_live.ex:438
 #, elixir-autogen, icu-format
 msgid "Locale {$locale} → measurement system {$system}."
 msgstr "लोकेल {$locale} → मापन प्रणाली {$system}."
@@ -1496,19 +1496,19 @@ msgstr "लोकेल {$locale} → मापन प्रणाली {$syste
 msgid "Metric (SI)"
 msgstr "मीट्रिक (SI)"
 
-#: lib/localize_playground_web/live/units_live.ex:319
-#: lib/localize_playground_web/live/units_live.ex:380
+#: lib/localize_playground_web/live/units_live.ex:324
+#: lib/localize_playground_web/live/units_live.ex:385
 #, elixir-autogen, icu-format
 msgid "Power"
 msgstr "घात"
 
-#: lib/localize_playground_web/live/units_live.ex:327
-#: lib/localize_playground_web/live/units_live.ex:388
+#: lib/localize_playground_web/live/units_live.ex:332
+#: lib/localize_playground_web/live/units_live.ex:393
 #, elixir-autogen, icu-format
 msgid "Prefix"
 msgstr "उपसर्ग"
 
-#: lib/localize_playground_web/live/units_live.ex:410
+#: lib/localize_playground_web/live/units_live.ex:415
 #, elixir-autogen, icu-format
 msgid "Target unit"
 msgstr "लक्ष्य इकाई"
@@ -1523,15 +1523,15 @@ msgstr "यूके इंपीरियल"
 msgid "US customary"
 msgstr "यूएस कस्टमरी"
 
-#: lib/localize_playground_web/live/units_live.ex:292
-#: lib/localize_playground_web/live/units_live.ex:303
-#: lib/localize_playground_web/live/units_live.ex:341
-#: lib/localize_playground_web/live/units_live.ex:402
+#: lib/localize_playground_web/live/units_live.ex:297
+#: lib/localize_playground_web/live/units_live.ex:308
+#: lib/localize_playground_web/live/units_live.ex:346
+#: lib/localize_playground_web/live/units_live.ex:407
 #, elixir-autogen, icu-format
 msgid "Unit"
 msgstr "इकाई"
 
-#: lib/localize_playground_web/live/units_live.ex:353
+#: lib/localize_playground_web/live/units_live.ex:358
 #, elixir-autogen, icu-format
 msgid "Unit name"
 msgstr "इकाई का नाम"
@@ -1794,12 +1794,12 @@ msgstr "\"A, B, और C\" — डिफ़ॉल्ट संयोजक स�
 msgid "\"A, B, or C\" — default disjunctive list."
 msgstr "\"A, B, या C\" — डिफ़ॉल्ट विच्छेदी सूची।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:322
+#: lib/localize_playground_web/live/calendars_live.ex:326
 #, elixir-autogen, icu-format
 msgid "AM/PM plus CLDR's flexible day-period set: :morning1, :afternoon1, :evening1, :night1, etc. Not every locale defines every period."
 msgstr "AM/PM के साथ CLDR का लचीला दिन-काल समुच्चय: :morning1, :afternoon1, :evening1, :night1 आदि। हर लोकेल हर काल को परिभाषित नहीं करता।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Affects capitalisation + choice of variant."
 msgstr "बड़े-छोटे अक्षरों और विभेद के चयन को प्रभावित करता है।"
@@ -1814,42 +1814,42 @@ msgstr "CLDR सूची पैटर्न चार स्लॉट का �
 msgid "CLDR provides three list families — standard (conjunctive), or (disjunctive), and unit (measurement) — each in three widths. Pick a style below to see how the join pattern changes."
 msgstr "CLDR तीन सूची परिवार देता है — standard (संयोजक), or (विकल्पसूचक) और unit (मापक) — प्रत्येक तीन चौड़ाइयों में। नीचे कोई शैली चुनें और देखें कि जोड़ने का पैटर्न कैसे बदलता है।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:336
+#: lib/localize_playground_web/live/calendars_live.ex:340
 #, elixir-autogen, icu-format
 msgid "CLDR tracks per-territory week conventions: which day starts the week, how many days the first week of the year must contain, and which days are weekend."
 msgstr "CLDR प्रत्येक क्षेत्र की साप्ताहिक परिपाटियाँ रखता है: सप्ताह किस दिन शुरू होता है, वर्ष के पहले सप्ताह में कितने दिन होने चाहिए और कौन-से दिन सप्ताहांत हैं।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:287
+#: lib/localize_playground_web/live/calendars_live.ex:291
 #, elixir-autogen, icu-format
 msgid "Calendar system"
 msgstr "कैलेंडर प्रणाली"
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:281
 #, elixir-autogen, icu-format
 msgid "Context"
 msgstr "संदर्भ"
 
-#: lib/localize_playground_web/live/calendars_live.ex:327
+#: lib/localize_playground_web/live/calendars_live.ex:331
 #, elixir-autogen, icu-format
 msgid "Date-time field names"
 msgstr "दिनांक-समय फ़ील्ड नाम"
 
-#: lib/localize_playground_web/live/calendars_live.ex:306
+#: lib/localize_playground_web/live/calendars_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Day"
 msgstr "दिन"
 
-#: lib/localize_playground_web/live/calendars_live.ex:320
+#: lib/localize_playground_web/live/calendars_live.ex:324
 #, elixir-autogen, icu-format
 msgid "Day periods"
 msgstr "दिन की अवधि"
 
-#: lib/localize_playground_web/live/calendars_live.ex:302
+#: lib/localize_playground_web/live/calendars_live.ex:306
 #, elixir-autogen, icu-format
 msgid "Days of week"
 msgstr "सप्ताह के दिन"
 
-#: lib/localize_playground_web/live/calendars_live.ex:315
+#: lib/localize_playground_web/live/calendars_live.ex:319
 #, elixir-autogen, icu-format
 msgid "Each calendar defines its own era sequence. E.g., :japanese has Meiji, Taisho, Shōwa, Heisei, Reiwa; :gregorian has BC / AD."
 msgstr "प्रत्येक पंचांग अपना युग-क्रम परिभाषित करता है। उदाहरण के लिए :japanese में मेइजी, ताइशो, शोवा, हेइसेइ और रेइवा हैं; :gregorian में ईसा पूर्व / ईस्वी हैं।"
@@ -1864,17 +1864,17 @@ msgstr "प्रत्येक पंक्ति सूची का एक �
 msgid "End"
 msgstr "अंत"
 
-#: lib/localize_playground_web/live/calendars_live.ex:317
+#: lib/localize_playground_web/live/calendars_live.ex:321
 #, elixir-autogen, icu-format
 msgid "Era"
 msgstr "युग"
 
-#: lib/localize_playground_web/live/calendars_live.ex:313
+#: lib/localize_playground_web/live/calendars_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Eras"
 msgstr "युग"
 
-#: lib/localize_playground_web/live/calendars_live.ex:304
+#: lib/localize_playground_web/live/calendars_live.ex:308
 #, elixir-autogen, icu-format
 msgid "ISO 8601 day numbers: 1 = Monday through 7 = Sunday. The first day varies by locale — see the Week info panel below."
 msgstr "ISO 8601 दिवस संख्याएँ: 1 = सोमवार से 7 = रविवार तक। पहला दिन लोकेल के अनुसार बदलता है — नीचे सप्ताह जानकारी पटल देखें।"
@@ -1889,17 +1889,17 @@ msgstr "आइटम (एक प्रति पंक्ति)"
 msgid "List style"
 msgstr "सूची शैली"
 
-#: lib/localize_playground_web/live/calendars_live.ex:252
+#: lib/localize_playground_web/live/calendars_live.ex:256
 #, elixir-autogen, icu-format
 msgid "Locale & calendar"
 msgstr "लोकेल और कैलेंडर"
 
-#: lib/localize_playground_web/live/calendars_live.ex:329
+#: lib/localize_playground_web/live/calendars_live.ex:333
 #, elixir-autogen, icu-format
 msgid "Localized labels for the individual fields — useful for form captions, error messages, and chrono-aware UIs."
 msgstr "अलग-अलग फ़ील्ड के स्थानीयकृत लेबल — फ़ॉर्म शीर्षकों, त्रुटि संदेशों और समय-सजग इंटरफ़ेस के लिए उपयोगी।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/calendars_live.ex:394
 #, elixir-autogen, icu-format
 msgid "Localized name"
 msgstr "स्थानीयकृत नाम"
@@ -1909,22 +1909,22 @@ msgstr "स्थानीयकृत नाम"
 msgid "Middle"
 msgstr "मध्य"
 
-#: lib/localize_playground_web/live/calendars_live.ex:343
+#: lib/localize_playground_web/live/calendars_live.ex:347
 #, elixir-autogen, icu-format
 msgid "Minimum days in first week"
 msgstr "पहले सप्ताह में न्यूनतम दिन"
 
-#: lib/localize_playground_web/live/calendars_live.ex:299
+#: lib/localize_playground_web/live/calendars_live.ex:303
 #, elixir-autogen, icu-format
 msgid "Month"
 msgstr "माह"
 
-#: lib/localize_playground_web/live/calendars_live.ex:297
+#: lib/localize_playground_web/live/calendars_live.ex:301
 #, elixir-autogen, icu-format
 msgid "Month numbers are 1-based. Some calendars (e.g. Hebrew) have 13 months."
 msgstr "महीनों की संख्या 1 से आरंभ होती है। कुछ पंचांगों (जैसे हिब्रू) में 13 महीने होते हैं।"
 
-#: lib/localize_playground_web/live/calendars_live.ex:295
+#: lib/localize_playground_web/live/calendars_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Months"
 msgstr "माह"
@@ -1944,17 +1944,17 @@ msgstr "सबसे संकरा विच्छेदी रूप।"
 msgid "Pattern for this locale × style"
 msgstr "इस लोकेल × शैली के लिए पैटर्न"
 
-#: lib/localize_playground_web/live/calendars_live.ex:324
+#: lib/localize_playground_web/live/calendars_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Period"
 msgstr "अवधि"
 
-#: lib/localize_playground_web/live/calendars_live.ex:310
+#: lib/localize_playground_web/live/calendars_live.ex:314
 #, elixir-autogen, icu-format
 msgid "Quarter"
 msgstr "तिमाही"
 
-#: lib/localize_playground_web/live/calendars_live.ex:309
+#: lib/localize_playground_web/live/calendars_live.ex:313
 #, elixir-autogen, icu-format
 msgid "Quarters"
 msgstr "तिमाहियाँ"
@@ -1974,12 +1974,12 @@ msgstr "standard का छोटा विराम चिह्न और स�
 msgid "Start"
 msgstr "प्रारंभ"
 
-#: lib/localize_playground_web/live/calendars_live.ex:269
+#: lib/localize_playground_web/live/calendars_live.ex:273
 #, elixir-autogen, icu-format
 msgid "Style / width"
 msgstr "शैली / चौड़ाई"
 
-#: lib/localize_playground_web/live/calendars_live.ex:289
+#: lib/localize_playground_web/live/calendars_live.ex:293
 #, elixir-autogen, icu-format
 msgid "The localized display name of the calendar system itself — derived from CLDR via Localize.Calendar.display_name/3."
 msgstr "स्वयं पंचांग प्रणाली का स्थानीयकृत प्रदर्शन नाम — Localize.Calendar.display_name/3 के माध्यम से CLDR से व्युत्पन्न।"
@@ -1994,18 +1994,18 @@ msgstr "अंतिम जोड़क को मध्य मानें (अ
 msgid "Two (special)"
 msgstr "दो (विशेष)"
 
-#: lib/localize_playground_web/live/calendars_live.ex:334
+#: lib/localize_playground_web/live/calendars_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Week info for the locale's territory"
 msgstr "लोकेल के क्षेत्र के लिए सप्ताह की जानकारी"
 
-#: lib/localize_playground_web/live/calendars_live.ex:347
+#: lib/localize_playground_web/live/calendars_live.ex:351
 #: lib/localize_playground_web/live/lists_live.ex:40
 #, elixir-autogen, icu-format
 msgid "Weekdays"
 msgstr "कार्यदिवस"
 
-#: lib/localize_playground_web/live/calendars_live.ex:345
+#: lib/localize_playground_web/live/calendars_live.ex:349
 #, elixir-autogen, icu-format
 msgid "Weekend"
 msgstr "सप्ताहांत"
@@ -2305,22 +2305,22 @@ msgstr "अंतर्निहित फ़ंक्शन"
 msgid "Completion"
 msgstr "स्वतः पूर्णता"
 
-#: lib/localize_playground_web/live/units_live.ex:378
+#: lib/localize_playground_web/live/units_live.ex:383
 #, elixir-autogen, icu-format
 msgid "Convert to"
 msgstr "इसमें बदलें"
 
-#: lib/localize_playground_web/live/units_live.ex:418
+#: lib/localize_playground_web/live/units_live.ex:423
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for measurement system"
 msgstr "माप प्रणाली की वरीय इकाई में बदलें"
 
-#: lib/localize_playground_web/live/units_live.ex:431
+#: lib/localize_playground_web/live/units_live.ex:436
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for the locale's territory"
 msgstr "लोकेल के क्षेत्र की वरीय इकाई में बदलें"
 
-#: lib/localize_playground_web/live/units_live.ex:312
+#: lib/localize_playground_web/live/units_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Display width — to_string/2 takes it as :format, display_name/2 as :style"
 msgstr "प्रदर्शन चौड़ाई — to_string/2 इसे :format के रूप में और display_name/2 इसे :style के रूप में लेता है"

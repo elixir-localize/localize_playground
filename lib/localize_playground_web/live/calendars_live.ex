@@ -197,21 +197,32 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     end)
   end
 
+  # The section is hidden for a locale Localize does not accept.
   defp week_info(locale) do
-    case Localize.LanguageTag.canonicalize(locale) do
-      {:ok, tag} ->
-        territory = tag.territory || :"001"
+    case locale_week_info(locale) do
+      {:ok, info} -> info
+      {:error, _exception} -> nil
+    end
+  end
 
-        %{
-          territory: territory,
-          first_day: safe_first_day(territory),
-          min_days: Localize.Calendar.min_days_for_territory(territory),
-          weekend: Localize.Calendar.weekend(territory),
-          weekdays: Localize.Calendar.weekdays(territory)
-        }
-
-      {:error, _exception} ->
-        nil
+  # The territory comes from `-u-rg` or the locale's territory, which
+  # likely subtags supply for a bare language such as `en`. The first day
+  # and minimum days also honour `-u-fw` and `-u-ca-iso8601`.
+  defp locale_week_info(locale) do
+    with {:ok, language_tag} <- Localize.validate_locale(locale),
+         {:ok, territory} <- Localize.Territory.territory_from_locale(language_tag),
+         {:ok, first_day} <- Localize.Calendar.first_day_for_locale(language_tag),
+         {:ok, min_days} <- Localize.Calendar.min_days_for_locale(language_tag),
+         {:ok, weekend} <- Localize.Calendar.weekend(territory),
+         {:ok, weekdays} <- Localize.Calendar.weekdays(territory) do
+      {:ok,
+       %{
+         territory: territory,
+         first_day: first_day,
+         min_days: min_days,
+         weekend: weekend,
+         weekdays: weekdays
+       }}
     end
   end
 
@@ -237,13 +248,6 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     do: opts ++ [{key, inspect(value)}]
 
   defp maybe_add(opts, key, value, _default), do: opts ++ [{key, inspect(value)}]
-
-  defp safe_first_day(territory) do
-    case Localize.Calendar.first_day_for_territory(territory) do
-      n when is_integer(n) -> n
-      _ -> nil
-    end
-  end
 
   @impl true
   def render(assigns) do
