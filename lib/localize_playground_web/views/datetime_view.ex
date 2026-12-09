@@ -15,6 +15,26 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
   @interval_formats [:short, :medium, :long, :full]
   @interval_fields [:date, :month, :month_and_day, :year_and_month]
 
+  @calendar_options [
+    {Calendar.ISO, "Gregorian"},
+    {Calendrical.Buddhist, "Buddhist"},
+    {Calendrical.Chinese, "Chinese"},
+    {Calendrical.Coptic, "Coptic"},
+    {Calendrical.Korean, "Dangi"},
+    {Calendrical.Ethiopic, "Ethiopic"},
+    {Calendrical.Ethiopic.AmeteAlem, "Ethiopic Amete Alem"},
+    {Calendrical.Hebrew, "Hebrew"},
+    {Calendrical.Indian, "Indian National"},
+    {Calendrical.Islamic.Observational, "Hijri"},
+    {Calendrical.Islamic.Civil, "Hijri (civil)"},
+    {Calendrical.Islamic.Tbla, "Hijri (tabular, astronomical)"},
+    {Calendrical.Islamic.Rgsa, "Hijri (Saudi Arabia, sighting)"},
+    {Calendrical.Islamic.UmmAlQura, "Hijri (Umm al-Qura)"},
+    {Calendrical.Japanese, "Japanese"},
+    {Calendrical.Persian, "Persian"},
+    {Calendrical.Roc, "Minguo (ROC)"}
+  ]
+
   @doc "Four standard style atoms — ordered from compact to verbose."
   def standard_styles, do: @standard_styles
 
@@ -27,41 +47,79 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
   @doc "Interval `:fields` atoms — which date fields appear."
   def interval_fields, do: @interval_fields
 
-  @doc "CLDR calendar atoms Localize will happily format through."
-  def calendar_options do
-    [
-      {:gregorian, "Gregorian"},
-      {:buddhist, "Buddhist"},
-      {:chinese, "Chinese"},
-      {:coptic, "Coptic"},
-      {:dangi, "Dangi"},
-      {:ethiopic, "Ethiopic"},
-      {:ethiopic_amete_alem, "Ethiopic Amete Alem"},
-      {:hebrew, "Hebrew"},
-      {:indian, "Indian National"},
-      {:islamic, "Hijri"},
-      {:islamic_civil, "Hijri (civil)"},
-      {:islamic_tbla, "Hijri (tabular, astronomical)"},
-      {:islamic_umalqura, "Hijri (Umm al-Qura)"},
-      {:japanese, "Japanese"},
-      {:persian, "Persian"},
-      {:roc, "Minguo (ROC)"}
-    ]
+  @doc """
+  The calendars the Dates & Times and Calendars tabs offer, as
+  `{calendar_module, label}` pairs. A calendar is always a module;
+  the CLDR calendar type that names its months and days is derived
+  from the module with `cldr_calendar_type/1`.
+  """
+  @spec calendar_options() :: [{module(), String.t()}]
+  def calendar_options, do: @calendar_options
+
+  @doc """
+  Resolves a calendar picked in a form, the `inspect/1` form of one of
+  the modules in `calendar_options/0`, to that module. Never creates an
+  atom.
+
+  Returns `{:ok, calendar_module}`, or `:error` for anything else.
+  """
+  @spec calendar_from_param(String.t()) :: {:ok, module()} | :error
+  def calendar_from_param(value) when is_binary(value) do
+    case Enum.find(@calendar_options, fn {calendar, _label} -> inspect(calendar) == value end) do
+      {calendar, _label} -> {:ok, calendar}
+      nil -> :error
+    end
+  end
+
+  def calendar_from_param(_value) do
+    :error
   end
 
   @doc """
-  Returns the Elixir calendar module to convert a date into before
-  formatting, when the user has selected a non-Gregorian CLDR calendar.
-  Returns `nil` when no conversion is needed.
+  Returns the CLDR calendar type of a calendar module, the key CLDR's
+  calendar data is looked up by: `:gregorian` for `Calendar.ISO`.
   """
-  @spec calendar_module(atom()) :: module() | nil
-  def calendar_module(:gregorian), do: nil
-  def calendar_module(:coptic), do: Calendrical.Coptic
-  def calendar_module(:ethiopic), do: Calendrical.Ethiopic
-  def calendar_module(:ethiopic_amete_alem), do: Calendrical.Ethiopic.AmeteAlem
-  def calendar_module(:japanese), do: Calendrical.Japanese
-  def calendar_module(:roc), do: Calendrical.Roc
-  def calendar_module(_), do: nil
+  @spec cldr_calendar_type(module()) :: atom()
+  def cldr_calendar_type(Calendar.ISO) do
+    :gregorian
+  end
+
+  def cldr_calendar_type(calendar) do
+    calendar.cldr_calendar_type()
+  end
+
+  @doc """
+  Converts a date, naive date-time or date-time into a calendar
+  module, so it formats in that calendar. A `Time` has no calendar
+  fields and is returned unchanged.
+
+  Returns `{:ok, converted}` or `{:error, message}`.
+  """
+  @spec convert_calendar(Date.t() | NaiveDateTime.t() | DateTime.t() | Time.t(), module()) ::
+          {:ok, Date.t() | NaiveDateTime.t() | DateTime.t() | Time.t()} | {:error, String.t()}
+  def convert_calendar(%Date{} = date, calendar) do
+    converted(Date.convert(date, calendar), calendar)
+  end
+
+  def convert_calendar(%NaiveDateTime{} = datetime, calendar) do
+    converted(NaiveDateTime.convert(datetime, calendar), calendar)
+  end
+
+  def convert_calendar(%DateTime{} = datetime, calendar) do
+    converted(DateTime.convert(datetime, calendar), calendar)
+  end
+
+  def convert_calendar(%Time{} = time, _calendar) do
+    {:ok, time}
+  end
+
+  defp converted({:ok, value}, _calendar) do
+    {:ok, value}
+  end
+
+  defp converted({:error, _reason}, calendar) do
+    {:error, "Cannot convert to #{inspect(calendar)}"}
+  end
 
   @doc """
   Returns the list of available CLDR skeleton atoms for a locale and
@@ -141,15 +199,11 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
 
   @doc """
   Runs Localize.Date.to_string with the given options, returning
-  `{:ok, string}` or `{:error, message}`. Accepts a converted calendar
-  by passing the Elixir calendar module via `:convert_to`.
+  `{:ok, string}` or `{:error, message}`. The date formats in its own
+  calendar; convert it first with `convert_calendar/2`.
   """
   def format_date(%Date{} = date, options) do
-    safe(fn ->
-      date = maybe_convert_date(date, options[:convert_to])
-      clean = Keyword.delete(options, :convert_to)
-      Localize.Date.to_string(date, clean)
-    end)
+    safe(fn -> Localize.Date.to_string(date, options) end)
   end
 
   def format_time(%Time{} = time, options) do
@@ -157,18 +211,11 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
   end
 
   def format_datetime(%NaiveDateTime{} = datetime, options) do
-    safe(fn ->
-      datetime = maybe_convert_datetime(datetime, options[:convert_to])
-      clean = Keyword.delete(options, :convert_to)
-      Localize.DateTime.to_string(datetime, clean)
-    end)
+    safe(fn -> Localize.DateTime.to_string(datetime, options) end)
   end
 
   def format_datetime(%DateTime{} = datetime, options) do
-    safe(fn ->
-      clean = Keyword.delete(options, :convert_to)
-      Localize.DateTime.to_string(datetime, clean)
-    end)
+    safe(fn -> Localize.DateTime.to_string(datetime, options) end)
   end
 
   def format_interval(from, to, options) do
@@ -194,24 +241,6 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
 
   @doc "Construct a Localize.Duration from two date-likes."
   def duration_between(from, to), do: Localize.Duration.new(from, to)
-
-  defp maybe_convert_date(date, nil), do: date
-
-  defp maybe_convert_date(date, target) do
-    case Date.convert(date, target) do
-      {:ok, converted} -> converted
-      _ -> date
-    end
-  end
-
-  defp maybe_convert_datetime(datetime, nil), do: datetime
-
-  defp maybe_convert_datetime(datetime, target) do
-    case NaiveDateTime.convert(datetime, target) do
-      {:ok, converted} -> converted
-      _ -> datetime
-    end
-  end
 
   defp normalize_result({:ok, string}), do: {:ok, string}
 

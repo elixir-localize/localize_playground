@@ -12,8 +12,6 @@ config :localize_playground, LocalizePlaygroundWeb.Endpoint,
 
 config :phoenix, :json_library, JSON
 
-config :gettext, :plural_forms, LocalizePlaygroundWeb.GettextPlural
-
 # Use the `tz` library as the Elixir time zone database so DateTimes can be
 # shifted between IANA zones (e.g., DateTime.shift_zone(dt, "Asia/Tokyo")).
 config :elixir, :time_zone_database, Tz.TimeZoneDatabase

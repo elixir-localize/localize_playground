@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "phoenix",
-      "runtimeExecutable": "mix",
-      "runtimeArgs": ["phx.server"],
+      "runtimeExecutable": "/opt/homebrew/bin/mise",
+      "runtimeArgs": ["exec", "--", "mix", "phx.server"],
       "port": 5001
     }
   ]

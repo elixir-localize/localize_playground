@@ -9,7 +9,7 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
 
   use LocalizePlaygroundWeb, :live_view
 
-  alias LocalizePlaygroundWeb.NumberView
+  alias LocalizePlaygroundWeb.{DateTimeView, NumberView}
 
   @styles [
     {:wide, gettext_noop("wide — e.g. \"January\"")},
@@ -37,8 +37,8 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
       |> assign(:locale, locale)
       |> assign(:current_locale, locale)
       |> assign(:locale_options, NumberView.locale_options())
-      |> assign(:calendar, :gregorian)
-      |> assign(:calendars, Localize.Calendar.known_calendars() |> Enum.sort())
+      |> assign(:calendar, Calendar.ISO)
+      |> assign(:calendars, DateTimeView.calendar_options())
       |> assign(:style, :wide)
       |> assign(:styles, @styles)
       |> assign(:context, :format)
@@ -53,7 +53,8 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     socket =
       socket
       |> maybe_assign(params, "locale", :locale)
-      |> apply_atoms(params, ["calendar", "style", "context"])
+      |> apply_atoms(params, ["style", "context"])
+      |> apply_calendar_param(params)
       |> assign(
         :current_locale,
         if(params["locale"] in [nil, ""],
@@ -92,6 +93,17 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     end)
   end
 
+  defp apply_calendar_param(socket, %{"calendar" => value}) do
+    case DateTimeView.calendar_from_param(value) do
+      {:ok, calendar} -> assign(socket, :calendar, calendar)
+      :error -> socket
+    end
+  end
+
+  defp apply_calendar_param(socket, _params) do
+    socket
+  end
+
   defp refresh(socket) do
     a = socket.assigns
     locale = a.locale
@@ -100,7 +112,7 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     context = a.context
 
     socket
-    |> assign(:calendar_name, lookup(:calendar, calendar, locale, style, context, calendar))
+    |> assign(:calendar_name, calendar_name(calendar, locale, style, context))
     |> assign(:calendar_call_code, build_calendar_call_code(calendar, locale, style, context))
     |> assign(:months, fetch_range(1..13, :month, locale, style, context, calendar))
     |> assign(:days, fetch_range(1..7, :day_of_week, locale, style, context, calendar))
@@ -115,6 +127,18 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     options = [locale: locale, style: style, context: context, calendar: calendar]
 
     case Localize.Calendar.display_name(type, value, options) do
+      {:ok, name} -> name
+      _ -> "—"
+    end
+  end
+
+  # The name of the calendar system is CLDR data keyed by the calendar's
+  # CLDR type, so the type is derived from the module here.
+  defp calendar_name(calendar, locale, style, context) do
+    calendar_type = DateTimeView.cldr_calendar_type(calendar)
+    options = [locale: locale, style: style, context: context]
+
+    case Localize.Calendar.display_name(:calendar, calendar_type, options) do
       {:ok, name} -> name
       _ -> "—"
     end
@@ -212,7 +236,6 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
       [locale: inspect(to_string(locale))]
       |> maybe_add(:style, style, :wide)
       |> maybe_add(:context, context, :format)
-      |> maybe_add(:calendar, calendar, :gregorian)
 
     options_str =
       case opts do
@@ -220,7 +243,8 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
         list -> ", " <> Enum.map_join(list, ", ", fn {k, v} -> "#{k}: #{v}" end)
       end
 
-    "Localize.Calendar.display_name(:calendar, #{inspect(calendar)}#{options_str})"
+    calendar_type = DateTimeView.cldr_calendar_type(calendar)
+    "Localize.Calendar.display_name(:calendar, #{inspect(calendar_type)}#{options_str})"
   end
 
   defp maybe_add(opts, _key, value, value), do: opts
@@ -250,9 +274,11 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
             </datalist>
           </.field>
 
-          <.field label={gettext("Calendar")} for="calendar" hint={gettext("Try :japanese, :hebrew, :islamic, :buddhist, :ethiopic…")}>
+          <.field label={gettext("Calendar")} for="calendar">
             <select id="calendar" name="calendar">
-              <option :for={c <- @calendars} value={c} selected={@calendar == c}>{c}</option>
+              <option :for={{c, label} <- @calendars} value={inspect(c)} selected={@calendar == c}>
+                {label} ({inspect(c)})
+              </option>
             </select>
           </.field>
 

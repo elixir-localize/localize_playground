@@ -26,19 +26,20 @@ defmodule LocalizePlayground.MixProject do
 
   defp deps do
     [
-      {:localize_web, "~> 1.0-rc"},
-      {:calendrical, "~> 1.0-rc"},
+      {:localize, "~> 1.12"},
+      {:localize_web, "~> 1.7"},
+      {:calendrical, "~> 2.6"},
       {:mf2_wasm_editor, "~> 0.2"},
       {:phoenix, "~> 1.8"},
-      {:phoenix_html, "~> 4.1"},
-      {:phoenix_live_view, "~> 1.0"},
+      {:phoenix_html, "~> 4.4"},
+      {:phoenix_live_view, "~> 1.2"},
       {:tz, "~> 0.28"},
-      {:bandit, "~> 1.5"},
-      {:gettext, "~> 1.0"},
+      {:bandit, "~> 1.15"},
+      {:gettext, "~> 1.1"},
       {:makeup, "~> 1.2"},
       {:makeup_elixir, "~> 1.0"},
-      {:esbuild, "~> 0.8", runtime: Mix.env() == :dev},
-      {:phoenix_live_reload, "~> 1.5", only: :dev},
+      {:esbuild, "~> 0.10", runtime: Mix.env() == :dev},
+      {:phoenix_live_reload, "~> 1.7", only: :dev},
       {:plug_crypto, "~> 2.2", [env: :prod, hex: "plug_crypto", repo: "hexpm", optional: false]}
     ]
   end

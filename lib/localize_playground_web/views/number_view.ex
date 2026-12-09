@@ -185,7 +185,7 @@ defmodule LocalizePlaygroundWeb.NumberView do
 
   defp canonical_locale_id(locale) do
     case Localize.validate_locale(locale) do
-      {:ok, %Localize.LanguageTag{cldr_locale_id: id}} when not is_nil(id) -> id
+      {:ok, %Localize.LanguageTag{matched_locale_id: id}} when not is_nil(id) -> id
       _ -> locale
     end
   end

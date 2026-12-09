@@ -107,7 +107,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
       |> assign(:style, :medium)
       |> assign(:skeleton, "yMMMd")
       |> assign(:pattern, "yyyy-MM-dd HH:mm")
-      |> assign(:calendar, :gregorian)
+      |> assign(:calendar, Calendar.ISO)
       |> assign(:prefer, :unicode)
       |> assign(:hour_cycle, :auto)
       |> assign(:hour_cycles, @hour_cycles)
@@ -145,17 +145,20 @@ defmodule LocalizePlaygroundWeb.DatesLive do
         "family",
         "format_kind",
         "style",
-        "calendar",
         "prefer",
         "hour_cycle"
       ])
+      |> apply_calendar_param(params)
 
     socket =
       if socket.assigns.locale != previous_locale or socket.assigns.calendar != previous_calendar do
         assign(
           socket,
           :skeletons,
-          DateTimeView.available_skeletons(socket.assigns.locale, socket.assigns.calendar)
+          DateTimeView.available_skeletons(
+            socket.assigns.locale,
+            DateTimeView.cldr_calendar_type(socket.assigns.calendar)
+          )
         )
       else
         socket
@@ -197,12 +200,24 @@ defmodule LocalizePlaygroundWeb.DatesLive do
     end)
   end
 
+  defp apply_calendar_param(socket, %{"calendar" => value}) do
+    case DateTimeView.calendar_from_param(value) do
+      {:ok, calendar} -> assign(socket, :calendar, calendar)
+      :error -> socket
+    end
+  end
+
+  defp apply_calendar_param(socket, _params) do
+    socket
+  end
+
   defp compute(socket) do
     locale = if socket.assigns.locale == "", do: "en", else: socket.assigns.locale
     {options, format_display} = build_options(socket.assigns, locale)
 
     {input, parse_error} = parse_input(socket.assigns)
     {input, parse_error} = maybe_shift_zone(input, socket.assigns, parse_error)
+    {input, parse_error} = convert_calendar(input, socket.assigns.calendar, parse_error)
 
     {result, skeleton_info} =
       cond do
@@ -218,7 +233,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
                 DateTimeView.resolve_skeleton(
                   skeleton_atom(socket.assigns.skeleton),
                   locale,
-                  socket.assigns.calendar
+                  DateTimeView.cldr_calendar_type(socket.assigns.calendar)
                 )
               rescue
                 _ -> nil
@@ -250,12 +265,6 @@ defmodule LocalizePlaygroundWeb.DatesLive do
         :pattern -> [format: assigns.pattern]
       end
 
-    convert =
-      case DateTimeView.calendar_module(assigns.calendar) do
-        nil -> []
-        mod -> [convert_to: mod]
-      end
-
     format_display =
       case assigns.format_kind do
         :style -> {:atom, assigns.style}
@@ -263,7 +272,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
         :pattern -> {:string, assigns.pattern}
       end
 
-    {base ++ format_kv ++ convert, format_display}
+    {base ++ format_kv, format_display}
   end
 
   # Append a `-u-hc-<cycle>` extension to the locale string when the user
@@ -361,10 +370,28 @@ defmodule LocalizePlaygroundWeb.DatesLive do
 
   defp maybe_shift_zone(input, _assigns, _error), do: {input, nil}
 
+  # The input is converted into the picked calendar module before it is
+  # formatted, so it formats in that calendar and the call code shows the
+  # converted value.
+  defp convert_calendar(input, _calendar, error) when not is_nil(error) do
+    {input, error}
+  end
+
+  defp convert_calendar(nil, _calendar, error) do
+    {nil, error}
+  end
+
+  defp convert_calendar(input, calendar, nil) do
+    case DateTimeView.convert_calendar(input, calendar) do
+      {:ok, converted} -> {converted, nil}
+      {:error, message} -> {input, message}
+    end
+  end
+
   defp do_format(:date, %Date{} = d, options), do: DateTimeView.format_date(d, options)
 
   defp do_format(:time, %Time{} = t, options),
-    do: DateTimeView.format_time(t, Keyword.delete(options, :convert_to))
+    do: DateTimeView.format_time(t, options)
 
   defp do_format(:datetime, %NaiveDateTime{} = dt, options),
     do: DateTimeView.format_datetime(dt, options)
@@ -397,7 +424,6 @@ defmodule LocalizePlaygroundWeb.DatesLive do
       |> add_if_nondefault(:locale, assigns.locale, "en")
       |> add_format(format_display)
       |> add_if_nondefault(:prefer, assigns.prefer, :unicode)
-      |> add_if_nondefault(:calendar, assigns.calendar, :gregorian)
 
     kvs |> Enum.reverse() |> Enum.map_join(", ", fn {k, v} -> "#{k}: #{v}" end)
   end
@@ -430,7 +456,11 @@ defmodule LocalizePlaygroundWeb.DatesLive do
 
           <.field label={gettext("Calendar")} hint={gettext("Which CLDR calendar to format in.")}>
             <select name="calendar">
-              <option :for={{value, label} <- @calendar_options} value={value} selected={@calendar == value}>
+              <option
+                :for={{value, label} <- @calendar_options}
+                value={inspect(value)}
+                selected={@calendar == value}
+              >
                 {label}
               </option>
             </select>
