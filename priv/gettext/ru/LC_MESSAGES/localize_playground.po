@@ -11,162 +11,162 @@ msgstr ""
 "Language: ru\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100 != 11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10||n%100>=20) ? 1 : 2);\n"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:38
+#: lib/localize_playground_web/components/layouts/app.html.heex:46
 #, elixir-autogen, icu-format
 msgid "Calendars"
 msgstr "Календари"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:40
-#: lib/localize_playground_web/views/locale_view.ex:53
+#: lib/localize_playground_web/components/layouts/app.html.heex:48
+#: lib/localize_playground_web/views/locale_view.ex:55
 #, elixir-autogen, icu-format
 msgid "Collation"
 msgstr "Сортировка"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:33
+#: lib/localize_playground_web/components/layouts/app.html.heex:41
 #, elixir-autogen, icu-format
 msgid "Dates & Times"
 msgstr "Дата и время"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:35
+#: lib/localize_playground_web/components/layouts/app.html.heex:43
 #, elixir-autogen, icu-format
 msgid "Durations"
 msgstr "Длительности"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:47
+#: lib/localize_playground_web/components/layouts/app.html.heex:55
 #, elixir-autogen, icu-format
 msgid "Explore CLDR via {$link}."
 msgstr "Исследуйте CLDR через {$link}."
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:34
+#: lib/localize_playground_web/components/layouts/app.html.heex:42
 #, elixir-autogen, icu-format
 msgid "Intervals"
 msgstr "Интервалы"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:39
+#: lib/localize_playground_web/components/layouts/app.html.heex:47
 #, elixir-autogen, icu-format
 msgid "Lists"
 msgstr "Списки"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:31
+#: lib/localize_playground_web/components/layouts/app.html.heex:38
 #, elixir-autogen, icu-format
 msgid "Locales"
 msgstr "Локали"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:4
+#: lib/localize_playground_web/components/layouts/app.html.heex:5
 #, elixir-autogen, icu-format
 msgid "Localize"
 msgstr "Localize"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:5
+#: lib/localize_playground_web/components/layouts/app.html.heex:8
 #, elixir-autogen, icu-format
 msgid "Localize Playground"
 msgstr "Localize Playground"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:37
+#: lib/localize_playground_web/components/layouts/app.html.heex:45
 #, elixir-autogen, icu-format
 msgid "Messages"
 msgstr "Сообщения"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:32
+#: lib/localize_playground_web/components/layouts/app.html.heex:39
 #, elixir-autogen, icu-format
 msgid "Numbers"
 msgstr "Числа"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:36
+#: lib/localize_playground_web/components/layouts/app.html.heex:44
 #, elixir-autogen, icu-format
 msgid "Units"
 msgstr "Единицы"
 
-#: lib/localize_playground_web/live/locales_live.ex:214
-#: lib/localize_playground_web/live/locales_live.ex:226
+#: lib/localize_playground_web/live/locales_live.ex:210
+#: lib/localize_playground_web/live/locales_live.ex:222
 #, elixir-autogen, icu-format
 msgid "(unspecified)"
 msgstr "(не указано)"
 
-#: lib/localize_playground_web/live/locales_live.ex:218
+#: lib/localize_playground_web/live/locales_live.ex:214
 #, elixir-autogen, icu-format
 msgid "All scripts"
 msgstr "Все письменности"
 
-#: lib/localize_playground_web/live/locales_live.ex:230
+#: lib/localize_playground_web/live/locales_live.ex:226
 #, elixir-autogen, icu-format
 msgid "All territories"
 msgstr "Все территории"
 
-#: lib/localize_playground_web/live/locales_live.ex:212
+#: lib/localize_playground_web/live/locales_live.ex:208
 #, elixir-autogen, icu-format
 msgid "Any ISO-15924 script"
 msgstr "Любая письменность ISO-15924"
 
-#: lib/localize_playground_web/live/locales_live.ex:224
+#: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Any ISO-3166 territory"
 msgstr "Любая территория ISO-3166"
 
-#: lib/localize_playground_web/live/locales_live.ex:238
+#: lib/localize_playground_web/live/locales_live.ex:234
 #, elixir-autogen, icu-format
 msgid "Canonical locale"
 msgstr "Каноническая локаль"
 
-#: lib/localize_playground_web/live/locales_live.ex:269
+#: lib/localize_playground_web/live/locales_live.ex:265
 #, elixir-autogen, icu-format
 msgid "Collation-specific knobs that tune string sorting. These share the {$namespace} namespace with the fields above."
 msgstr "Специфические параметры сортировки для настройки упорядочивания строк. Они делят пространство имен {$namespace} с полями выше."
 
-#: lib/localize_playground_web/live/locales_live.ex:257
+#: lib/localize_playground_web/live/locales_live.ex:253
 #, elixir-autogen, icu-format
 msgid "Each extension adds a {$segment} segment to the locale. Leave a field blank to omit it."
 msgstr "Каждое расширение добавляет сегмент {$segment} в локаль. Оставьте поле пустым, чтобы его пропустить."
 
-#: lib/localize_playground_web/live/locales_live.ex:215
-#: lib/localize_playground_web/live/locales_live.ex:227
+#: lib/localize_playground_web/live/locales_live.ex:211
+#: lib/localize_playground_web/live/locales_live.ex:223
 #, elixir-autogen, icu-format
 msgid "For this language"
 msgstr "Для этого языка"
 
-#: lib/localize_playground_web/live/locales_live.ex:212
-#: lib/localize_playground_web/live/locales_live.ex:224
+#: lib/localize_playground_web/live/locales_live.ex:208
+#: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Known for this language"
 msgstr "Известные для этого языка"
 
-#: lib/localize_playground_web/live/locales_live.ex:198
+#: lib/localize_playground_web/live/locales_live.ex:194
 #, elixir-autogen, icu-format
 msgid "Language"
 msgstr "Язык"
 
-#: lib/localize_playground_web/live/locales_live.ex:196
+#: lib/localize_playground_web/live/locales_live.ex:192
 #, elixir-autogen, icu-format
 msgid "Language, script, territory"
 msgstr "Язык, письменность, территория"
 
-#: lib/localize_playground_web/live/locales_live.ex:212
+#: lib/localize_playground_web/live/locales_live.ex:208
 #, elixir-autogen, icu-format
 msgid "Script"
 msgstr "Письменность"
 
-#: lib/localize_playground_web/live/calendars_live.ex:329
-#: lib/localize_playground_web/live/locales_live.ex:224
+#: lib/localize_playground_web/live/calendars_live.ex:339
+#: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Territory"
 msgstr "Территория"
 
-#: lib/localize_playground_web/live/locales_live.ex:267
+#: lib/localize_playground_web/live/locales_live.ex:263
 #, elixir-autogen, icu-format
 msgid "Unicode -u collation extensions"
 msgstr "Расширения сортировки Unicode -u"
 
-#: lib/localize_playground_web/live/locales_live.ex:255
+#: lib/localize_playground_web/live/locales_live.ex:251
 #, elixir-autogen, icu-format
 msgid "Unicode -u extensions"
 msgstr "Расширения Unicode -u"
 
-#: lib/localize_playground_web/live/locales_live.ex:240
+#: lib/localize_playground_web/live/locales_live.ex:236
 #, elixir-autogen, icu-format
 msgid "You entered {$raw}; it canonicalized to {$canonical}."
 msgstr "Вы ввели {$raw}; оно преобразовано в {$canonical}."
 
-#: lib/localize_playground_web/live/locales_live.ex:198
+#: lib/localize_playground_web/live/locales_live.ex:194
 #, elixir-autogen, icu-format
 msgid "e.g. en, zh, ar"
 msgstr "например en, zh, ar"
@@ -191,74 +191,74 @@ msgstr "Граница"
 msgid "CLDR format, e.g. #,##0.00;(#,##0.00)"
 msgstr "Формат CLDR, например #,##0.00;(#,##0.00)"
 
-#: lib/localize_playground_web/live/dates_live.ex:522
+#: lib/localize_playground_web/live/dates_live.ex:524
 #, elixir-autogen, icu-format
 msgid "CLDR pattern; quote literals with single quotes."
 msgstr "Шаблон CLDR; заключайте литералы в одинарные кавычки."
 
-#: lib/localize_playground_web/live/calendars_live.ex:253
-#: lib/localize_playground_web/live/dates_live.ex:431
-#: lib/localize_playground_web/views/locale_view.ex:15
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/live/calendars_live.ex:261
+#: lib/localize_playground_web/live/dates_live.ex:429
+#: lib/localize_playground_web/views/locale_view.ex:17
+#, elixir-autogen, icu-format
 msgid "Calendar"
 msgstr "Календарь"
 
-#: lib/localize_playground_web/live/collation_live.ex:582
+#: lib/localize_playground_web/live/collation_live.ex:565
 #, elixir-autogen, icu-format
 msgid "Collation error:"
 msgstr "Ошибка сортировки:"
 
-#: lib/localize_playground_web/live/collation_live.ex:417
+#: lib/localize_playground_web/live/collation_live.ex:400
 #, elixir-autogen, icu-format
 msgid "Collation options"
 msgstr "Параметры сортировки"
 
-#: lib/localize_playground_web/live/collation_live.ex:369
+#: lib/localize_playground_web/live/collation_live.ex:352
 #, elixir-autogen, icu-format
 msgid "Collation variant"
 msgstr "Вариант сортировки"
 
-#: lib/localize_playground_web/live/calendars_live.ex:352
-#: lib/localize_playground_web/live/calendars_live.ex:357
-#: lib/localize_playground_web/live/collation_live.ex:568
-#: lib/localize_playground_web/live/dates_live.ex:551
-#: lib/localize_playground_web/live/dates_live.ex:558
-#: lib/localize_playground_web/live/durations_live.ex:336
-#: lib/localize_playground_web/live/durations_live.ex:341
-#: lib/localize_playground_web/live/intervals_live.ex:240
-#: lib/localize_playground_web/live/intervals_live.ex:245
-#: lib/localize_playground_web/live/lists_live.ex:267
-#: lib/localize_playground_web/live/lists_live.ex:272
-#: lib/localize_playground_web/live/locales_live.ex:378
-#: lib/localize_playground_web/live/messages_live.ex:480
-#: lib/localize_playground_web/live/messages_live.ex:485
-#: lib/localize_playground_web/live/numbers_live.ex:426
-#: lib/localize_playground_web/live/units_live.ex:505
-#: lib/localize_playground_web/live/units_live.ex:510
+#: lib/localize_playground_web/live/calendars_live.ex:362
+#: lib/localize_playground_web/live/calendars_live.ex:367
+#: lib/localize_playground_web/live/collation_live.ex:551
+#: lib/localize_playground_web/live/dates_live.ex:553
+#: lib/localize_playground_web/live/dates_live.ex:560
+#: lib/localize_playground_web/live/durations_live.ex:322
+#: lib/localize_playground_web/live/durations_live.ex:327
+#: lib/localize_playground_web/live/intervals_live.ex:226
+#: lib/localize_playground_web/live/intervals_live.ex:231
+#: lib/localize_playground_web/live/lists_live.ex:255
+#: lib/localize_playground_web/live/lists_live.ex:260
+#: lib/localize_playground_web/live/locales_live.ex:374
+#: lib/localize_playground_web/live/messages_live.ex:501
+#: lib/localize_playground_web/live/messages_live.ex:506
+#: lib/localize_playground_web/live/numbers_live.ex:521
+#: lib/localize_playground_web/live/units_live.ex:459
+#: lib/localize_playground_web/live/units_live.ex:464
 #, elixir-autogen, icu-format
 msgid "Copy"
 msgstr "Копировать"
 
-#: lib/localize_playground_web/live/numbers_live.ex:419
+#: lib/localize_playground_web/live/numbers_live.ex:514
 #, elixir-autogen, icu-format
 msgid "Copy function call to clipboard"
 msgstr "Скопировать вызов функции в буфер обмена"
 
-#: lib/localize_playground_web/live/collation_live.ex:561
+#: lib/localize_playground_web/live/collation_live.ex:544
 #, elixir-autogen, icu-format
 msgid "Copy sort call to clipboard"
 msgstr "Скопировать вызов сортировки в буфер обмена"
 
-#: lib/localize_playground_web/live/numbers_live.ex:302
+#: lib/localize_playground_web/live/numbers_live.ex:397
 #, elixir-autogen, icu-format
 msgid "Could not resolve pattern:"
 msgstr "Не удалось разрешить шаблон:"
 
 #: lib/localize_playground_web/live/numbers_live.ex:104
 #: lib/localize_playground_web/live/numbers_live.ex:132
-#: lib/localize_playground_web/live/page_live.ex:21
-#: lib/localize_playground_web/views/collation_view.ex:470
-#: lib/localize_playground_web/views/locale_view.ex:23
+#: lib/localize_playground_web/live/page_live.ex:22
+#: lib/localize_playground_web/views/collation_view.ex:484
+#: lib/localize_playground_web/views/locale_view.ex:25
 #, elixir-autogen, icu-format
 msgid "Currency"
 msgstr "Валюта"
@@ -268,44 +268,45 @@ msgstr "Валюта"
 msgid "Currency symbol"
 msgstr "Символ валюты"
 
-#: lib/localize_playground_web/live/dates_live.ex:42
+#: lib/localize_playground_web/live/dates_live.ex:43
 #: lib/localize_playground_web/live/numbers_live.ex:171
-#: lib/localize_playground_web/live/page_live.ex:39
+#: lib/localize_playground_web/live/page_live.ex:40
 #, elixir-autogen, icu-format
 msgid "Custom pattern"
 msgstr "Пользовательский шаблон"
 
-#: lib/localize_playground_web/live/dates_live.ex:447
+#: lib/localize_playground_web/live/dates_live.ex:449
 #, elixir-autogen, icu-format
 msgid "Date & Time (ISO 8601)"
 msgstr "Дата и время (ISO 8601)"
 
-#: lib/localize_playground_web/live/dates_live.ex:439
+#: lib/localize_playground_web/live/dates_live.ex:441
 #, elixir-autogen, icu-format
 msgid "Date (YYYY-MM-DD)"
 msgstr "Дата (ГГГГ-ММ-ДД)"
 
-#: lib/localize_playground_web/live/dates_live.ex:578
-#: lib/localize_playground_web/live/durations_live.ex:357
-#: lib/localize_playground_web/live/intervals_live.ex:261
-#: lib/localize_playground_web/live/lists_live.ex:288
-#: lib/localize_playground_web/live/messages_live.ex:501
-#: lib/localize_playground_web/live/numbers_live.ex:272
-#: lib/localize_playground_web/live/units_live.ex:531
+#: lib/localize_playground_web/live/dates_live.ex:580
+#: lib/localize_playground_web/live/durations_live.ex:343
+#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/intervals_live.ex:247
+#: lib/localize_playground_web/live/lists_live.ex:276
+#: lib/localize_playground_web/live/messages_live.ex:522
+#: lib/localize_playground_web/live/numbers_live.ex:367
+#: lib/localize_playground_web/live/units_live.ex:485
 #, elixir-autogen, icu-format
 msgid "Error:"
 msgstr "Ошибка:"
 
-#: lib/localize_playground_web/live/intervals_live.ex:206
+#: lib/localize_playground_web/live/intervals_live.ex:192
 #, elixir-autogen, icu-format
 msgid "Family"
 msgstr "Семейство"
 
-#: lib/localize_playground_web/live/dates_live.ex:498
-#: lib/localize_playground_web/live/durations_live.ex:302
-#: lib/localize_playground_web/live/durations_live.ex:314
-#: lib/localize_playground_web/live/intervals_live.ex:218
-#: lib/localize_playground_web/live/units_live.ex:356
+#: lib/localize_playground_web/live/dates_live.ex:500
+#: lib/localize_playground_web/live/durations_live.ex:288
+#: lib/localize_playground_web/live/durations_live.ex:300
+#: lib/localize_playground_web/live/intervals_live.ex:204
+#: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Format"
 msgstr "Формат"
@@ -315,7 +316,7 @@ msgstr "Формат"
 msgid "Format family"
 msgstr "Семейство форматов"
 
-#: lib/localize_playground_web/live/dates_live.ex:486
+#: lib/localize_playground_web/live/dates_live.ex:488
 #, elixir-autogen, icu-format
 msgid "Format kind"
 msgstr "Тип формата"
@@ -325,17 +326,17 @@ msgstr "Тип формата"
 msgid "Format options"
 msgstr "Параметры формата"
 
-#: lib/localize_playground_web/live/numbers_live.ex:243
+#: lib/localize_playground_web/live/numbers_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Format pattern"
 msgstr "Шаблон формата"
 
-#: lib/localize_playground_web/live/durations_live.ex:297
+#: lib/localize_playground_web/live/durations_live.ex:283
 #, elixir-autogen, icu-format
 msgid "Formatted duration"
 msgstr "Отформатированная длительность"
 
-#: lib/localize_playground_web/live/intervals_live.ex:201
+#: lib/localize_playground_web/live/intervals_live.ex:187
 #, elixir-autogen, icu-format
 msgid "Formatted interval"
 msgstr "Отформатированный интервал"
@@ -345,21 +346,21 @@ msgstr "Отформатированный интервал"
 msgid "Formatted number"
 msgstr "Отформатированное число"
 
-#: lib/localize_playground_web/live/dates_live.ex:471
-#: lib/localize_playground_web/live/lists_live.ex:204
-#: lib/localize_playground_web/live/messages_live.ex:311
-#: lib/localize_playground_web/live/units_live.ex:395
+#: lib/localize_playground_web/live/dates_live.ex:473
+#: lib/localize_playground_web/live/lists_live.ex:192
+#: lib/localize_playground_web/live/messages_live.ex:332
+#: lib/localize_playground_web/live/units_live.ex:349
 #, elixir-autogen, icu-format
 msgid "Formatted output"
 msgstr "Отформатированный вывод"
 
-#: lib/localize_playground_web/live/intervals_live.ex:178
+#: lib/localize_playground_web/live/intervals_live.ex:164
 #, elixir-autogen, icu-format
 msgid "From"
 msgstr "От"
 
-#: lib/localize_playground_web/live/durations_live.ex:283
-#: lib/localize_playground_web/live/intervals_live.ex:192
+#: lib/localize_playground_web/live/durations_live.ex:269
+#: lib/localize_playground_web/live/intervals_live.ex:178
 #, elixir-autogen, icu-format
 msgid "From (ISO 8601)"
 msgstr "От (ISO 8601)"
@@ -369,40 +370,42 @@ msgstr "От (ISO 8601)"
 msgid "ISO 4217 code"
 msgstr "Код ISO 4217"
 
-#: lib/localize_playground_web/live/durations_live.ex:267
+#: lib/localize_playground_web/live/durations_live.ex:253
 #, elixir-autogen, icu-format
 msgid "Input mode"
 msgstr "Режим ввода"
 
-#: lib/localize_playground_web/live/calendars_live.ex:246
-#: lib/localize_playground_web/live/collation_live.ex:360
-#: lib/localize_playground_web/live/dates_live.ex:417
-#: lib/localize_playground_web/live/durations_live.ex:258
-#: lib/localize_playground_web/live/intervals_live.ex:171
-#: lib/localize_playground_web/live/lists_live.ex:195
-#: lib/localize_playground_web/live/messages_live.ex:302
+#: lib/localize_playground_web/live/calendars_live.ex:254
+#: lib/localize_playground_web/live/collation_live.ex:343
+#: lib/localize_playground_web/live/dates_live.ex:415
+#: lib/localize_playground_web/live/durations_live.ex:244
+#: lib/localize_playground_web/live/inputs_live.ex:194
+#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/intervals_live.ex:157
+#: lib/localize_playground_web/live/lists_live.ex:183
+#: lib/localize_playground_web/live/messages_live.ex:323
 #: lib/localize_playground_web/live/numbers_live.ex:16
-#: lib/localize_playground_web/live/units_live.ex:340
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/live/units_live.ex:294
+#, elixir-autogen, icu-format
 msgid "Locale"
 msgstr "Локаль"
 
-#: lib/localize_playground_web/live/collation_live.ex:358
+#: lib/localize_playground_web/live/collation_live.ex:341
 #, elixir-autogen, icu-format
 msgid "Locale & collation"
 msgstr "Локаль и сортировка"
 
-#: lib/localize_playground_web/live/intervals_live.ex:169
+#: lib/localize_playground_web/live/intervals_live.ex:155
 #, elixir-autogen, icu-format
 msgid "Locale & range"
 msgstr "Локаль и диапазон"
 
-#: lib/localize_playground_web/live/dates_live.ex:415
+#: lib/localize_playground_web/live/dates_live.ex:413
 #, elixir-autogen, icu-format
 msgid "Locale & value"
 msgstr "Локаль и значение"
 
-#: lib/localize_playground_web/live/numbers_live.ex:251
+#: lib/localize_playground_web/live/numbers_live.ex:346
 #, elixir-autogen, icu-format
 msgid "Locale U-extensions (applied automatically)"
 msgstr "U-расширения локали (применяются автоматически)"
@@ -417,46 +420,47 @@ msgstr "Макс. дробных цифр"
 msgid "Min fractional digits"
 msgstr "Мин. дробных цифр"
 
-#: lib/localize_playground_web/live/collation_live.ex:478
+#: lib/localize_playground_web/live/collation_live.ex:461
 #, elixir-autogen, icu-format
 msgid "Move down"
 msgstr "Переместить вниз"
 
-#: lib/localize_playground_web/live/collation_live.ex:470
+#: lib/localize_playground_web/live/collation_live.ex:453
 #, elixir-autogen, icu-format
 msgid "Move up"
 msgstr "Переместить вверх"
 
-#: lib/localize_playground_web/live/locales_live.ex:396
+#: lib/localize_playground_web/live/locales_live.ex:392
 #, elixir-autogen, icu-format
 msgid "Not a valid locale yet:"
 msgstr "Пока недопустимая локаль:"
 
+#: lib/localize_playground_web/live/inputs_live.ex:233
 #: lib/localize_playground_web/live/numbers_live.ex:30
-#: lib/localize_playground_web/live/units_live.ex:351
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/live/units_live.ex:305
+#, elixir-autogen, icu-format
 msgid "Number"
 msgstr "Число"
 
 #: lib/localize_playground_web/live/numbers_live.ex:231
-#: lib/localize_playground_web/live/numbers_live.ex:486
-#: lib/localize_playground_web/views/locale_view.ex:37
+#: lib/localize_playground_web/live/numbers_live.ex:581
+#: lib/localize_playground_web/views/locale_view.ex:39
 #, elixir-autogen, icu-format
 msgid "Number system"
 msgstr "Система счисления"
 
-#: lib/localize_playground_web/live/dates_live.ex:522
-#: lib/localize_playground_web/live/durations_live.ex:320
+#: lib/localize_playground_web/live/dates_live.ex:524
+#: lib/localize_playground_web/live/durations_live.ex:306
 #, elixir-autogen, icu-format
 msgid "Pattern"
 msgstr "Шаблон"
 
-#: lib/localize_playground_web/live/numbers_live.ex:247
+#: lib/localize_playground_web/live/numbers_live.ex:342
 #, elixir-autogen, icu-format
 msgid "Pattern metadata"
 msgstr "Метаданные шаблона"
 
-#: lib/localize_playground_web/live/collation_live.ex:402
+#: lib/localize_playground_web/live/collation_live.ex:385
 #, elixir-autogen, icu-format
 msgid "Quick presets"
 msgstr "Быстрые настройки"
@@ -476,18 +480,18 @@ msgstr "Конец диапазона"
 msgid "Range start"
 msgstr "Начало диапазона"
 
-#: lib/localize_playground_web/live/collation_live.ex:484
+#: lib/localize_playground_web/live/collation_live.ex:467
 #, elixir-autogen, icu-format
 msgid "Remove"
 msgstr "Удалить"
 
-#: lib/localize_playground_web/live/collation_live.ex:434
+#: lib/localize_playground_web/live/collation_live.ex:417
 #, elixir-autogen, icu-format
 msgid "Reorder codes (-u-kr)"
 msgstr "Коды переупорядочивания (-u-kr)"
 
 #: lib/localize_playground_web/live/numbers_live.ex:220
-#: lib/localize_playground_web/live/numbers_live.ex:380
+#: lib/localize_playground_web/live/numbers_live.ex:475
 #, elixir-autogen, icu-format
 msgid "Round nearest"
 msgstr "Округлить до ближайшего"
@@ -502,22 +506,22 @@ msgstr "Режим округления"
 msgid "Rule sets vary by locale"
 msgstr "Наборы правил зависят от локали"
 
-#: lib/localize_playground_web/live/durations_live.ex:290
+#: lib/localize_playground_web/live/durations_live.ex:276
 #, elixir-autogen, icu-format
 msgid "Seconds"
 msgstr "Секунды"
 
-#: lib/localize_playground_web/live/dates_live.ex:510
+#: lib/localize_playground_web/live/dates_live.ex:512
 #, elixir-autogen, icu-format
 msgid "Skeleton"
 msgstr "Скелет"
 
-#: lib/localize_playground_web/live/dates_live.ex:534
+#: lib/localize_playground_web/live/dates_live.ex:536
 #, elixir-autogen, icu-format
 msgid "Skeleton resolution"
 msgstr "Разрешение скелета"
 
-#: lib/localize_playground_web/live/collation_live.ex:379
+#: lib/localize_playground_web/live/collation_live.ex:362
 #, elixir-autogen, icu-format
 msgid "Sorted result"
 msgstr "Отсортированный результат"
@@ -530,64 +534,68 @@ msgstr "Отсортированный результат"
 msgid "Style"
 msgstr "Стиль"
 
-#: lib/localize_playground_web/live/intervals_live.ex:216
+#: lib/localize_playground_web/live/intervals_live.ex:202
 #, elixir-autogen, icu-format
 msgid "Style & format"
 msgstr "Стиль и формат"
 
-#: lib/localize_playground_web/live/intervals_live.ex:218
+#: lib/localize_playground_web/live/intervals_live.ex:204
 #, elixir-autogen, icu-format
 msgid "Tightness of the representation"
 msgstr "Компактность представления"
 
-#: lib/localize_playground_web/live/dates_live.ex:443
+#: lib/localize_playground_web/live/dates_live.ex:445
 #, elixir-autogen, icu-format
 msgid "Time (HH:MM:SS)"
 msgstr "Время (ЧЧ:ММ:СС)"
 
-#: lib/localize_playground_web/live/intervals_live.ex:181
+#: lib/localize_playground_web/live/intervals_live.ex:167
 #, elixir-autogen, icu-format
 msgid "To"
 msgstr "До"
 
-#: lib/localize_playground_web/live/durations_live.ex:286
-#: lib/localize_playground_web/live/intervals_live.ex:195
+#: lib/localize_playground_web/live/durations_live.ex:272
+#: lib/localize_playground_web/live/intervals_live.ex:181
 #, elixir-autogen, icu-format
 msgid "To (ISO 8601)"
 msgstr "До (ISO 8601)"
 
-#: lib/localize_playground_web/live/collation_live.ex:369
+#: lib/localize_playground_web/live/collation_live.ex:352
 #, elixir-autogen, icu-format
 msgid "Variants available for this language."
 msgstr "Варианты, доступные для этого языка."
 
-#: lib/localize_playground_web/live/dates_live.ex:476
+#: lib/localize_playground_web/live/dates_live.ex:478
 #, elixir-autogen, icu-format
 msgid "What to format"
 msgstr "Что форматировать"
 
-#: lib/localize_playground_web/live/dates_live.ex:431
+#: lib/localize_playground_web/live/dates_live.ex:429
 #, elixir-autogen, icu-format
 msgid "Which CLDR calendar to format in."
 msgstr "В каком календаре CLDR форматировать."
 
-#: lib/localize_playground_web/live/collation_live.ex:492
+#: lib/localize_playground_web/live/collation_live.ex:475
 #, elixir-autogen, icu-format
 msgid "Word list"
 msgstr "Список слов"
 
 #: lib/localize_playground_web/live/numbers_live.ex:197
 #: lib/localize_playground_web/live/numbers_live.ex:209
+#: lib/localize_playground_web/live/numbers_live.ex:250
+#: lib/localize_playground_web/live/numbers_live.ex:262
+#: lib/localize_playground_web/live/numbers_live.ex:278
+#: lib/localize_playground_web/live/numbers_live.ex:290
 #, elixir-autogen, icu-format
 msgid "auto"
 msgstr "авто"
 
-#: lib/localize_playground_web/live/durations_live.ex:320
+#: lib/localize_playground_web/live/durations_live.ex:306
 #, elixir-autogen, icu-format
 msgid "e.g. hh:mm:ss, h:mm, mm:ss"
 msgstr "например hh:mm:ss, h:mm, mm:ss"
 
-#: lib/localize_playground_web/live/collation_live.ex:391
+#: lib/localize_playground_web/live/collation_live.ex:374
 #, elixir-autogen, icu-format
 msgid "first word"
 msgstr "первое слово"
@@ -597,1411 +605,1407 @@ msgstr "первое слово"
 msgid "off"
 msgstr "выкл"
 
-#: lib/localize_playground_web/live/collation_live.ex:396
+#: lib/localize_playground_web/live/collation_live.ex:379
 #, elixir-autogen, icu-format
 msgid "second word"
 msgstr "второе слово"
 
-#: lib/localize_playground_web/live/durations_live.ex:36
+#: lib/localize_playground_web/live/durations_live.ex:37
 #, elixir-autogen, icu-format
 msgid "\"02:30:00\" — numeric clock-style"
 msgstr "\"02:30:00\" — numeric clock-style"
 
-#: lib/localize_playground_web/live/page_live.ex:33
+#: lib/localize_playground_web/live/page_live.ex:34
 #, elixir-autogen, icu-format
 msgid "\"one hundred twenty-three\""
 msgstr "\"one hundred twenty-three\""
 
-#: lib/localize_playground_web/live/page_live.ex:29
+#: lib/localize_playground_web/live/page_live.ex:30
 #, elixir-autogen, icu-format
 msgid "1.2K · 1 million · $1M"
 msgstr "1.2K · 1 million · $1M"
 
-#: lib/localize_playground_web/live/page_live.ex:35
+#: lib/localize_playground_web/live/page_live.ex:36
 #, elixir-autogen, icu-format
 msgid "3–5 · 1.5–2.5"
 msgstr "3–5 · 1.5–2.5"
 
-#: lib/localize_playground_web/live/durations_live.ex:23
+#: lib/localize_playground_web/live/durations_live.ex:24
 #, elixir-autogen, icu-format
 msgid "A raw duration in seconds"
 msgstr "Чистая длительность в секундах"
 
-#: lib/localize_playground_web/live/page_live.ex:36
+#: lib/localize_playground_web/live/page_live.ex:37
 #, elixir-autogen, icu-format
 msgid "Approximate"
 msgstr "Приблизительно"
 
-#: lib/localize_playground_web/live/numbers_live.ex:498
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "Знак приблизительно"
 
-#: lib/localize_playground_web/live/intervals_live.ex:15
+#: lib/localize_playground_web/live/intervals_live.ex:16
 #, elixir-autogen, icu-format
 msgid "Apr 22 2024, 09:00 – Apr 25 2024, 17:00"
 msgstr "Apr 22 2024, 09:00 – Apr 25 2024, 17:00"
 
-#: lib/localize_playground_web/live/intervals_live.ex:10
+#: lib/localize_playground_web/live/intervals_live.ex:11
 #, elixir-autogen, icu-format
 msgid "Apr 22–25, 2024"
 msgstr "Apr 22–25, 2024"
 
-#: lib/localize_playground_web/views/locale_view.ex:67
+#: lib/localize_playground_web/views/locale_view.ex:69
 #, elixir-autogen, icu-format
 msgid "Backward second-level sort"
 msgstr "Обратная сортировка на втором уровне"
 
-#: lib/localize_playground_web/live/durations_live.ex:17
+#: lib/localize_playground_web/live/durations_live.ex:18
 #, elixir-autogen, icu-format
 msgid "Between two dates"
 msgstr "Между двумя датами"
 
-#: lib/localize_playground_web/live/dates_live.ex:38
+#: lib/localize_playground_web/live/dates_live.ex:39
 #, elixir-autogen, icu-format
 msgid "CLDR skeleton like yMMMd — locale picks the pattern"
 msgstr "CLDR-скелет вроде yMMMd — локаль выбирает шаблон"
 
-#: lib/localize_playground_web/views/locale_view.ex:16
+#: lib/localize_playground_web/views/locale_view.ex:18
 #, elixir-autogen, icu-format
 msgid "Calendar system used for date interpretation — e.g. Gregorian, Buddhist, Hebrew."
 msgstr "Календарная система для интерпретации дат — например, григорианская, буддийская или еврейская."
 
-#: lib/localize_playground_web/views/locale_view.ex:57
+#: lib/localize_playground_web/views/locale_view.ex:59
 #, elixir-autogen, icu-format
 msgid "Case-first sort"
 msgstr "Сортировка с приоритетом регистра"
 
-#: lib/localize_playground_web/views/locale_view.ex:69
+#: lib/localize_playground_web/views/locale_view.ex:71
 #, elixir-autogen, icu-format
 msgid "Case-level sort"
 msgstr "Сортировка на уровне регистра"
 
-#: lib/localize_playground_web/views/locale_view.ex:29
+#: lib/localize_playground_web/views/locale_view.ex:31
 #, elixir-autogen, icu-format
 msgid "Clock style: h11 / h12 / h23 / h24."
 msgstr "Стиль часов: h11 / h12 / h23 / h24."
 
-#: lib/localize_playground_web/live/dates_live.ex:25
+#: lib/localize_playground_web/live/dates_live.ex:26
 #, elixir-autogen, icu-format
 msgid "Combined, with locale join pattern"
 msgstr "Объединено с шаблоном соединения локали"
 
-#: lib/localize_playground_web/live/page_live.ex:29
+#: lib/localize_playground_web/live/page_live.ex:30
 #, elixir-autogen, icu-format
 msgid "Compact"
 msgstr "Компактный"
 
-#: lib/localize_playground_web/views/locale_view.ex:19
+#: lib/localize_playground_web/views/locale_view.ex:21
 #, elixir-autogen, icu-format
 msgid "Currency format"
 msgstr "Формат валюты"
 
-#: lib/localize_playground_web/views/locale_view.ex:59
+#: lib/localize_playground_web/views/locale_view.ex:61
 #, elixir-autogen, icu-format
 msgid "Custom script-reordering list."
 msgstr "Пользовательский список переупорядочивания систем письма."
 
-#: lib/localize_playground_web/live/dates_live.ex:18
+#: lib/localize_playground_web/live/dates_live.ex:19
 #, elixir-autogen, icu-format
 msgid "Date"
 msgstr "Дата"
 
-#: lib/localize_playground_web/live/dates_live.ex:24
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/live/dates_live.ex:25
+#, elixir-autogen, icu-format
 msgid "Date & Time"
 msgstr "Дата и время"
 
-#: lib/localize_playground_web/live/intervals_live.ex:14
+#: lib/localize_playground_web/live/intervals_live.ex:15
 #, elixir-autogen, icu-format
 msgid "Date & time interval"
 msgstr "Интервал даты и времени"
 
-#: lib/localize_playground_web/live/intervals_live.ex:10
+#: lib/localize_playground_web/live/intervals_live.ex:11
 #, elixir-autogen, icu-format
 msgid "Date interval"
 msgstr "Интервал дат"
 
-#: lib/localize_playground_web/live/page_live.ex:16
+#: lib/localize_playground_web/live/page_live.ex:17
 #, elixir-autogen, icu-format
 msgid "Decimal"
 msgstr "Десятичный"
 
-#: lib/localize_playground_web/live/numbers_live.ex:487
+#: lib/localize_playground_web/live/numbers_live.ex:582
 #, elixir-autogen, icu-format
 msgid "Decimal separator"
 msgstr "Десятичный разделитель"
 
-#: lib/localize_playground_web/views/locale_view.ex:24
+#: lib/localize_playground_web/views/locale_view.ex:26
 #, elixir-autogen, icu-format
 msgid "Default currency for money formatting (ISO 4217 code)."
 msgstr "Валюта по умолчанию для денежного форматирования (код ISO 4217)."
 
-#: lib/localize_playground_web/views/locale_view.ex:72
+#: lib/localize_playground_web/views/locale_view.ex:74
 #, elixir-autogen, icu-format
 msgid "Distinguish hiragana vs katakana — true / false."
 msgstr "Различать хирагану и катакану — true / false."
 
-#: lib/localize_playground_web/live/durations_live.ex:18
+#: lib/localize_playground_web/live/durations_live.ex:19
 #, elixir-autogen, icu-format
 msgid "Elapsed time between two moments"
 msgstr "Прошедшее время между двумя моментами"
 
-#: lib/localize_playground_web/views/locale_view.ex:25
+#: lib/localize_playground_web/views/locale_view.ex:27
 #, elixir-autogen, icu-format
 msgid "Emoji presentation"
 msgstr "Представление эмодзи"
 
-#: lib/localize_playground_web/live/page_live.ex:40
+#: lib/localize_playground_web/live/page_live.ex:41
 #, elixir-autogen, icu-format
 msgid "Enter a CLDR format string"
 msgstr "Введите строку формата CLDR"
 
-#: lib/localize_playground_web/live/numbers_live.ex:493
+#: lib/localize_playground_web/live/numbers_live.ex:588
 #, elixir-autogen, icu-format
 msgid "Exponential"
 msgstr "Экспоненциальный"
 
-#: lib/localize_playground_web/live/calendars_live.ex:321
-#: lib/localize_playground_web/live/numbers_live.ex:511
+#: lib/localize_playground_web/live/calendars_live.ex:331
+#: lib/localize_playground_web/live/numbers_live.ex:606
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "Поле"
 
-#: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/views/locale_view.ex:27
+#: lib/localize_playground_web/live/calendars_live.ex:341
+#: lib/localize_playground_web/views/locale_view.ex:29
 #, elixir-autogen, icu-format
 msgid "First day of week"
 msgstr "Первый день недели"
 
-#: lib/localize_playground_web/views/locale_view.ex:20
+#: lib/localize_playground_web/views/locale_view.ex:22
 #, elixir-autogen, icu-format
 msgid "Format style for currencies: :standard or :account (parentheses for negatives)."
 msgstr "Стиль формата валют: :standard или :account (скобки для отрицательных значений)."
 
-#: lib/localize_playground_web/live/numbers_live.ex:358
+#: lib/localize_playground_web/live/numbers_live.ex:453
 #, elixir-autogen, icu-format
 msgid "Fractional digits"
 msgstr "Знаки после запятой"
 
-#: lib/localize_playground_web/live/durations_live.ex:12
+#: lib/localize_playground_web/live/durations_live.ex:13
 #, elixir-autogen, icu-format
 msgid "From parts"
 msgstr "По частям"
 
-#: lib/localize_playground_web/live/durations_live.ex:22
+#: lib/localize_playground_web/live/durations_live.ex:23
 #, elixir-autogen, icu-format
 msgid "From seconds"
 msgstr "Из секунд"
 
-#: lib/localize_playground_web/live/numbers_live.ex:488
+#: lib/localize_playground_web/live/numbers_live.ex:583
 #, elixir-autogen, icu-format
 msgid "Grouping separator"
 msgstr "Разделитель групп разрядов"
 
-#: lib/localize_playground_web/views/locale_view.ex:71
+#: lib/localize_playground_web/views/locale_view.ex:73
 #, elixir-autogen, icu-format
 msgid "Hiragana-quaternary"
 msgstr "Хирагана-четвертичная"
 
-#: lib/localize_playground_web/live/dates_live.ex:461
-#: lib/localize_playground_web/views/locale_view.ex:29
+#: lib/localize_playground_web/live/dates_live.ex:463
+#: lib/localize_playground_web/views/locale_view.ex:31
 #, elixir-autogen, icu-format
 msgid "Hour cycle"
 msgstr "Цикл часов"
 
-#: lib/localize_playground_web/views/locale_view.ex:55
+#: lib/localize_playground_web/views/locale_view.ex:57
 #, elixir-autogen, icu-format
 msgid "Ignore accents"
 msgstr "Игнорировать диакритику"
 
-#: lib/localize_playground_web/views/locale_view.ex:70
+#: lib/localize_playground_web/views/locale_view.ex:72
 #, elixir-autogen, icu-format
 msgid "Include case differences — true / false."
 msgstr "Учитывать различия регистра — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:496
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "Бесконечность"
 
-#: lib/localize_playground_web/live/numbers_live.ex:355
+#: lib/localize_playground_web/live/numbers_live.ex:450
 #, elixir-autogen, icu-format
 msgid "Integer digits"
 msgstr "Целочисленные разряды"
 
-#: lib/localize_playground_web/live/numbers_live.ex:366
+#: lib/localize_playground_web/live/numbers_live.ex:461
 #, elixir-autogen, icu-format
 msgid "Integer grouping"
 msgstr "Группировка целой части"
 
-#: lib/localize_playground_web/live/dates_live.ex:19
+#: lib/localize_playground_web/live/dates_live.ex:20
 #, elixir-autogen, icu-format
 msgid "Just the date — no time of day"
 msgstr "Только дата — без времени суток"
 
-#: lib/localize_playground_web/live/dates_live.ex:21
+#: lib/localize_playground_web/live/dates_live.ex:22
 #, elixir-autogen, icu-format
 msgid "Just the time — no date"
 msgstr "Только время — без даты"
 
-#: lib/localize_playground_web/live/numbers_live.ex:342
+#: lib/localize_playground_web/live/numbers_live.ex:437
 #, elixir-autogen, icu-format
 msgid "Kind"
 msgstr "Вид"
 
-#: lib/localize_playground_web/views/locale_view.ex:30
+#: lib/localize_playground_web/views/locale_view.ex:32
 #, elixir-autogen, icu-format
 msgid "Line break"
 msgstr "Перенос строки"
 
-#: lib/localize_playground_web/live/numbers_live.ex:499
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "Разделитель списка"
 
-#: lib/localize_playground_web/live/units_live.ex:465
-#: lib/localize_playground_web/views/locale_view.ex:34
+#: lib/localize_playground_web/live/units_live.ex:419
+#: lib/localize_playground_web/views/locale_view.ex:36
 #, elixir-autogen, icu-format
 msgid "Measurement system"
 msgstr "Система измерений"
 
-#: lib/localize_playground_web/views/locale_view.ex:35
+#: lib/localize_playground_web/views/locale_view.ex:37
 #, elixir-autogen, icu-format
 msgid "Measurement unit"
 msgstr "Единица измерения"
 
-#: lib/localize_playground_web/live/numbers_live.ex:489
+#: lib/localize_playground_web/live/numbers_live.ex:584
 #, elixir-autogen, icu-format
 msgid "Minus sign"
 msgstr "Знак минус"
 
-#: lib/localize_playground_web/live/page_live.ex:22
+#: lib/localize_playground_web/live/page_live.ex:23
 #, elixir-autogen, icu-format
 msgid "Money amounts with currency symbols"
 msgstr "Денежные суммы со знаками валюты"
 
-#: lib/localize_playground_web/live/numbers_live.ex:374
+#: lib/localize_playground_web/live/numbers_live.ex:469
 #, elixir-autogen, icu-format
 msgid "Multiplier"
 msgstr "Множитель"
 
-#: lib/localize_playground_web/live/durations_live.ex:30
+#: lib/localize_playground_web/live/durations_live.ex:31
 #, elixir-autogen, icu-format
 msgid "Named units"
 msgstr "Именованные единицы"
 
-#: lib/localize_playground_web/views/locale_view.ex:73
+#: lib/localize_playground_web/views/locale_view.ex:75
 #, elixir-autogen, icu-format
 msgid "Normalization"
 msgstr "Нормализация"
 
-#: lib/localize_playground_web/live/numbers_live.ex:497
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "Не число"
 
-#: lib/localize_playground_web/views/locale_view.ex:38
+#: lib/localize_playground_web/views/locale_view.ex:40
 #, elixir-autogen, icu-format
 msgid "Numeral system for digits — latn / arab / thai / hans …"
 msgstr "Система цифр — latn / arab / thai / hans …"
 
-#: lib/localize_playground_web/views/locale_view.ex:75
+#: lib/localize_playground_web/views/locale_view.ex:77
 #, elixir-autogen, icu-format
 msgid "Numeric sort"
 msgstr "Числовая сортировка"
 
-#: lib/localize_playground_web/views/locale_view.ex:40
+#: lib/localize_playground_web/views/locale_view.ex:42
 #, elixir-autogen, icu-format
 msgid "Override the region for region-specific data (e.g. en-u-rg-gbzzzz)."
 msgstr "Переопределить регион для региональных данных (например, en-u-rg-gbzzzz)."
 
-#: lib/localize_playground_web/live/numbers_live.ex:492
+#: lib/localize_playground_web/live/numbers_live.ex:587
 #, elixir-autogen, icu-format
 msgid "Per-mille sign"
 msgstr "Знак промилле"
 
-#: lib/localize_playground_web/live/page_live.ex:26
+#: lib/localize_playground_web/live/inputs_live.ex:264
+#: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
 msgstr "Процент"
 
-#: lib/localize_playground_web/live/numbers_live.ex:491
+#: lib/localize_playground_web/live/numbers_live.ex:586
 #, elixir-autogen, icu-format
 msgid "Percent sign"
 msgstr "Знак процента"
 
-#: lib/localize_playground_web/live/page_live.ex:17
+#: lib/localize_playground_web/live/page_live.ex:18
 #, elixir-autogen, icu-format
 msgid "Plain numbers with locale grouping"
 msgstr "Обычные числа с группировкой локали"
 
-#: lib/localize_playground_web/live/numbers_live.ex:490
+#: lib/localize_playground_web/live/numbers_live.ex:585
 #, elixir-autogen, icu-format
 msgid "Plus sign"
 msgstr "Знак плюс"
 
-#: lib/localize_playground_web/views/locale_view.ex:58
+#: lib/localize_playground_web/views/locale_view.ex:60
 #, elixir-autogen, icu-format
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "Ставить сначала прописные или строчные — upper / lower / false."
 
-#: lib/localize_playground_web/live/page_live.ex:35
+#: lib/localize_playground_web/live/page_live.ex:36
 #, elixir-autogen, icu-format
 msgid "Range"
 msgstr "Диапазон"
 
-#: lib/localize_playground_web/live/dates_live.ex:43
+#: lib/localize_playground_web/live/dates_live.ex:44
 #, elixir-autogen, icu-format
 msgid "Raw CLDR pattern, e.g. yyyy-MM-dd 'at' HH:mm"
 msgstr "Сырой CLDR-шаблон, например yyyy-MM-dd 'at' HH:mm"
 
-#: lib/localize_playground_web/views/locale_view.ex:39
+#: lib/localize_playground_web/views/locale_view.ex:41
 #, elixir-autogen, icu-format
 msgid "Region override"
 msgstr "Переопределение региона"
 
-#: lib/localize_playground_web/views/locale_view.ex:42
+#: lib/localize_playground_web/views/locale_view.ex:44
 #, elixir-autogen, icu-format
 msgid "Region subdivision identifier (shown next to its localized name)."
 msgstr "Идентификатор субрегиона (отображается рядом с его локализованным названием)."
 
-#: lib/localize_playground_web/views/locale_view.ex:59
+#: lib/localize_playground_web/views/locale_view.ex:61
 #, elixir-autogen, icu-format
 msgid "Reordering"
 msgstr "Переупорядочивание"
 
-#: lib/localize_playground_web/live/numbers_live.ex:344
+#: lib/localize_playground_web/live/numbers_live.ex:439
 #, elixir-autogen, icu-format
 msgid "Rule name"
 msgstr "Имя правила"
 
-#: lib/localize_playground_web/live/page_live.ex:27
+#: lib/localize_playground_web/live/page_live.ex:28
 #, elixir-autogen, icu-format
 msgid "Scaled by 100 with a % sign"
 msgstr "Умножено на 100 со знаком %"
 
-#: lib/localize_playground_web/views/locale_view.ex:63
+#: lib/localize_playground_web/views/locale_view.ex:65
 #, elixir-autogen, icu-format
 msgid "Script below which characters are variable — punct / space / symbol / currency."
 msgstr "Система письма, ниже которой символы считаются переменными — punct / space / symbol / currency."
 
-#: lib/localize_playground_web/views/locale_view.ex:46
+#: lib/localize_playground_web/views/locale_view.ex:48
 #, elixir-autogen, icu-format
 msgid "Short UN/LOCODE-style time-zone identifier (shown next to its IANA/Olson name)."
 msgstr "Краткий идентификатор часового пояса в стиле UN/LOCODE (отображается рядом с именем IANA/Olson)."
 
-#: lib/localize_playground_web/views/locale_view.ex:68
+#: lib/localize_playground_web/views/locale_view.ex:70
 #, elixir-autogen, icu-format
 msgid "Sort accents right-to-left — true / false."
 msgstr "Сортировать диакритику справа налево — true / false."
 
-#: lib/localize_playground_web/views/locale_view.ex:60
+#: lib/localize_playground_web/views/locale_view.ex:62
 #, elixir-autogen, icu-format
 msgid "Sort strength"
 msgstr "Уровень сортировки"
 
-#: lib/localize_playground_web/views/locale_view.ex:54
+#: lib/localize_playground_web/views/locale_view.ex:56
 #, elixir-autogen, icu-format
 msgid "Sort-order variant — e.g. phonebook, pinyin, stroke, traditional."
 msgstr "Вариант порядка сортировки — например, phonebook, pinyin, stroke или traditional."
 
-#: lib/localize_playground_web/live/page_live.ex:32
+#: lib/localize_playground_web/live/page_live.ex:33
 #, elixir-autogen, icu-format
 msgid "Spellout / RBNF"
 msgstr "Прописью / RBNF"
 
-#: lib/localize_playground_web/views/locale_view.ex:56
+#: lib/localize_playground_web/views/locale_view.ex:58
 #, elixir-autogen, icu-format
 msgid "Strip accents while sorting — noignore / shifted."
 msgstr "Убирать диакритику при сортировке — noignore / shifted."
 
-#: lib/localize_playground_web/views/locale_view.ex:41
+#: lib/localize_playground_web/views/locale_view.ex:43
 #, elixir-autogen, icu-format
 msgid "Subdivision"
 msgstr "Подразделение"
 
-#: lib/localize_playground_web/live/numbers_live.ex:494
+#: lib/localize_playground_web/live/numbers_live.ex:589
 #, elixir-autogen, icu-format
 msgid "Superscripting exponent"
 msgstr "Надстрочный показатель степени"
 
-#: lib/localize_playground_web/views/locale_view.ex:43
+#: lib/localize_playground_web/views/locale_view.ex:45
 #, elixir-autogen, icu-format
 msgid "Suppress segmentation"
 msgstr "Подавить сегментацию"
 
-#: lib/localize_playground_web/live/numbers_live.ex:510
-#: lib/localize_playground_web/views/collation_view.ex:469
+#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
 msgstr "Символ"
 
-#: lib/localize_playground_web/live/dates_live.ex:21
+#: lib/localize_playground_web/live/dates_live.ex:22
 #, elixir-autogen, icu-format
 msgid "Time"
 msgstr "Время"
 
-#: lib/localize_playground_web/live/durations_live.ex:35
+#: lib/localize_playground_web/live/durations_live.ex:36
 #, elixir-autogen, icu-format
 msgid "Time pattern"
 msgstr "Шаблон времени"
 
-#: lib/localize_playground_web/live/numbers_live.ex:500
+#: lib/localize_playground_web/live/numbers_live.ex:595
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "Разделитель времени"
 
-#: lib/localize_playground_web/views/locale_view.ex:45
+#: lib/localize_playground_web/views/locale_view.ex:47
 #, elixir-autogen, icu-format
 msgid "Time zone"
 msgstr "Часовой пояс"
 
-#: lib/localize_playground_web/views/locale_view.ex:76
+#: lib/localize_playground_web/views/locale_view.ex:78
 #, elixir-autogen, icu-format
 msgid "Treat digit runs as numbers — true / false."
 msgstr "Считать последовательности цифр числами — true / false."
 
-#: lib/localize_playground_web/views/locale_view.ex:74
+#: lib/localize_playground_web/views/locale_view.ex:76
 #, elixir-autogen, icu-format
 msgid "Unicode-normalize strings before sorting — true / false."
 msgstr "Нормализовать строки по Unicode перед сортировкой — true / false."
 
-#: lib/localize_playground_web/views/locale_view.ex:36
+#: lib/localize_playground_web/views/locale_view.ex:38
 #, elixir-autogen, icu-format
 msgid "Unit of length used in unit-aware messages."
 msgstr "Единица длины, используемая в сообщениях с учётом единиц."
 
-#: lib/localize_playground_web/live/calendars_live.ex:380
-#: lib/localize_playground_web/live/numbers_live.ex:512
-#: lib/localize_playground_web/live/numbers_live.ex:577
+#: lib/localize_playground_web/live/calendars_live.ex:390
+#: lib/localize_playground_web/live/numbers_live.ex:607
+#: lib/localize_playground_web/live/numbers_live.ex:672
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "Значение"
 
-#: lib/localize_playground_web/views/locale_view.ex:62
+#: lib/localize_playground_web/views/locale_view.ex:64
 #, elixir-autogen, icu-format
 msgid "Variable top"
 msgstr "Variable top"
 
-#: lib/localize_playground_web/views/locale_view.ex:28
+#: lib/localize_playground_web/views/locale_view.ex:30
 #, elixir-autogen, icu-format
 msgid "Which weekday starts a week — sun / mon / tue ... / sat."
 msgstr "С какого дня недели она начинается — sun / mon / tue ... / sat."
 
-#: lib/localize_playground_web/views/locale_view.ex:32
+#: lib/localize_playground_web/views/locale_view.ex:34
 #, elixir-autogen, icu-format
 msgid "Word break"
 msgstr "Перенос слов"
 
-#: lib/localize_playground_web/live/durations_live.ex:13
+#: lib/localize_playground_web/live/durations_live.ex:14
 #, elixir-autogen, icu-format
 msgid "Years, months, days, hours, minutes, seconds"
 msgstr "Годы, месяцы, дни, часы, минуты, секунды"
 
-#: lib/localize_playground_web/views/locale_view.ex:26
+#: lib/localize_playground_web/views/locale_view.ex:28
 #, elixir-autogen, icu-format
 msgid "emoji / text / default — how ambiguous glyphs render."
 msgstr "emoji / text / default — как отображаются неоднозначные глифы."
 
-#: lib/localize_playground_web/views/locale_view.ex:61
+#: lib/localize_playground_web/views/locale_view.ex:63
 #, elixir-autogen, icu-format
 msgid "level1 / level2 / level3 / level4 / identical."
 msgstr "level1 / level2 / level3 / level4 / identical."
 
-#: lib/localize_playground_web/views/locale_view.ex:31
+#: lib/localize_playground_web/views/locale_view.ex:33
 #, elixir-autogen, icu-format
 msgid "loose / normal / strict line-breaking style."
 msgstr "Стиль переноса строк loose / normal / strict."
 
-#: lib/localize_playground_web/views/locale_view.ex:34
+#: lib/localize_playground_web/views/locale_view.ex:36
 #, elixir-autogen, icu-format
 msgid "metric / ussystem / uksystem."
 msgstr "metric / ussystem / uksystem."
 
-#: lib/localize_playground_web/views/locale_view.ex:44
+#: lib/localize_playground_web/views/locale_view.ex:46
 #, elixir-autogen, icu-format
 msgid "none / standard — suppress word-segmentation exceptions."
 msgstr "none / standard — подавить исключения сегментации слов."
 
-#: lib/localize_playground_web/views/locale_view.ex:33
+#: lib/localize_playground_web/views/locale_view.ex:35
 #, elixir-autogen, icu-format
 msgid "normal / breakall / keepall / phrase word-break style."
 msgstr "Стиль переноса слов normal / breakall / keepall / phrase."
 
-#: lib/localize_playground_web/live/dates_live.ex:33
+#: lib/localize_playground_web/live/dates_live.ex:34
 #, elixir-autogen, icu-format
 msgid "short · medium · long · full"
 msgstr "short · medium · long · full"
 
-#: lib/localize_playground_web/live/page_live.ex:36
+#: lib/localize_playground_web/live/page_live.ex:37
 #, elixir-autogen, icu-format
 msgid "~5 · 5+ · ≤5"
 msgstr "~5 · 5+ · ≤5"
 
-#: lib/localize_playground_web/views/collation_view.ex:437
-#: lib/localize_playground_web/views/collation_view.ex:449
-#: lib/localize_playground_web/views/collation_view.ex:457
-#: lib/localize_playground_web/views/collation_view.ex:466
+#: lib/localize_playground_web/views/collation_view.ex:451
+#: lib/localize_playground_web/views/collation_view.ex:463
+#: lib/localize_playground_web/views/collation_view.ex:471
+#: lib/localize_playground_web/views/collation_view.ex:480
 #, elixir-autogen, icu-format
 msgid "(locale default)"
 msgstr "(по умолчанию для локали)"
 
-#: lib/localize_playground_web/live/intervals_live.ex:11
+#: lib/localize_playground_web/live/intervals_live.ex:12
 #, elixir-autogen, icu-format
 msgid "09:00 – 17:00"
 msgstr "09:00 – 17:00"
 
-#: lib/localize_playground_web/live/dates_live.ex:506
-#: lib/localize_playground_web/live/dates_live.ex:518
+#: lib/localize_playground_web/live/dates_live.ex:508
+#: lib/localize_playground_web/live/dates_live.ex:520
 #, elixir-autogen, icu-format
 msgid "ASCII-only"
 msgstr "Только ASCII"
 
-#: lib/localize_playground_web/views/collation_view.ex:380
+#: lib/localize_playground_web/views/collation_view.ex:394
 #, elixir-autogen, icu-format
 msgid "Accent-insensitive"
 msgstr "Без учёта акцентов"
 
-#: lib/localize_playground_web/views/collation_view.ex:444
+#: lib/localize_playground_web/views/collation_view.ex:458
 #, elixir-autogen, icu-format
 msgid "Alternate"
 msgstr "Альтернативный"
 
-#: lib/localize_playground_web/views/collation_view.ex:387
+#: lib/localize_playground_web/views/collation_view.ex:401
 #, elixir-autogen, icu-format
 msgid "Applied at tertiary strength."
 msgstr "Применяется при третичном уровне."
 
-#: lib/localize_playground_web/views/collation_view.ex:476
+#: lib/localize_playground_web/views/collation_view.ex:490
 #, elixir-autogen, icu-format
 msgid "Backwards secondary (French)"
 msgstr "Обратный вторичный (французский)"
 
-#: lib/localize_playground_web/views/collation_view.ex:480
+#: lib/localize_playground_web/views/collation_view.ex:494
 #, elixir-autogen, icu-format
 msgid "Canonicalize input before comparing. Usually only needed for unusual source data."
 msgstr "Приводит ввод к канонической форме перед сравнением. Обычно нужно только для необычных исходных данных."
 
-#: lib/localize_playground_web/views/collation_view.ex:453
+#: lib/localize_playground_web/views/collation_view.ex:467
 #, elixir-autogen, icu-format
 msgid "Case first"
 msgstr "Регистр первым"
 
-#: lib/localize_playground_web/views/collation_view.ex:472
+#: lib/localize_playground_web/views/collation_view.ex:486
 #, elixir-autogen, icu-format
 msgid "Case level"
 msgstr "Уровень регистра"
 
-#: lib/localize_playground_web/views/collation_view.ex:378
+#: lib/localize_playground_web/views/collation_view.ex:392
 #, elixir-autogen, icu-format
 msgid "Case-insensitive"
 msgstr "Без учёта регистра"
 
-#: lib/localize_playground_web/views/collation_view.ex:377
+#: lib/localize_playground_web/views/collation_view.ex:391
 #, elixir-autogen, icu-format
 msgid "Clear every override."
 msgstr "Очистить все переопределения."
 
-#: lib/localize_playground_web/views/collation_view.ex:379
+#: lib/localize_playground_web/views/collation_view.ex:393
 #, elixir-autogen, icu-format
 msgid "Collapses uppercase and lowercase."
 msgstr "Сливает прописные и строчные."
 
-#: lib/localize_playground_web/views/collation_view.ex:377
+#: lib/localize_playground_web/views/collation_view.ex:391
 #, elixir-autogen, icu-format
 msgid "Default"
 msgstr "По умолчанию"
 
-#: lib/localize_playground_web/live/dates_live.ex:603
+#: lib/localize_playground_web/live/dates_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Derived pattern"
 msgstr "Производный шаблон"
 
-#: lib/localize_playground_web/views/collation_view.ex:385
+#: lib/localize_playground_web/views/collation_view.ex:399
 #, elixir-autogen, icu-format
 msgid "Digit runs compared as numbers — item2 before item10."
 msgstr "Последовательности цифр сравниваются как числа — item2 раньше item10."
 
-#: lib/localize_playground_web/live/collation_live.ex:419
+#: lib/localize_playground_web/live/collation_live.ex:402
 #, elixir-autogen, icu-format
 msgid "Each option here is applied on top of the locale's built-in tailoring. Leave a select on its default to let the locale decide."
 msgstr "Каждая опция применяется поверх встроенной адаптации локали. Оставьте выбор по умолчанию, чтобы решение принимала локаль."
 
-#: lib/localize_playground_web/live/collation_live.ex:524
+#: lib/localize_playground_web/live/collation_live.ex:507
 #, elixir-autogen, icu-format
 msgid "Enable"
 msgstr "Включить"
 
-#: lib/localize_playground_web/views/collation_view.ex:388
+#: lib/localize_playground_web/views/collation_view.ex:402
 #, elixir-autogen, icu-format
 msgid "French accents"
 msgstr "Французские акценты"
 
-#: lib/localize_playground_web/live/intervals_live.ex:185
+#: lib/localize_playground_web/live/intervals_live.ex:171
 #, elixir-autogen, icu-format
 msgid "From (HH:MM:SS)"
 msgstr "С (HH:MM:SS)"
 
-#: lib/localize_playground_web/live/collation_live.ex:383
+#: lib/localize_playground_web/live/collation_live.ex:366
 #, elixir-autogen, icu-format
 msgid "Hide sort keys"
 msgstr "Скрыть ключи сортировки"
 
-#: lib/localize_playground_web/views/collation_view.ex:433
+#: lib/localize_playground_web/views/collation_view.ex:447
 #, elixir-autogen, icu-format
 msgid "How fine-grained the comparison is. Higher strength distinguishes more differences (case, accents)."
 msgstr "Насколько детально сравнение. Более высокий уровень различает больше отличий (регистр, акценты)."
 
-#: lib/localize_playground_web/views/collation_view.ex:442
+#: lib/localize_playground_web/views/collation_view.ex:456
 #, elixir-autogen, icu-format
 msgid "Identical — full code-point"
 msgstr "Идентичный — вся кодовая точка"
 
-#: lib/localize_playground_web/views/collation_view.ex:382
+#: lib/localize_playground_web/views/collation_view.ex:396
 #, elixir-autogen, icu-format
 msgid "Ignore punctuation"
 msgstr "Игнорировать пунктуацию"
 
-#: lib/localize_playground_web/views/collation_view.ex:381
+#: lib/localize_playground_web/views/collation_view.ex:395
 #, elixir-autogen, icu-format
 msgid "Ignores accents and case."
 msgstr "Игнорирует акценты и регистр."
 
-#: lib/localize_playground_web/views/collation_view.ex:473
+#: lib/localize_playground_web/views/collation_view.ex:487
 #, elixir-autogen, icu-format
 msgid "Inserts a dedicated case comparison level. Lets primary strength still distinguish case."
 msgstr "Добавляет специальный уровень для сравнения регистра. Позволяет первичной сортировке различать регистр."
 
-#: lib/localize_playground_web/live/intervals_live.ex:129
+#: lib/localize_playground_web/live/intervals_live.ex:115
 #, elixir-autogen, icu-format
 msgid "Invalid date in range"
 msgstr "Недопустимая дата в диапазоне"
 
-#: lib/localize_playground_web/live/intervals_live.ex:147
+#: lib/localize_playground_web/live/intervals_live.ex:133
 #, elixir-autogen, icu-format
 msgid "Invalid date/time in range"
 msgstr "Недопустимая дата/время в диапазоне"
 
-#: lib/localize_playground_web/live/intervals_live.ex:138
+#: lib/localize_playground_web/live/intervals_live.ex:124
 #, elixir-autogen, icu-format
 msgid "Invalid time in range"
 msgstr "Недопустимое время в диапазоне"
 
-#: lib/localize_playground_web/views/collation_view.ex:459
+#: lib/localize_playground_web/views/collation_view.ex:473
 #, elixir-autogen, icu-format
 msgid "Lower first"
 msgstr "Строчные первыми"
 
-#: lib/localize_playground_web/views/collation_view.ex:461
+#: lib/localize_playground_web/views/collation_view.ex:475
 #, elixir-autogen, icu-format
 msgid "Max variable"
 msgstr "Макс. переменный"
 
-#: lib/localize_playground_web/views/collation_view.ex:479
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/views/collation_view.ex:493
+#, elixir-autogen, icu-format
 msgid "NFD normalization"
-msgstr "NFD-нормализация"
+msgstr "Нормализация NFD"
 
-#: lib/localize_playground_web/views/collation_view.ex:384
+#: lib/localize_playground_web/views/collation_view.ex:398
 #, elixir-autogen, icu-format
 msgid "Natural numbers"
 msgstr "Естественные числа"
 
-#: lib/localize_playground_web/views/collation_view.ex:450
+#: lib/localize_playground_web/views/collation_view.ex:464
 #, elixir-autogen, icu-format
 msgid "Non-ignorable (default)"
 msgstr "Неигнорируемый (по умолчанию)"
 
-#: lib/localize_playground_web/views/collation_view.ex:483
+#: lib/localize_playground_web/views/collation_view.ex:497
 #, elixir-autogen, icu-format
 msgid "Numeric mode"
 msgstr "Числовой режим"
 
-#: lib/localize_playground_web/live/collation_live.ex:497
+#: lib/localize_playground_web/live/collation_live.ex:480
 #, elixir-autogen, icu-format
 msgid "One word per line. Changing the language swaps in a fresh seed list; your edits are kept otherwise."
 msgstr "Одно слово на строку. Смена языка подменяет начальный список; иначе ваши правки сохраняются."
 
-#: lib/localize_playground_web/live/collation_live.ex:404
+#: lib/localize_playground_web/live/collation_live.ex:387
 #, elixir-autogen, icu-format
 msgid "One-click combinations of the options below. They replace any current overrides."
 msgstr "Комбинации опций ниже в один клик. Заменяют все текущие переопределения."
 
-#: lib/localize_playground_web/live/collation_live.ex:389
+#: lib/localize_playground_web/live/collation_live.ex:372
 #, elixir-autogen, icu-format
 msgid "Pairwise compare"
 msgstr "Попарное сравнение"
 
-#: lib/localize_playground_web/live/collation_live.ex:441
+#: lib/localize_playground_web/live/collation_live.ex:424
 #, elixir-autogen, icu-format
 msgid "Pick a script or group…"
 msgstr "Выберите скрипт или группу…"
 
-#: lib/localize_playground_web/views/collation_view.ex:438
+#: lib/localize_playground_web/views/collation_view.ex:452
 #, elixir-autogen, icu-format
 msgid "Primary — base letters only"
 msgstr "Первичный — только базовые буквы"
 
-#: lib/localize_playground_web/views/collation_view.ex:467
+#: lib/localize_playground_web/views/collation_view.ex:481
 #, elixir-autogen, icu-format
 msgid "Punctuation (default)"
 msgstr "Пунктуация (по умолчанию)"
 
-#: lib/localize_playground_web/views/collation_view.ex:441
+#: lib/localize_playground_web/views/collation_view.ex:455
 #, elixir-autogen, icu-format
 msgid "Quaternary — also punctuation"
 msgstr "Четвертичный — и пунктуация"
 
-#: lib/localize_playground_web/live/collation_live.ex:436
+#: lib/localize_playground_web/live/collation_live.ex:419
 #, elixir-autogen, icu-format
 msgid "Reorder groups of scripts relative to each other. Earlier entries sort first; anything not listed keeps its default position. Example: add {$script_a} then {$script_b} to make Cyrillic sort before Latin."
 msgstr "Переупорядочивайте группы скриптов друг относительно друга. Более ранние записи сортируются первыми; не перечисленные сохраняют свою позицию. Пример: добавьте {$script_a}, затем {$script_b}, чтобы кириллица сортировалась до латиницы."
 
-#: lib/localize_playground_web/live/dates_live.ex:599
+#: lib/localize_playground_web/live/dates_live.ex:601
 #, elixir-autogen, icu-format
 msgid "Requested skeleton"
 msgstr "Запрошенный скелет"
 
-#: lib/localize_playground_web/live/dates_live.ex:601
+#: lib/localize_playground_web/live/dates_live.ex:603
 #, elixir-autogen, icu-format
 msgid "Resolved skeleton"
 msgstr "Разрешённый скелет"
 
-#: lib/localize_playground_web/views/collation_view.ex:477
+#: lib/localize_playground_web/views/collation_view.ex:491
 #, elixir-autogen, icu-format
 msgid "Reverses the secondary level — the classic French accent rule."
 msgstr "Разворачивает вторичный уровень — классическое французское правило акцентов."
 
-#: lib/localize_playground_web/views/collation_view.ex:389
+#: lib/localize_playground_web/views/collation_view.ex:403
 #, elixir-autogen, icu-format
 msgid "Reverses the secondary level, the classic French accent rule."
 msgstr "Разворачивает вторичный уровень, классическое французское правило акцентов."
 
-#: lib/localize_playground_web/views/collation_view.ex:439
+#: lib/localize_playground_web/views/collation_view.ex:453
 #, elixir-autogen, icu-format
 msgid "Secondary — also accents"
 msgstr "Вторичный — и акценты"
 
-#: lib/localize_playground_web/views/collation_view.ex:451
+#: lib/localize_playground_web/views/collation_view.ex:465
 #, elixir-autogen, icu-format
 msgid "Shifted"
 msgstr "Сдвинутый"
 
-#: lib/localize_playground_web/live/collation_live.ex:383
+#: lib/localize_playground_web/live/collation_live.ex:366
 #, elixir-autogen, icu-format
 msgid "Show sort keys"
 msgstr "Показать ключи сортировки"
 
-#: lib/localize_playground_web/views/collation_view.ex:468
+#: lib/localize_playground_web/views/collation_view.ex:482
 #, elixir-autogen, icu-format
 msgid "Space"
 msgstr "Пробел"
 
-#: lib/localize_playground_web/views/collation_view.ex:383
+#: lib/localize_playground_web/views/collation_view.ex:397
 #, elixir-autogen, icu-format
 msgid "Spaces and punctuation drop to the lowest level."
 msgstr "Пробелы и пунктуация опускаются на самый низкий уровень."
 
-#: lib/localize_playground_web/views/collation_view.ex:432
+#: lib/localize_playground_web/views/collation_view.ex:446
 #, elixir-autogen, icu-format
 msgid "Strength"
 msgstr "Уровень"
 
-#: lib/localize_playground_web/live/numbers_live.ex:575
+#: lib/localize_playground_web/live/numbers_live.ex:670
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "Подтег"
 
-#: lib/localize_playground_web/views/collation_view.ex:440
+#: lib/localize_playground_web/views/collation_view.ex:454
 #, elixir-autogen, icu-format
 msgid "Tertiary — also case"
 msgstr "Третичный — и регистр"
 
-#: lib/localize_playground_web/live/intervals_live.ex:11
+#: lib/localize_playground_web/live/intervals_live.ex:12
 #, elixir-autogen, icu-format
 msgid "Time interval"
 msgstr "Интервал времени"
 
-#: lib/localize_playground_web/live/intervals_live.ex:188
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/live/intervals_live.ex:174
+#, elixir-autogen, icu-format
 msgid "To (HH:MM:SS)"
-msgstr "Время (ЧЧ:ММ:СС)"
+msgstr "До (HH:MM:SS)"
 
-#: lib/localize_playground_web/views/collation_view.ex:484
+#: lib/localize_playground_web/views/collation_view.ex:498
 #, elixir-autogen, icu-format
 msgid "Treat digit runs as numbers (so `item2` sorts before `item10`)."
 msgstr "Считать последовательности цифр числами (чтобы `item2` сортировался перед `item10`)."
 
-#: lib/localize_playground_web/views/collation_view.ex:458
+#: lib/localize_playground_web/views/collation_view.ex:472
 #, elixir-autogen, icu-format
 msgid "Upper first"
 msgstr "Прописные первыми"
 
-#: lib/localize_playground_web/views/collation_view.ex:386
+#: lib/localize_playground_web/views/collation_view.ex:400
 #, elixir-autogen, icu-format
 msgid "Uppercase first"
 msgstr "Прописные первыми"
 
-#: lib/localize_playground_web/views/collation_view.ex:454
+#: lib/localize_playground_web/views/collation_view.ex:468
 #, elixir-autogen, icu-format
 msgid "When strength ≥ tertiary, whether uppercase or lowercase sorts first."
 msgstr "При уровне ≥ третичный: сортируются ли сначала прописные или строчные."
 
-#: lib/localize_playground_web/views/collation_view.ex:445
+#: lib/localize_playground_web/views/collation_view.ex:459
 #, elixir-autogen, icu-format
 msgid "Whether punctuation and whitespace carry weight. `Shifted` pushes them to the last level."
 msgstr "Учитываются ли пунктуация и пробелы. `Сдвинутый` переносит их на последний уровень."
 
-#: lib/localize_playground_web/views/collation_view.ex:462
+#: lib/localize_playground_web/views/collation_view.ex:476
 #, elixir-autogen, icu-format
 msgid "Which classes of characters are treated as variable-weight when alternate = shifted."
 msgstr "Какие классы символов считаются переменно-взвешенными при alternate = shifted."
 
-#: lib/localize_playground_web/live/dates_live.ex:454
-#: lib/localize_playground_web/live/units_live.ex:12
-#: lib/localize_playground_web/live/units_live.ex:36
+#: lib/localize_playground_web/live/dates_live.ex:456
+#: lib/localize_playground_web/live/units_live.ex:13
+#: lib/localize_playground_web/live/units_live.ex:37
 #, elixir-autogen, icu-format
 msgid "(none)"
 msgstr "(нет)"
 
-#: lib/localize_playground_web/live/units_live.ex:381
-#: lib/localize_playground_web/live/units_live.ex:411
-#: lib/localize_playground_web/live/units_live.ex:442
+#: lib/localize_playground_web/live/units_live.ex:335
+#: lib/localize_playground_web/live/units_live.ex:365
+#: lib/localize_playground_web/live/units_live.ex:396
 #, elixir-autogen, icu-format
 msgid "Category"
 msgstr "Категория"
 
-#: lib/localize_playground_web/live/units_live.ex:401
+#: lib/localize_playground_web/live/units_live.ex:355
 #, elixir-autogen, icu-format
 msgid "Display name"
 msgstr "Отображаемое имя"
 
-#: lib/localize_playground_web/live/units_live.ex:479
+#: lib/localize_playground_web/live/units_live.ex:433
 #, elixir-autogen, icu-format
 msgid "Locale {$locale} → measurement system {$system}."
 msgstr "Локаль {$locale} → система измерений {$system}."
 
-#: lib/localize_playground_web/live/units_live.ex:48
+#: lib/localize_playground_web/live/units_live.ex:49
 #, elixir-autogen, icu-format
 msgid "Metric (SI)"
 msgstr "Метрическая (СИ)"
 
-#: lib/localize_playground_web/live/units_live.ex:365
-#: lib/localize_playground_web/live/units_live.ex:426
+#: lib/localize_playground_web/live/units_live.ex:319
+#: lib/localize_playground_web/live/units_live.ex:380
 #, elixir-autogen, icu-format
 msgid "Power"
 msgstr "Степень"
 
-#: lib/localize_playground_web/live/units_live.ex:373
-#: lib/localize_playground_web/live/units_live.ex:434
+#: lib/localize_playground_web/live/units_live.ex:327
+#: lib/localize_playground_web/live/units_live.ex:388
 #, elixir-autogen, icu-format
 msgid "Prefix"
 msgstr "Приставка"
 
-#: lib/localize_playground_web/live/units_live.ex:456
+#: lib/localize_playground_web/live/units_live.ex:410
 #, elixir-autogen, icu-format
 msgid "Target unit"
 msgstr "Целевая единица"
 
-#: lib/localize_playground_web/live/units_live.ex:50
+#: lib/localize_playground_web/live/units_live.ex:51
 #, elixir-autogen, icu-format
 msgid "UK imperial"
 msgstr "Британская имперская"
 
-#: lib/localize_playground_web/live/units_live.ex:49
+#: lib/localize_playground_web/live/units_live.ex:50
 #, elixir-autogen, icu-format
 msgid "US customary"
 msgstr "Американская"
 
-#: lib/localize_playground_web/live/units_live.ex:338
-#: lib/localize_playground_web/live/units_live.ex:349
-#: lib/localize_playground_web/live/units_live.ex:387
-#: lib/localize_playground_web/live/units_live.ex:448
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/live/units_live.ex:292
+#: lib/localize_playground_web/live/units_live.ex:303
+#: lib/localize_playground_web/live/units_live.ex:341
+#: lib/localize_playground_web/live/units_live.ex:402
+#, elixir-autogen, icu-format
 msgid "Unit"
-msgstr "Единицы"
+msgstr "Единица"
 
-#: lib/localize_playground_web/live/units_live.ex:399
+#: lib/localize_playground_web/live/units_live.ex:353
 #, elixir-autogen, icu-format
 msgid "Unit name"
 msgstr "Имя единицы"
 
-#: lib/localize_playground_web/live/units_live.ex:15
+#: lib/localize_playground_web/live/units_live.ex:16
 #, elixir-autogen, icu-format
 msgid "atto (10⁻¹⁸)"
 msgstr "atto (10⁻¹⁸)"
 
-#: lib/localize_playground_web/live/units_live.ex:21
+#: lib/localize_playground_web/live/units_live.ex:22
 #, elixir-autogen, icu-format
 msgid "centi (10⁻²)"
 msgstr "centi (10⁻²)"
 
-#: lib/localize_playground_web/live/units_live.ex:38
+#: lib/localize_playground_web/live/units_live.ex:39
 #, elixir-autogen, icu-format
 msgid "cubic (x³)"
 msgstr "cubic (x³)"
 
-#: lib/localize_playground_web/live/units_live.ex:22
+#: lib/localize_playground_web/live/units_live.ex:23
 #, elixir-autogen, icu-format
 msgid "deci (10⁻¹)"
 msgstr "deci (10⁻¹)"
 
-#: lib/localize_playground_web/live/units_live.ex:23
+#: lib/localize_playground_web/live/units_live.ex:24
 #, elixir-autogen, icu-format
 msgid "deka (10¹)"
 msgstr "deka (10¹)"
 
-#: lib/localize_playground_web/live/units_live.ex:30
+#: lib/localize_playground_web/live/units_live.ex:31
 #, elixir-autogen, icu-format
 msgid "exa (10¹⁸)"
 msgstr "exa (10¹⁸)"
 
-#: lib/localize_playground_web/live/units_live.ex:16
+#: lib/localize_playground_web/live/units_live.ex:17
 #, elixir-autogen, icu-format
 msgid "femto (10⁻¹⁵)"
 msgstr "femto (10⁻¹⁵)"
 
-#: lib/localize_playground_web/live/units_live.ex:27
+#: lib/localize_playground_web/live/units_live.ex:28
 #, elixir-autogen, icu-format
 msgid "giga (10⁹)"
 msgstr "giga (10⁹)"
 
-#: lib/localize_playground_web/live/units_live.ex:24
+#: lib/localize_playground_web/live/units_live.ex:25
 #, elixir-autogen, icu-format
 msgid "hecto (10²)"
 msgstr "hecto (10²)"
 
-#: lib/localize_playground_web/live/units_live.ex:25
+#: lib/localize_playground_web/live/units_live.ex:26
 #, elixir-autogen, icu-format
 msgid "kilo (10³)"
 msgstr "kilo (10³)"
 
-#: lib/localize_playground_web/live/units_live.ex:26
+#: lib/localize_playground_web/live/units_live.ex:27
 #, elixir-autogen, icu-format
 msgid "mega (10⁶)"
 msgstr "mega (10⁶)"
 
-#: lib/localize_playground_web/live/units_live.ex:19
+#: lib/localize_playground_web/live/units_live.ex:20
 #, elixir-autogen, icu-format
 msgid "micro (10⁻⁶)"
 msgstr "micro (10⁻⁶)"
 
-#: lib/localize_playground_web/live/units_live.ex:20
+#: lib/localize_playground_web/live/units_live.ex:21
 #, elixir-autogen, icu-format
 msgid "milli (10⁻³)"
 msgstr "milli (10⁻³)"
 
-#: lib/localize_playground_web/live/units_live.ex:18
+#: lib/localize_playground_web/live/units_live.ex:19
 #, elixir-autogen, icu-format
 msgid "nano (10⁻⁹)"
 msgstr "nano (10⁻⁹)"
 
-#: lib/localize_playground_web/live/units_live.ex:29
+#: lib/localize_playground_web/live/units_live.ex:30
 #, elixir-autogen, icu-format
 msgid "peta (10¹⁵)"
 msgstr "peta (10¹⁵)"
 
-#: lib/localize_playground_web/live/units_live.ex:17
+#: lib/localize_playground_web/live/units_live.ex:18
 #, elixir-autogen, icu-format
 msgid "pico (10⁻¹²)"
 msgstr "pico (10⁻¹²)"
 
-#: lib/localize_playground_web/live/units_live.ex:39
+#: lib/localize_playground_web/live/units_live.ex:40
 #, elixir-autogen, icu-format
 msgid "pow4 (x⁴)"
 msgstr "pow4 (x⁴)"
 
-#: lib/localize_playground_web/live/units_live.ex:40
+#: lib/localize_playground_web/live/units_live.ex:41
 #, elixir-autogen, icu-format
 msgid "pow5 (x⁵)"
 msgstr "pow5 (x⁵)"
 
-#: lib/localize_playground_web/live/units_live.ex:41
+#: lib/localize_playground_web/live/units_live.ex:42
 #, elixir-autogen, icu-format
 msgid "pow6 (x⁶)"
 msgstr "pow6 (x⁶)"
 
-#: lib/localize_playground_web/live/units_live.ex:42
+#: lib/localize_playground_web/live/units_live.ex:43
 #, elixir-autogen, icu-format
 msgid "pow7 (x⁷)"
 msgstr "pow7 (x⁷)"
 
-#: lib/localize_playground_web/live/units_live.ex:43
+#: lib/localize_playground_web/live/units_live.ex:44
 #, elixir-autogen, icu-format
 msgid "pow8 (x⁸)"
 msgstr "pow8 (x⁸)"
 
-#: lib/localize_playground_web/live/units_live.ex:44
+#: lib/localize_playground_web/live/units_live.ex:45
 #, elixir-autogen, icu-format
 msgid "pow9 (x⁹)"
 msgstr "pow9 (x⁹)"
 
-#: lib/localize_playground_web/live/units_live.ex:37
+#: lib/localize_playground_web/live/units_live.ex:38
 #, elixir-autogen, icu-format
 msgid "square (x²)"
 msgstr "square (x²)"
 
-#: lib/localize_playground_web/live/units_live.ex:28
+#: lib/localize_playground_web/live/units_live.ex:29
 #, elixir-autogen, icu-format
 msgid "tera (10¹²)"
 msgstr "tera (10¹²)"
 
-#: lib/localize_playground_web/live/units_live.ex:13
+#: lib/localize_playground_web/live/units_live.ex:14
 #, elixir-autogen, icu-format
 msgid "yocto (10⁻²⁴)"
 msgstr "yocto (10⁻²⁴)"
 
-#: lib/localize_playground_web/live/units_live.ex:32
+#: lib/localize_playground_web/live/units_live.ex:33
 #, elixir-autogen, icu-format
 msgid "yotta (10²⁴)"
 msgstr "yotta (10²⁴)"
 
-#: lib/localize_playground_web/live/units_live.ex:14
+#: lib/localize_playground_web/live/units_live.ex:15
 #, elixir-autogen, icu-format
 msgid "zepto (10⁻²¹)"
 msgstr "zepto (10⁻²¹)"
 
-#: lib/localize_playground_web/live/units_live.ex:31
+#: lib/localize_playground_web/live/units_live.ex:32
 #, elixir-autogen, icu-format
 msgid "zetta (10²¹)"
 msgstr "zetta (10²¹)"
 
-#: lib/localize_playground_web/live/dates_live.ex:51
+#: lib/localize_playground_web/live/dates_live.ex:52
 #, elixir-autogen, icu-format
 msgid "12-hour (h11) — 0–11"
 msgstr "12 часов (h11) — 0–11"
 
-#: lib/localize_playground_web/live/dates_live.ex:49
+#: lib/localize_playground_web/live/dates_live.ex:50
 #, elixir-autogen, icu-format
 msgid "12-hour (h12) — 1–12"
 msgstr "12 часов (h12) — 1–12"
 
-#: lib/localize_playground_web/live/dates_live.ex:50
+#: lib/localize_playground_web/live/dates_live.ex:51
 #, elixir-autogen, icu-format
 msgid "24-hour (h23) — 0–23"
 msgstr "24 часа (h23) — 0–23"
 
-#: lib/localize_playground_web/live/dates_live.ex:52
+#: lib/localize_playground_web/live/dates_live.ex:53
 #, elixir-autogen, icu-format
 msgid "24-hour (h24) — 1–24"
 msgstr "24 часа (h24) — 1–24"
 
-#: lib/localize_playground_web/live/dates_live.ex:447
+#: lib/localize_playground_web/live/dates_live.ex:449
 #, elixir-autogen, icu-format
 msgid "Add a trailing Z or ±HH:MM offset to format as a DateTime with time zone."
 msgstr "Добавьте Z или ±HH:MM в конце, чтобы форматировать как DateTime с часовым поясом."
 
-#: lib/localize_playground_web/live/dates_live.ex:510
+#: lib/localize_playground_web/live/dates_live.ex:512
 #, elixir-autogen, icu-format
 msgid "All CLDR skeletons for date, time, and datetime."
 msgstr "Все скелеты CLDR для даты, времени и даты-времени."
 
-#: lib/localize_playground_web/live/messages_live.ex:395
+#: lib/localize_playground_web/live/messages_live.ex:416
 #, elixir-autogen, icu-format
 msgid "Binding error:"
 msgstr "Ошибка привязки:"
 
-#: lib/localize_playground_web/live/lists_live.ex:241
-#: lib/localize_playground_web/live/messages_live.ex:316
+#: lib/localize_playground_web/live/lists_live.ex:229
+#: lib/localize_playground_web/live/messages_live.ex:337
 #, elixir-autogen, icu-format
 msgid "Examples"
 msgstr "Примеры"
 
-#: lib/localize_playground_web/live/dates_live.ex:48
+#: lib/localize_playground_web/live/dates_live.ex:49
 #, elixir-autogen, icu-format
 msgid "Locale default"
 msgstr "По умолчанию для локали"
 
-#: lib/localize_playground_web/live/dates_live.ex:37
+#: lib/localize_playground_web/live/dates_live.ex:38
 #, elixir-autogen, icu-format
 msgid "Locale skeletons"
 msgstr "Скелеты локали"
 
-#: lib/localize_playground_web/live/messages_live.ex:300
-#, elixir-autogen, icu-format, fuzzy
+#: lib/localize_playground_web/live/messages_live.ex:321
+#, elixir-autogen, icu-format
 msgid "Message"
-msgstr "Сообщения"
+msgstr "Сообщение"
 
-#: lib/localize_playground_web/live/dates_live.ex:451
+#: lib/localize_playground_web/live/dates_live.ex:453
 #, elixir-autogen, icu-format
 msgid "Picks an IANA zone and calls DateTime.shift_zone/2."
 msgstr "Выбирает зону IANA и вызывает DateTime.shift_zone/2."
 
-#: lib/localize_playground_web/live/dates_live.ex:503
-#: lib/localize_playground_web/live/dates_live.ex:515
+#: lib/localize_playground_web/live/dates_live.ex:505
+#: lib/localize_playground_web/live/dates_live.ex:517
 #, elixir-autogen, icu-format
 msgid "Prefer"
 msgstr "Предпочитать"
 
-#: lib/localize_playground_web/live/dates_live.ex:451
+#: lib/localize_playground_web/live/dates_live.ex:453
 #, elixir-autogen, icu-format
 msgid "Shift to time zone"
 msgstr "Сдвинуть в часовой пояс"
 
-#: lib/localize_playground_web/live/dates_live.ex:32
+#: lib/localize_playground_web/live/dates_live.ex:33
 #, elixir-autogen, icu-format
 msgid "Standard format"
 msgstr "Стандартный формат"
 
-#: lib/localize_playground_web/live/dates_live.ex:505
-#: lib/localize_playground_web/live/dates_live.ex:517
+#: lib/localize_playground_web/live/dates_live.ex:507
+#: lib/localize_playground_web/live/dates_live.ex:519
 #, elixir-autogen, icu-format
 msgid "Unicode (recommended)"
 msgstr "Unicode (рекомендуется)"
 
-#: lib/localize_playground_web/live/messages_live.ex:330
+#: lib/localize_playground_web/live/messages_live.ex:351
 #, elixir-autogen, icu-format
 msgid "📖 Open MF2 syntax reference"
 msgstr "📖 Открыть справку синтаксиса MF2"
 
-#: lib/localize_playground_web/live/dates_live.ex:527
+#: lib/localize_playground_web/live/dates_live.ex:529
 #, elixir-autogen, icu-format
 msgid "📖 Open pattern reference panel"
 msgstr "📖 Открыть панель справки шаблонов"
 
-#: lib/localize_playground_web/live/lists_live.ex:28
+#: lib/localize_playground_web/live/lists_live.ex:29
 #, elixir-autogen, icu-format
 msgid "\"1 foot, 3 inches\" — for combining measurement unit values."
 msgstr "\"1 foot, 3 inches\" — для объединения значений единиц измерения."
 
-#: lib/localize_playground_web/live/lists_live.ex:30
+#: lib/localize_playground_web/live/lists_live.ex:31
 #, elixir-autogen, icu-format
 msgid "\"1 ft, 3 in\" — shorter unit combination."
 msgstr "\"1 ft, 3 in\" — более короткая комбинация единиц."
 
-#: lib/localize_playground_web/live/lists_live.ex:32
+#: lib/localize_playground_web/live/lists_live.ex:33
 #, elixir-autogen, icu-format
 msgid "\"1ft 3in\" — narrowest unit combination."
 msgstr "\"1ft 3in\" — самая узкая комбинация единиц."
 
-#: lib/localize_playground_web/live/lists_live.ex:19
+#: lib/localize_playground_web/live/lists_live.ex:20
 #, elixir-autogen, icu-format
 msgid "\"A, B, and C\" — default conjunctive list (long width)."
 msgstr "\"A, B и C\" — соединительный список по умолчанию (длинная ширина)."
 
-#: lib/localize_playground_web/live/lists_live.ex:24
+#: lib/localize_playground_web/live/lists_live.ex:25
 #, elixir-autogen, icu-format
 msgid "\"A, B, or C\" — default disjunctive list."
 msgstr "\"A, B или C\" — разделительный список по умолчанию."
 
-#: lib/localize_playground_web/live/calendars_live.ex:312
+#: lib/localize_playground_web/live/calendars_live.ex:322
 #, elixir-autogen, icu-format
 msgid "AM/PM plus CLDR's flexible day-period set: :morning1, :afternoon1, :evening1, :night1, etc. Not every locale defines every period."
 msgstr "AM/PM плюс гибкий набор периодов суток CLDR: :morning1, :afternoon1, :evening1, :night1 и т. д. Не каждая локаль определяет каждый период."
 
-#: lib/localize_playground_web/live/calendars_live.ex:267
+#: lib/localize_playground_web/live/calendars_live.ex:277
 #, elixir-autogen, icu-format
 msgid "Affects capitalisation + choice of variant."
 msgstr "Влияет на регистр и выбор варианта."
 
-#: lib/localize_playground_web/live/lists_live.ex:236
+#: lib/localize_playground_web/live/lists_live.ex:224
 #, elixir-autogen, icu-format
 msgid "CLDR list patterns use four slots — start, middle, end, and the special two-item pattern for lists of exactly two. `{0}` and `{1}` are substituted with list elements."
 msgstr "Шаблоны списков CLDR используют четыре слота — начало, середину, конец и специальный шаблон для списков ровно из двух элементов. `{0}` и `{1}` заменяются элементами списка."
 
-#: lib/localize_playground_web/live/lists_live.ex:217
+#: lib/localize_playground_web/live/lists_live.ex:205
 #, elixir-autogen, icu-format
 msgid "CLDR provides three list families — standard (conjunctive), or (disjunctive), and unit (measurement) — each in three widths. Pick a style below to see how the join pattern changes."
 msgstr "CLDR предоставляет три семейства списков — standard (соединительное), or (разделительное) и unit (единицы измерения) — каждое в трёх вариантах ширины. Выберите стиль ниже, чтобы увидеть, как меняется шаблон соединения."
 
-#: lib/localize_playground_web/live/calendars_live.ex:326
+#: lib/localize_playground_web/live/calendars_live.ex:336
 #, elixir-autogen, icu-format
 msgid "CLDR tracks per-territory week conventions: which day starts the week, how many days the first week of the year must contain, and which days are weekend."
 msgstr "CLDR отслеживает недельные соглашения по территориям: с какого дня начинается неделя, сколько дней должно быть в первой неделе года и какие дни считаются выходными."
 
-#: lib/localize_playground_web/live/calendars_live.ex:277
+#: lib/localize_playground_web/live/calendars_live.ex:287
 #, elixir-autogen, icu-format
 msgid "Calendar system"
 msgstr "Календарная система"
 
-#: lib/localize_playground_web/live/calendars_live.ex:267
+#: lib/localize_playground_web/live/calendars_live.ex:277
 #, elixir-autogen, icu-format
 msgid "Context"
 msgstr "Контекст"
 
-#: lib/localize_playground_web/live/calendars_live.ex:317
+#: lib/localize_playground_web/live/calendars_live.ex:327
 #, elixir-autogen, icu-format
 msgid "Date-time field names"
 msgstr "Имена полей даты-времени"
 
-#: lib/localize_playground_web/live/calendars_live.ex:296
+#: lib/localize_playground_web/live/calendars_live.ex:306
 #, elixir-autogen, icu-format
 msgid "Day"
 msgstr "День"
 
-#: lib/localize_playground_web/live/calendars_live.ex:310
+#: lib/localize_playground_web/live/calendars_live.ex:320
 #, elixir-autogen, icu-format
 msgid "Day periods"
 msgstr "Периоды дня"
 
-#: lib/localize_playground_web/live/calendars_live.ex:292
+#: lib/localize_playground_web/live/calendars_live.ex:302
 #, elixir-autogen, icu-format
 msgid "Days of week"
 msgstr "Дни недели"
 
-#: lib/localize_playground_web/live/calendars_live.ex:305
+#: lib/localize_playground_web/live/calendars_live.ex:315
 #, elixir-autogen, icu-format
 msgid "Each calendar defines its own era sequence. E.g., :japanese has Meiji, Taisho, Shōwa, Heisei, Reiwa; :gregorian has BC / AD."
 msgstr "Каждый календарь определяет собственную последовательность эр. Например, у :japanese есть Мэйдзи, Тайсё, Сёва, Хэйсэй и Рэйва; у :gregorian — до н. э. / н. э."
 
-#: lib/localize_playground_web/live/lists_live.ex:210
+#: lib/localize_playground_web/live/lists_live.ex:198
 #, elixir-autogen, icu-format
 msgid "Each line becomes one element in the list."
 msgstr "Каждая строка становится отдельным элементом списка."
 
-#: lib/localize_playground_web/live/lists_live.ex:301
+#: lib/localize_playground_web/live/lists_live.ex:289
 #, elixir-autogen, icu-format
 msgid "End"
 msgstr "Конец"
 
-#: lib/localize_playground_web/live/calendars_live.ex:307
+#: lib/localize_playground_web/live/calendars_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Era"
 msgstr "Эра"
 
-#: lib/localize_playground_web/live/calendars_live.ex:303
+#: lib/localize_playground_web/live/calendars_live.ex:313
 #, elixir-autogen, icu-format
 msgid "Eras"
 msgstr "Эры"
 
-#: lib/localize_playground_web/live/calendars_live.ex:294
+#: lib/localize_playground_web/live/calendars_live.ex:304
 #, elixir-autogen, icu-format
 msgid "ISO 8601 day numbers: 1 = Monday through 7 = Sunday. The first day varies by locale — see the Week info panel below."
 msgstr "Номера дней по ISO 8601: 1 = понедельник и до 7 = воскресенье. Первый день зависит от локали — см. панель сведений о неделе ниже."
 
-#: lib/localize_playground_web/live/lists_live.ex:210
+#: lib/localize_playground_web/live/lists_live.ex:198
 #, elixir-autogen, icu-format
 msgid "Items (one per line)"
 msgstr "Элементы (по одному на строку)"
 
-#: lib/localize_playground_web/live/lists_live.ex:215
+#: lib/localize_playground_web/live/lists_live.ex:203
 #, elixir-autogen, icu-format
 msgid "List style"
 msgstr "Стиль списка"
 
-#: lib/localize_playground_web/live/calendars_live.ex:244
+#: lib/localize_playground_web/live/calendars_live.ex:252
 #, elixir-autogen, icu-format
 msgid "Locale & calendar"
 msgstr "Локаль и календарь"
 
-#: lib/localize_playground_web/live/calendars_live.ex:319
+#: lib/localize_playground_web/live/calendars_live.ex:329
 #, elixir-autogen, icu-format
 msgid "Localized labels for the individual fields — useful for form captions, error messages, and chrono-aware UIs."
 msgstr "Локализованные подписи отдельных полей — полезны для подписей форм, сообщений об ошибках и интерфейсов, учитывающих время."
 
-#: lib/localize_playground_web/live/calendars_live.ex:380
+#: lib/localize_playground_web/live/calendars_live.ex:390
 #, elixir-autogen, icu-format
 msgid "Localized name"
 msgstr "Локализованное имя"
 
-#: lib/localize_playground_web/live/lists_live.ex:299
+#: lib/localize_playground_web/live/lists_live.ex:287
 #, elixir-autogen, icu-format
 msgid "Middle"
 msgstr "Середина"
 
-#: lib/localize_playground_web/live/calendars_live.ex:333
+#: lib/localize_playground_web/live/calendars_live.ex:343
 #, elixir-autogen, icu-format
 msgid "Minimum days in first week"
 msgstr "Мин. дней в первой неделе"
 
-#: lib/localize_playground_web/live/calendars_live.ex:289
+#: lib/localize_playground_web/live/calendars_live.ex:299
 #, elixir-autogen, icu-format
 msgid "Month"
 msgstr "Месяц"
 
-#: lib/localize_playground_web/live/calendars_live.ex:287
+#: lib/localize_playground_web/live/calendars_live.ex:297
 #, elixir-autogen, icu-format
 msgid "Month numbers are 1-based. Some calendars (e.g. Hebrew) have 13 months."
 msgstr "Номера месяцев начинаются с 1. В некоторых календарях (например, в еврейском) 13 месяцев."
 
-#: lib/localize_playground_web/live/calendars_live.ex:285
+#: lib/localize_playground_web/live/calendars_live.ex:295
 #, elixir-autogen, icu-format
 msgid "Months"
 msgstr "Месяцы"
 
-#: lib/localize_playground_web/live/lists_live.ex:23
+#: lib/localize_playground_web/live/lists_live.ex:24
 #, elixir-autogen, icu-format
 msgid "Narrowest conjunctive form — may omit conjunction altogether."
 msgstr "Самая узкая соединительная форма — может полностью опустить союз."
 
-#: lib/localize_playground_web/live/lists_live.ex:26
+#: lib/localize_playground_web/live/lists_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Narrowest disjunctive form."
 msgstr "Самая узкая разделительная форма."
 
-#: lib/localize_playground_web/live/lists_live.ex:234
+#: lib/localize_playground_web/live/lists_live.ex:222
 #, elixir-autogen, icu-format
 msgid "Pattern for this locale × style"
 msgstr "Шаблон для этой локали × стиля"
 
-#: lib/localize_playground_web/live/calendars_live.ex:314
+#: lib/localize_playground_web/live/calendars_live.ex:324
 #, elixir-autogen, icu-format
 msgid "Period"
 msgstr "Период"
 
-#: lib/localize_playground_web/live/calendars_live.ex:300
+#: lib/localize_playground_web/live/calendars_live.ex:310
 #, elixir-autogen, icu-format
 msgid "Quarter"
 msgstr "Квартал"
 
-#: lib/localize_playground_web/live/calendars_live.ex:299
+#: lib/localize_playground_web/live/calendars_live.ex:309
 #, elixir-autogen, icu-format
 msgid "Quarters"
 msgstr "Кварталы"
 
-#: lib/localize_playground_web/live/lists_live.ex:25
+#: lib/localize_playground_web/live/lists_live.ex:26
 #, elixir-autogen, icu-format
 msgid "Shorter disjunctive form."
 msgstr "Более короткая разделительная форма."
 
-#: lib/localize_playground_web/live/lists_live.ex:21
+#: lib/localize_playground_web/live/lists_live.ex:22
 #, elixir-autogen, icu-format
 msgid "Shorter punctuation and conjunction form of standard."
 msgstr "Более короткая форма пунктуации и союза для standard."
 
-#: lib/localize_playground_web/live/lists_live.ex:297
+#: lib/localize_playground_web/live/lists_live.ex:285
 #, elixir-autogen, icu-format
 msgid "Start"
 msgstr "Начало"
 
-#: lib/localize_playground_web/live/calendars_live.ex:259
+#: lib/localize_playground_web/live/calendars_live.ex:269
 #, elixir-autogen, icu-format
 msgid "Style / width"
 msgstr "Стиль / ширина"
 
-#: lib/localize_playground_web/live/calendars_live.ex:279
+#: lib/localize_playground_web/live/calendars_live.ex:289
 #, elixir-autogen, icu-format
 msgid "The localized display name of the calendar system itself — derived from CLDR via Localize.Calendar.display_name/3."
 msgstr "Локализованное отображаемое название самой календарной системы — получено из CLDR через Localize.Calendar.display_name/3."
 
-#: lib/localize_playground_web/live/lists_live.ex:230
+#: lib/localize_playground_web/live/lists_live.ex:218
 #, elixir-autogen, icu-format
 msgid "Treat the last joiner as middle (omit the final conjunction)"
 msgstr "Считать последний соединитель средним (опускать финальный союз)"
 
-#: lib/localize_playground_web/live/calendars_live.ex:253
-#, elixir-autogen, icu-format
-msgid "Try :japanese, :hebrew, :islamic, :buddhist, :ethiopic…"
-msgstr "Попробуйте :japanese, :hebrew, :islamic, :buddhist, :ethiopic…"
-
-#: lib/localize_playground_web/live/lists_live.ex:303
+#: lib/localize_playground_web/live/lists_live.ex:291
 #, elixir-autogen, icu-format
 msgid "Two (special)"
 msgstr "Два (особый)"
 
-#: lib/localize_playground_web/live/calendars_live.ex:324
+#: lib/localize_playground_web/live/calendars_live.ex:334
 #, elixir-autogen, icu-format
 msgid "Week info for the locale's territory"
 msgstr "Информация о неделе для территории локали"
 
-#: lib/localize_playground_web/live/calendars_live.ex:337
-#: lib/localize_playground_web/live/lists_live.ex:39
+#: lib/localize_playground_web/live/calendars_live.ex:347
+#: lib/localize_playground_web/live/lists_live.ex:40
 #, elixir-autogen, icu-format
 msgid "Weekdays"
 msgstr "Будние дни"
 
-#: lib/localize_playground_web/live/calendars_live.ex:335
+#: lib/localize_playground_web/live/calendars_live.ex:345
 #, elixir-autogen, icu-format
 msgid "Weekend"
 msgstr "Выходные"
@@ -2021,17 +2025,17 @@ msgstr "format — используется внутри даты (\"в поне
 msgid "narrow — e.g. \"J\""
 msgstr "narrow — например, \"Я\""
 
-#: lib/localize_playground_web/live/lists_live.ex:24
+#: lib/localize_playground_web/live/lists_live.ex:25
 #, elixir-autogen, icu-format
 msgid "or"
 msgstr "or"
 
-#: lib/localize_playground_web/live/lists_live.ex:26
+#: lib/localize_playground_web/live/lists_live.ex:27
 #, elixir-autogen, icu-format
 msgid "or_narrow"
 msgstr "or_narrow"
 
-#: lib/localize_playground_web/live/lists_live.ex:25
+#: lib/localize_playground_web/live/lists_live.ex:26
 #, elixir-autogen, icu-format
 msgid "or_short"
 msgstr "or_short"
@@ -2046,32 +2050,32 @@ msgstr "short — только названия дней (вс/пн)"
 msgid "stand_alone — standalone capitalisation (\"Monday\")"
 msgstr "stand_alone — самостоятельная форма с заглавной буквы (\"Понедельник\")"
 
-#: lib/localize_playground_web/live/lists_live.ex:18
+#: lib/localize_playground_web/live/lists_live.ex:19
 #, elixir-autogen, icu-format
 msgid "standard"
 msgstr "standard"
 
-#: lib/localize_playground_web/live/lists_live.ex:22
+#: lib/localize_playground_web/live/lists_live.ex:23
 #, elixir-autogen, icu-format
 msgid "standard_narrow"
 msgstr "standard_narrow"
 
-#: lib/localize_playground_web/live/lists_live.ex:20
+#: lib/localize_playground_web/live/lists_live.ex:21
 #, elixir-autogen, icu-format
 msgid "standard_short"
 msgstr "standard_short"
 
-#: lib/localize_playground_web/live/lists_live.ex:27
+#: lib/localize_playground_web/live/lists_live.ex:28
 #, elixir-autogen, icu-format
 msgid "unit"
 msgstr "unit"
 
-#: lib/localize_playground_web/live/lists_live.ex:31
+#: lib/localize_playground_web/live/lists_live.ex:32
 #, elixir-autogen, icu-format
 msgid "unit_narrow"
 msgstr "unit_narrow"
 
-#: lib/localize_playground_web/live/lists_live.ex:29
+#: lib/localize_playground_web/live/lists_live.ex:30
 #, elixir-autogen, icu-format
 msgid "unit_short"
 msgstr "unit_short"
@@ -2081,287 +2085,287 @@ msgstr "unit_short"
 msgid "wide — e.g. \"January\""
 msgstr "wide — например, \"январь\""
 
-#: lib/localize_playground_web/live/lists_live.ex:209
+#: lib/localize_playground_web/live/lists_live.ex:197
 #, elixir-autogen, icu-format
 msgid "Items"
 msgstr "Элементы"
 
-#: lib/localize_playground_web/live/lists_live.ex:45
+#: lib/localize_playground_web/live/lists_live.ex:46
 #, elixir-autogen, icu-format
 msgid "Many items"
 msgstr "Много элементов"
 
-#: lib/localize_playground_web/live/lists_live.ex:43
+#: lib/localize_playground_web/live/lists_live.ex:44
 #, elixir-autogen, icu-format
 msgid "Mixed types"
 msgstr "Смешанные типы"
 
-#: lib/localize_playground_web/live/lists_live.ex:36
+#: lib/localize_playground_web/live/lists_live.ex:37
 #, elixir-autogen, icu-format
 msgid "Three colours"
 msgstr "Три цвета"
 
-#: lib/localize_playground_web/live/lists_live.ex:37
+#: lib/localize_playground_web/live/lists_live.ex:38
 #, elixir-autogen, icu-format
 msgid "Two choices"
 msgstr "Два варианта"
 
-#: lib/localize_playground_web/components/layouts/app.html.heex:49
+#: lib/localize_playground_web/components/layouts/app.html.heex:57
 #, elixir-autogen, icu-format
 msgid "Provide feedback"
 msgstr "Оставить отзыв"
 
-#: lib/localize_playground_web/views/collation_view.ex:337
+#: lib/localize_playground_web/views/collation_view.ex:351
 #, elixir-autogen, icu-format
 msgid "Arabic follows the abjadi order; hamza-bearing forms (أ, إ, آ) normalise to alif at primary strength."
 msgstr "Арабский следует порядку абджади; формы с хамзой (أ, إ, آ) при первичной силе нормализуются в алиф."
 
-#: lib/localize_playground_web/views/collation_view.ex:350
+#: lib/localize_playground_web/views/collation_view.ex:364
 #, elixir-autogen, icu-format
 msgid "Devanagari vowel + consonant order; vowel signs collate with their independent forms."
 msgstr "Порядок гласных и согласных деванагари; знаки гласных сортируются вместе со своими самостоятельными формами."
 
-#: lib/localize_playground_web/views/collation_view.ex:322
+#: lib/localize_playground_web/views/collation_view.ex:336
 #, elixir-autogen, icu-format
 msgid "Digraphs cs / gy / ly / ny / sz / zs each behave as single letters between their base letters."
 msgstr "Диграфы cs / gy / ly / ny / sz / zs ведут себя как отдельные буквы между своими базовыми буквами."
 
-#: lib/localize_playground_web/views/collation_view.ex:286
+#: lib/localize_playground_web/views/collation_view.ex:300
 #, elixir-autogen, icu-format
 msgid "Digraphs dž, lj, nj each act as a single letter — lj sorts between l and m, not inside l."
 msgstr "Диграфы dž, lj, nj считаются одной буквой каждый — lj сортируется между l и m, а не внутри l."
 
-#: lib/localize_playground_web/views/collation_view.ex:327
+#: lib/localize_playground_web/views/collation_view.ex:341
 #, elixir-autogen, icu-format
 msgid "Dotted İ / i vs dotless I / ı — these are different letters in Turkish, never collapsed."
 msgstr "С точкой İ / i и без точки I / ı — в турецком это разные буквы и они никогда не смешиваются."
 
-#: lib/localize_playground_web/views/collation_view.ex:325
+#: lib/localize_playground_web/views/collation_view.ex:339
 #, elixir-autogen, icu-format
 msgid "Finnish ä and ö sort after z, like Swedish."
 msgstr "Финские ä и ö сортируются после z, как и в шведском."
 
-#: lib/localize_playground_web/views/collation_view.ex:345
+#: lib/localize_playground_web/views/collation_view.ex:359
 #, elixir-autogen, icu-format
 msgid "Greek lower/upper forms fold at tertiary strength; accented vowels fold at secondary."
 msgstr "Греческие строчные и прописные формы совпадают на третичной силе; гласные с ударением — на вторичной."
 
-#: lib/localize_playground_web/views/collation_view.ex:314
+#: lib/localize_playground_web/views/collation_view.ex:328
 #, elixir-autogen, icu-format
 msgid "Hangul sorts by jamo: ㄱ → ㄴ → ㄷ → ㅂ → ㅅ → ㅇ → ㅈ → ㅎ."
 msgstr "Хангыль сортируется по чамо: ㄱ → ㄴ → ㄷ → ㅂ → ㅅ → ㅇ → ㅈ → ㅎ."
 
-#: lib/localize_playground_web/views/collation_view.ex:341
+#: lib/localize_playground_web/views/collation_view.ex:355
 #, elixir-autogen, icu-format
 msgid "Hebrew letters in their canonical order; final-forms (ך ם ן ף ץ) collate with their primary forms."
 msgstr "Еврейские буквы в каноническом порядке; конечные формы (ך ם ן ף ץ) сортируются вместе со своими основными формами."
 
-#: lib/localize_playground_web/views/collation_view.ex:320
+#: lib/localize_playground_web/views/collation_view.ex:334
 #, elixir-autogen, icu-format
 msgid "Icelandic has ð (after d), þ (after z), æ (after y), ö (after z)."
 msgstr "В исландском есть ð (после d), þ (после z), æ (после y) и ö (после z)."
 
-#: lib/localize_playground_web/views/collation_view.ex:311
+#: lib/localize_playground_web/views/collation_view.ex:325
 #, elixir-autogen, icu-format
 msgid "Kana sort in gojūon order first, kanji follow — switch to Unihan to reorder the kanji block."
 msgstr "Сначала сортируется кана в порядке годзюон, затем кандзи — переключите на Unihan, чтобы изменить порядок блока кандзи."
 
-#: lib/localize_playground_web/views/collation_view.ex:335
+#: lib/localize_playground_web/views/collation_view.ex:349
 #, elixir-autogen, icu-format
 msgid "Latvian inserts č, ģ, ķ, ļ, ņ, š, ž into the tailored slots."
 msgstr "Латышский вставляет č, ģ, ķ, ļ, ņ, š, ž в настроенные позиции."
 
-#: lib/localize_playground_web/views/collation_view.ex:276
+#: lib/localize_playground_web/views/collation_view.ex:290
 #, elixir-autogen, icu-format
 msgid "Like Czech, ch is one letter; note ľ and ô in their tailored slots."
 msgstr "Как и в чешском, ch — одна буква; обратите внимание на ľ и ô в их настроенных позициях."
 
-#: lib/localize_playground_web/views/collation_view.ex:303
+#: lib/localize_playground_web/views/collation_view.ex:317
 #, elixir-autogen, icu-format
 msgid "Macedonian adds ѓ, ѕ, ј, љ, њ, ќ, џ — each tailored between its Cyrillic neighbours."
 msgstr "Македонский добавляет ѓ, ѕ, ј, љ, њ, ќ, џ — каждая настроена между своими кириллическими соседями."
 
-#: lib/localize_playground_web/views/collation_view.ex:298
+#: lib/localize_playground_web/views/collation_view.ex:312
 #, elixir-autogen, icu-format
 msgid "No special letters beyond the shared Cyrillic base — shows baseline Cyrillic ordering."
 msgstr "Никаких особых букв сверх общей кириллической основы — показывает базовый кириллический порядок."
 
-#: lib/localize_playground_web/views/collation_view.ex:273
+#: lib/localize_playground_web/views/collation_view.ex:287
 #, elixir-autogen, icu-format
 msgid "Notice that chléb sorts after hora — ch is a single letter in Czech, positioned after h."
 msgstr "Обратите внимание, что chléb сортируется после hora — в чешском ch является одной буквой и стоит после h."
 
-#: lib/localize_playground_web/views/collation_view.ex:267
+#: lib/localize_playground_web/views/collation_view.ex:281
 #, elixir-autogen, icu-format
 msgid "Primary strength ignores the accents on città, perché, così."
 msgstr "Первичный уровень игнорирует акценты в città, perché, così."
 
-#: lib/localize_playground_web/views/collation_view.ex:301
+#: lib/localize_playground_web/views/collation_view.ex:315
 #, elixir-autogen, icu-format
 msgid "Serbian Cyrillic order: ђ after д, љ after л, њ after н."
 msgstr "Сербский кириллический порядок: ђ после д, љ после л, њ после н."
 
-#: lib/localize_playground_web/views/collation_view.ex:282
+#: lib/localize_playground_web/views/collation_view.ex:296
 #, elixir-autogen, icu-format
 msgid "Slovene adds only č, š, ž — cleaner than neighbours but still distinct from their unaccented forms."
 msgstr "Словенский добавляет только č, š, ž — скромнее соседей, но по-прежнему отличается от форм без диакритики."
 
-#: lib/localize_playground_web/views/collation_view.ex:256
+#: lib/localize_playground_web/views/collation_view.ex:270
 #, elixir-autogen, icu-format
 msgid "Standard English mixes case and accented forms — try strength = primary to collapse them."
 msgstr "Стандартный английский смешивает регистр и акцентированные формы — попробуйте уровень = primary, чтобы объединить их."
 
-#: lib/localize_playground_web/views/collation_view.ex:290
+#: lib/localize_playground_web/views/collation_view.ex:304
 #, elixir-autogen, icu-format
 msgid "Standard Russian alphabet order; ё is usually folded into е unless strength is tertiary+."
 msgstr "Стандартный порядок русского алфавита; ё обычно объединяется с е, если сила не третичная или выше."
 
-#: lib/localize_playground_web/views/collation_view.ex:319
+#: lib/localize_playground_web/views/collation_view.ex:333
 #, elixir-autogen, icu-format
 msgid "Swedish: ä / ö / å all come after z, in that specific order."
 msgstr "Шведский: ä / ö / å все идут после z в этом порядке."
 
-#: lib/localize_playground_web/views/collation_view.ex:307
+#: lib/localize_playground_web/views/collation_view.ex:321
 #, elixir-autogen, icu-format
 msgid "Switch between Pinyin / Stroke / Zhuyin to see the same characters reorder completely."
 msgstr "Переключите Pinyin / Stroke / Zhuyin — одни и те же иероглифы полностью меняют порядок."
 
-#: lib/localize_playground_web/views/collation_view.ex:264
+#: lib/localize_playground_web/views/collation_view.ex:278
 #, elixir-autogen, icu-format
 msgid "Switch between Standard and Phonebook — Phonebook treats ü like ue, so Müller moves between Mueller and Muller."
 msgstr "Переключите Standard ↔ Phonebook — Phonebook трактует ü как ue, поэтому Müller встаёт между Mueller и Muller."
 
-#: lib/localize_playground_web/views/collation_view.ex:269
+#: lib/localize_playground_web/views/collation_view.ex:283
 #, elixir-autogen, icu-format
 msgid "Switch between Standard and Traditional — Traditional splits ch and ll into their own letters after c and l."
 msgstr "Переключите Standard ↔ Traditional — Traditional считает ch и ll отдельными буквами после c и l."
 
-#: lib/localize_playground_web/views/collation_view.ex:348
+#: lib/localize_playground_web/views/collation_view.ex:362
 #, elixir-autogen, icu-format
 msgid "Thai ordering follows the Royal Institute sequence ก ข ฃ ค ฅ ฆ…"
 msgstr "Тайский порядок следует последовательности Royal Institute ก ข ฃ ค ฅ ฆ…"
 
-#: lib/localize_playground_web/views/collation_view.ex:260
+#: lib/localize_playground_web/views/collation_view.ex:274
 #, elixir-autogen, icu-format
 msgid "Toggle Backwards-secondary (French) to see côté / coté swap because accent order reads right-to-left."
 msgstr "Включите Обратный вторичный (французский), чтобы увидеть обмен côté / coté — порядок акцентов читается справа налево."
 
-#: lib/localize_playground_web/views/collation_view.ex:331
+#: lib/localize_playground_web/views/collation_view.ex:345
 #, elixir-autogen, icu-format
 msgid "Tone marks alter the secondary level — ba, bà, bá, bả, bã, bạ is the canonical tone order."
 msgstr "Тоновые знаки меняют вторичный уровень — ba, bà, bá, bả, bã, bạ — канонический порядок тонов."
 
-#: lib/localize_playground_web/views/collation_view.ex:316
+#: lib/localize_playground_web/views/collation_view.ex:330
 #, elixir-autogen, icu-format
 msgid "æ / ø / å sort after z in Danish — the opposite of what codepoint order would give you."
 msgstr "В датском æ / ø / å сортируются после z — противоположно порядку кодовых точек."
 
-#: lib/localize_playground_web/views/collation_view.ex:278
+#: lib/localize_playground_web/views/collation_view.ex:292
 #, elixir-autogen, icu-format
 msgid "ą / ć / ł / ń / ś / ź / ż each sit directly after their base letter, never collapsed into them."
 msgstr "ą / ć / ł / ń / ś / ź / ż стоят сразу после своей базовой буквы и никогда с ней не сливаются."
 
-#: lib/localize_playground_web/views/collation_view.ex:334
+#: lib/localize_playground_web/views/collation_view.ex:348
 #, elixir-autogen, icu-format
 msgid "ą, č, ę, ė, į, š, ų, ū, ž — each in tailored positions."
 msgstr "ą, č, ę, ė, į, š, ų, ū, ž — каждая в настроенной позиции."
 
-#: lib/localize_playground_web/views/collation_view.ex:294
+#: lib/localize_playground_web/views/collation_view.ex:308
 #, elixir-autogen, icu-format
 msgid "ґ sorts after г, є after е, ї after і — Ukrainian adds letters Russian doesn't have."
 msgstr "ґ сортируется после г, є после е, ї после і — в украинском есть буквы, которых нет в русском."
 
-#: lib/localize_playground_web/live/durations_live.ex:31
+#: lib/localize_playground_web/live/durations_live.ex:32
 #, elixir-autogen, icu-format
 msgid "\"2 hours, 30 minutes\" — honours format"
 msgstr "«2 часа, 30 минут» — учитывает формат"
 
-#: lib/localize_playground_web/live/messages_live.ex:452
+#: lib/localize_playground_web/live/messages_live.ex:473
 #, elixir-autogen, icu-format
 msgid "Attributes"
 msgstr "Атрибуты"
 
-#: lib/localize_playground_web/live/messages_live.ex:461
+#: lib/localize_playground_web/live/messages_live.ex:482
 #, elixir-autogen, icu-format
 msgid "Auto-close to brackets and pipes"
 msgstr "Автоматически закрывать скобки и вертикальные черты"
 
-#: lib/localize_playground_web/live/messages_live.ex:392
+#: lib/localize_playground_web/live/messages_live.ex:413
 #, elixir-autogen, icu-format
 msgid "Bindings (Elixir map or keyword list)"
 msgstr "Привязки (ассоциативный массив или keyword list Elixir)"
 
-#: lib/localize_playground_web/live/messages_live.ex:449
+#: lib/localize_playground_web/live/messages_live.ex:470
 #, elixir-autogen, icu-format
 msgid "Built-in functions"
 msgstr "Встроенные функции"
 
-#: lib/localize_playground_web/live/messages_live.ex:443
+#: lib/localize_playground_web/live/messages_live.ex:464
 #, elixir-autogen, icu-format
 msgid "Completion"
 msgstr "Автодополнение"
 
-#: lib/localize_playground_web/live/units_live.ex:424
+#: lib/localize_playground_web/live/units_live.ex:378
 #, elixir-autogen, icu-format
 msgid "Convert to"
 msgstr "Преобразовать в"
 
-#: lib/localize_playground_web/live/units_live.ex:464
+#: lib/localize_playground_web/live/units_live.ex:418
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for measurement system"
 msgstr "Преобразовать в предпочтительную единицу системы мер"
 
-#: lib/localize_playground_web/live/units_live.ex:477
+#: lib/localize_playground_web/live/units_live.ex:431
 #, elixir-autogen, icu-format
 msgid "Convert to preferred unit for the locale's territory"
 msgstr "Преобразовать в предпочтительную единицу территории локали"
 
-#: lib/localize_playground_web/live/units_live.ex:358
+#: lib/localize_playground_web/live/units_live.ex:312
 #, elixir-autogen, icu-format
 msgid "Display width — to_string/2 takes it as :format, display_name/2 as :style"
 msgstr "Ширина отображения — to_string/2 принимает её как :format, display_name/2 как :style"
 
-#: lib/localize_playground_web/live/durations_live.ex:256
+#: lib/localize_playground_web/live/durations_live.ex:242
 #, elixir-autogen, icu-format
 msgid "Duration"
 msgstr "Длительность"
 
-#: lib/localize_playground_web/live/locales_live.ex:340
+#: lib/localize_playground_web/live/locales_live.ex:336
 #, elixir-autogen, icu-format
 msgid "Enable?"
 msgstr "Включить?"
 
-#: lib/localize_playground_web/live/messages_live.ex:467
+#: lib/localize_playground_web/live/messages_live.ex:488
 #, elixir-autogen, icu-format
 msgid "Expand matcher skeleton with CLDR plurals"
 msgstr "Развернуть заготовку сопоставления с формами множественного числа CLDR"
 
-#: lib/localize_playground_web/live/intervals_live.ex:223
+#: lib/localize_playground_web/live/intervals_live.ex:209
 #, elixir-autogen, icu-format
 msgid "Fields"
 msgstr "Поля"
 
-#: lib/localize_playground_web/live/numbers_live.ex:255
+#: lib/localize_playground_web/live/numbers_live.ex:350
 #, elixir-autogen, icu-format
 msgid "Format metadata"
 msgstr "Метаданные формата"
 
-#: lib/localize_playground_web/live/messages_live.ex:422
+#: lib/localize_playground_web/live/messages_live.ex:443
 #, elixir-autogen, icu-format
 msgid "Go to definition of"
 msgstr "Перейти к определению"
 
-#: lib/localize_playground_web/live/messages_live.ex:431
+#: lib/localize_playground_web/live/messages_live.ex:452
 #, elixir-autogen, icu-format
 msgid "Grow selection to enclosing node"
 msgstr "Расширить выделение до охватывающего узла"
 
-#: lib/localize_playground_web/live/messages_live.ex:446
+#: lib/localize_playground_web/live/messages_live.ex:467
 #, elixir-autogen, icu-format
 msgid "In-scope variables"
 msgstr "Переменные в области видимости"
 
-#: lib/localize_playground_web/live/lists_live.ex:193
+#: lib/localize_playground_web/live/lists_live.ex:181
 #, elixir-autogen, icu-format
 msgid "List"
 msgstr "Список"
@@ -2371,83 +2375,203 @@ msgstr "Список"
 msgid "Locale and number"
 msgstr "Локаль и число"
 
-#: lib/localize_playground_web/live/messages_live.ex:418
+#: lib/localize_playground_web/live/messages_live.ex:439
 #, elixir-autogen, icu-format
 msgid "MF2 editor keyboard shortcuts"
 msgstr "Сочетания клавиш редактора MF2"
 
-#: lib/localize_playground_web/live/messages_live.ex:335
+#: lib/localize_playground_web/live/messages_live.ex:356
 #, elixir-autogen, icu-format
 msgid "Message and bindings"
 msgstr "Сообщение и привязки"
 
-#: lib/localize_playground_web/live/messages_live.ex:373
-#: lib/localize_playground_web/live/messages_live.ex:383
+#: lib/localize_playground_web/live/messages_live.ex:394
+#: lib/localize_playground_web/live/messages_live.ex:404
 #, elixir-autogen, icu-format
 msgid "MessageFormat 2 source"
 msgstr "Исходный код MessageFormat 2"
 
-#: lib/localize_playground_web/live/messages_live.ex:337
+#: lib/localize_playground_web/live/messages_live.ex:358
 #, elixir-autogen, icu-format
 msgid "MessageFormat 2 syntax — see messageformat.unicode.org for the spec. Bindings are Elixir source; use a map or keyword list."
 msgstr "Синтаксис MessageFormat 2 — спецификация доступна на messageformat.unicode.org. Привязки — это код Elixir; используйте ассоциативный массив или keyword list."
 
-#: lib/localize_playground_web/live/messages_live.ex:455
+#: lib/localize_playground_web/live/messages_live.ex:476
 #, elixir-autogen, icu-format
 msgid "Navigate, accept, dismiss"
 msgstr "Навигация, подтверждение, отмена"
 
-#: lib/localize_playground_web/live/messages_live.ex:419
+#: lib/localize_playground_web/live/messages_live.ex:440
 #, elixir-autogen, icu-format
 msgid "Navigation"
 msgstr "Навигация"
 
-#: lib/localize_playground_web/live/messages_live.ex:428
+#: lib/localize_playground_web/live/messages_live.ex:449
 #, elixir-autogen, icu-format
 msgid "Outline: jump to any"
 msgstr "Структура: перейти к"
 
-#: lib/localize_playground_web/live/messages_live.ex:437
+#: lib/localize_playground_web/live/messages_live.ex:458
 #, elixir-autogen, icu-format
 msgid "Refactoring"
 msgstr "Рефакторинг"
 
-#: lib/localize_playground_web/live/messages_live.ex:440
+#: lib/localize_playground_web/live/messages_live.ex:461
 #, elixir-autogen, icu-format
 msgid "Rename variable in scope"
 msgstr "Переименовать переменную в области видимости"
 
-#: lib/localize_playground_web/live/messages_live.ex:425
+#: lib/localize_playground_web/live/messages_live.ex:446
 #, elixir-autogen, icu-format
 msgid "Same, with the mouse"
 msgstr "То же самое мышью"
 
-#: lib/localize_playground_web/live/messages_live.ex:434
+#: lib/localize_playground_web/live/messages_live.ex:455
 #, elixir-autogen, icu-format
 msgid "Shrink selection"
 msgstr "Сузить выделение"
 
-#: lib/localize_playground_web/live/messages_live.ex:464
+#: lib/localize_playground_web/live/messages_live.ex:485
 #, elixir-autogen, icu-format
 msgid "Smart indent in patterns and matchers"
 msgstr "Умные отступы в шаблонах и сопоставлениях"
 
-#: lib/localize_playground_web/live/messages_live.ex:458
+#: lib/localize_playground_web/live/messages_live.ex:479
 #, elixir-autogen, icu-format
 msgid "Smart typing"
 msgstr "Умный ввод"
 
-#: lib/localize_playground_web/live/messages_live.ex:505
+#: lib/localize_playground_web/live/messages_live.ex:526
 #, elixir-autogen, icu-format
 msgid "Waiting for valid MF2…"
 msgstr "Ожидание корректного MF2…"
 
-#: lib/localize_playground_web/live/intervals_live.ex:223
+#: lib/localize_playground_web/live/intervals_live.ex:209
 #, elixir-autogen, icu-format
 msgid "Which date fields appear"
 msgstr "Какие поля даты отображаются"
 
-#: lib/localize_playground_web/live/locales_live.ex:243
+#: lib/localize_playground_web/live/locales_live.ex:239
 #, elixir-autogen, icu-format
 msgid "Your locale is already canonical: {$locale}."
 msgstr "Ваша локаль уже канонична: {$locale}."
+
+#: lib/localize_playground_web/live/inputs_live.ex:196
+#, elixir-autogen, icu-format
+msgid "Drives both fields, the parser and the validator."
+msgstr "Управляет обоими полями, парсером и валидатором."
+
+#: lib/localize_playground_web/live/numbers_live.ex:326
+#, elixir-autogen, icu-format
+msgid "Exponent style"
+msgstr "Стиль экспоненты"
+
+#: lib/localize_playground_web/live/inputs_live.ex:219
+#, elixir-autogen, icu-format
+msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
+msgstr "Форматировать при вводе (хук NumberInput с AutoNumeric). Отключите, чтобы отправить на сервер любой текст и увидеть ошибки парсера и валидатора."
+
+#: lib/localize_playground_web/components/layouts/app.html.heex:40
+#, elixir-autogen, icu-format
+msgid "Inputs"
+msgstr "Поля ввода"
+
+#: lib/localize_playground_web/live/numbers_live.ex:241
+#, elixir-autogen, icu-format
+msgid "Intl minimumIntegerDigits — zero-pads the integer part"
+msgstr "Intl minimumIntegerDigits — дополняет целую часть нулями"
+
+#: lib/localize_playground_web/live/numbers_live.ex:269
+#, elixir-autogen, icu-format
+msgid "Intl minimumSignificantDigits — overrides fractional digits"
+msgstr "Intl minimumSignificantDigits — переопределяет дробные цифры"
+
+#: lib/localize_playground_web/live/numbers_live.ex:314
+#, elixir-autogen, icu-format
+msgid "Intl roundingPriority — only when both fraction and significant bounds are set"
+msgstr "Intl roundingPriority — только если заданы границы и дробных, и значащих цифр"
+
+#: lib/localize_playground_web/live/numbers_live.ex:294
+#, elixir-autogen, icu-format
+msgid "Intl signDisplay"
+msgstr "Intl signDisplay"
+
+#: lib/localize_playground_web/live/numbers_live.ex:301
+#, elixir-autogen, icu-format
+msgid "Intl trailingZeroDisplay"
+msgstr "Intl trailingZeroDisplay"
+
+#: lib/localize_playground_web/live/numbers_live.ex:254
+#, elixir-autogen, icu-format
+msgid "Max integer digits"
+msgstr "Макс. целых цифр"
+
+#: lib/localize_playground_web/live/numbers_live.ex:282
+#, elixir-autogen, icu-format
+msgid "Max significant digits"
+msgstr "Макс. значащих цифр"
+
+#: lib/localize_playground_web/live/numbers_live.ex:239
+#, elixir-autogen, icu-format
+msgid "Min integer digits"
+msgstr "Мин. целых цифр"
+
+#: lib/localize_playground_web/live/numbers_live.ex:267
+#, elixir-autogen, icu-format
+msgid "Min significant digits"
+msgstr "Мин. значащих цифр"
+
+#: lib/localize_playground_web/live/inputs_live.ex:228
+#, elixir-autogen, icu-format
+msgid "Number input"
+msgstr "Поле числа"
+
+#: lib/localize_playground_web/live/inputs_live.ex:299
+#, elixir-autogen, icu-format
+msgid "Parsed"
+msgstr "Разобрано"
+
+#: lib/localize_playground_web/live/inputs_live.ex:255
+#, elixir-autogen, icu-format
+msgid "Percent input"
+msgstr "Поле процента"
+
+#: lib/localize_playground_web/live/numbers_live.ex:313
+#, elixir-autogen, icu-format
+msgid "Rounding priority"
+msgstr "Приоритет округления"
+
+#: lib/localize_playground_web/live/numbers_live.ex:326
+#, elixir-autogen, icu-format
+msgid "Scientific formats only"
+msgstr "Только научные форматы"
+
+#: lib/localize_playground_web/live/numbers_live.ex:294
+#, elixir-autogen, icu-format
+msgid "Sign display"
+msgstr "Отображение знака"
+
+#: lib/localize_playground_web/live/inputs_live.ex:297
+#, elixir-autogen, icu-format
+msgid "Submitted"
+msgstr "Отправлено"
+
+#: lib/localize_playground_web/live/inputs_live.ex:261
+#, elixir-autogen, icu-format
+msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
+msgstr "Поле содержит число, 45 для 45%, а парсер возвращает долю, 0.45. Знак ставится по шаблону процентов локали. При вставке 45% в поле попадает 45."
+
+#: lib/localize_playground_web/live/inputs_live.ex:224
+#, elixir-autogen, icu-format
+msgid "The fields render in en."
+msgstr "Поля отображаются в en."
+
+#: lib/localize_playground_web/live/numbers_live.ex:301
+#, elixir-autogen, icu-format
+msgid "Trailing zero display"
+msgstr "Отображение конечных нулей"
+
+#: lib/localize_playground_web/live/inputs_live.ex:304
+#, elixir-autogen, icu-format
+msgid "Validation"
+msgstr "Проверка"
