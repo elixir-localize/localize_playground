@@ -2575,3 +2575,13 @@ msgstr "후행 0 표시"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "검증"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "필드가 텍스트를 제출할 때까지 파싱할 내용이 없습니다({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "아직 없음: 필드가 {$value}에서 렌더링되었습니다"

@@ -295,7 +295,7 @@ defmodule LocalizePlaygroundWeb.InputsLive do
     ~H"""
     <dl class="lp-meta-table">
       <dt>{gettext("Submitted")}</dt>
-      <dd><code dir="ltr">{submitted_text(@submitted)}</code></dd>
+      <dd><code dir={submitted_direction(@submitted)}>{submitted_text(@submitted)}</code></dd>
       <dt>{gettext("Parsed")}</dt>
       <dd>
         <code class="lp-input-call">{@call}</code>
@@ -324,7 +324,7 @@ defmodule LocalizePlaygroundWeb.InputsLive do
   end
 
   defp submitted_text(%Decimal{} = value) do
-    "nothing yet: the field was rendered from #{inspect(value)}"
+    gettext("nothing yet: the field was rendered from {$value}", value: inspect(value))
   end
 
   defp submitted_text(nil) do
@@ -335,8 +335,22 @@ defmodule LocalizePlaygroundWeb.InputsLive do
     inspect(text)
   end
 
+  # Before a submission the cell holds a translated sentence, which takes
+  # its direction from its own text; after one it holds code, which is LTR.
+  defp submitted_direction(%Decimal{}) do
+    "auto"
+  end
+
+  defp submitted_direction(_submitted) do
+    "ltr"
+  end
+
   defp parse_call(function, %Decimal{}, _locale) do
-    "# nothing to parse until the field submits text (Parser.#{function}/2)"
+    # The leading `#` keeps the line a comment in the code block it is shown in.
+    "# " <>
+      gettext("nothing to parse until the field submits text ({$function})",
+        function: "Parser.#{function}/2"
+      )
   end
 
   defp parse_call(function, value, locale) do

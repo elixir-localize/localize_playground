@@ -2575,3 +2575,13 @@ msgstr "การแสดงศูนย์ต่อท้าย"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "การตรวจสอบ"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "ยังไม่มีอะไรให้แยกวิเคราะห์จนกว่าช่องจะส่งข้อความ ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "ยังไม่มี: ช่องถูกแสดงผลจาก {$value}"

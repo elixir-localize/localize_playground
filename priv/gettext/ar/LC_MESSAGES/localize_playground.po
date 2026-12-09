@@ -2575,3 +2575,13 @@ msgstr "عرض الأصفار اللاحقة"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "التحقق"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "لا شيء للتحليل حتى يرسل الحقل نصًا ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "لا شيء بعد: عُرض الحقل من {$value}"

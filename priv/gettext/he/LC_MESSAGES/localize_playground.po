@@ -2575,3 +2575,13 @@ msgstr "הצגת אפסים נגררים"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "אימות"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "אין מה לפענח עד שהשדה ישלח טקסט ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "עדיין כלום: השדה הוצג מתוך {$value}"

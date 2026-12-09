@@ -2575,3 +2575,13 @@ msgstr "Visning av avslutande nollor"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Validering"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "inget att tolka förrän fältet skickar text ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "inget ännu: fältet renderades från {$value}"

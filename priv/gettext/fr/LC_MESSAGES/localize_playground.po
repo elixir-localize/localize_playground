@@ -2575,3 +2575,13 @@ msgstr "Affichage des zéros de fin"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Validation"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "rien à analyser tant que le champ n'a pas soumis de texte ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "rien pour l'instant : le champ a été rendu à partir de {$value}"

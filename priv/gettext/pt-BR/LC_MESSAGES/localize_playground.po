@@ -2575,3 +2575,13 @@ msgstr "Exibição de zeros à direita"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Validação"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "nada para analisar até o campo enviar texto ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "ainda nada: o campo foi gerado a partir de {$value}"

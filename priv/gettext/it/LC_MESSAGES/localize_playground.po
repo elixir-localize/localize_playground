@@ -2575,3 +2575,13 @@ msgstr "Visualizzazione degli zeri finali"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Convalida"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "niente da analizzare finché il campo non invia testo ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "ancora niente: il campo è stato generato da {$value}"

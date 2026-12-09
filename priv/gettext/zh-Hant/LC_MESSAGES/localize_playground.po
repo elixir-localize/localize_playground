@@ -2575,3 +2575,13 @@ msgstr "尾隨零顯示"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "驗證"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "在欄位提交文字之前沒有可剖析的內容（{$function}）"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "尚無：欄位由 {$value} 呈現"

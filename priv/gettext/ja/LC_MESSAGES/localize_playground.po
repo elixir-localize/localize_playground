@@ -2575,3 +2575,13 @@ msgstr "末尾のゼロの表示"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "検証"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "フィールドがテキストを送信するまで解析するものはありません ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "まだありません: フィールドは {$value} から描画されました"

@@ -2575,3 +2575,13 @@ msgstr "Anzeige nachgestellter Nullen"
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Validierung"
+
+#: lib/localize_playground_web/live/inputs_live.ex:351
+#, elixir-autogen, icu-format
+msgid "nothing to parse until the field submits text ({$function})"
+msgstr "nichts zu parsen, bis das Feld Text übermittelt ({$function})"
+
+#: lib/localize_playground_web/live/inputs_live.ex:327
+#, elixir-autogen, icu-format
+msgid "nothing yet: the field was rendered from {$value}"
+msgstr "noch nichts: das Feld wurde aus {$value} gerendert"
