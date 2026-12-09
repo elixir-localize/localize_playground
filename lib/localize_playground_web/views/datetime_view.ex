@@ -140,15 +140,17 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
   end
 
   @doc """
-  Given a skeleton atom and a locale, returns `%{requested:,
-  resolved:, pattern:}`. The `resolved` skeleton may differ from the
+  Given a skeleton, as an atom or as text, and a locale, returns
+  `%{requested:, resolved:, pattern:}`. Text is matched as it stands
+  and never converted to an atom, so a skeleton typed by a user
+  cannot grow the atom table. The `resolved` skeleton may differ from the
   requested one when CLDR's best-match algorithm picks a close
   alternative. `pattern` is the CLDR pattern string the resolved
   skeleton produces.
   """
-  @spec resolve_skeleton(atom(), atom() | String.t(), atom()) :: map()
+  @spec resolve_skeleton(atom() | String.t(), atom() | String.t(), atom()) :: map()
   def resolve_skeleton(skeleton, locale, calendar_type \\ :gregorian)
-      when is_atom(skeleton) do
+      when is_atom(skeleton) or is_binary(skeleton) do
     try do
       with {:ok, _tag} <- Localize.validate_locale(locale),
            {:ok, resolved} <- Match.best_match(skeleton, locale, calendar_type),

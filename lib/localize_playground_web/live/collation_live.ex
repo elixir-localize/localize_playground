@@ -137,7 +137,7 @@ defmodule LocalizePlaygroundWeb.CollationLive do
     code = socket.assigns.reorder_selection
 
     socket =
-      if code in [nil, ""] or code in socket.assigns.reorder_codes do
+      if code in socket.assigns.reorder_codes or not CollationView.reorder_code?(code) do
         socket
       else
         socket

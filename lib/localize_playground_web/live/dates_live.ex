@@ -231,7 +231,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
             if socket.assigns.format_kind == :skeleton do
               try do
                 DateTimeView.resolve_skeleton(
-                  skeleton_atom(socket.assigns.skeleton),
+                  socket.assigns.skeleton,
                   locale,
                   DateTimeView.cldr_calendar_type(socket.assigns.calendar)
                 )
@@ -261,14 +261,14 @@ defmodule LocalizePlaygroundWeb.DatesLive do
     format_kv =
       case assigns.format_kind do
         :style -> [format: assigns.style]
-        :skeleton -> [format: skeleton_atom(assigns.skeleton)]
+        :skeleton -> [format: {:skeleton, assigns.skeleton}]
         :pattern -> [format: assigns.pattern]
       end
 
     format_display =
       case assigns.format_kind do
         :style -> {:atom, assigns.style}
-        :skeleton -> {:atom, skeleton_atom(assigns.skeleton)}
+        :skeleton -> {:skeleton, assigns.skeleton}
         :pattern -> {:string, assigns.pattern}
       end
 
@@ -298,16 +298,6 @@ defmodule LocalizePlaygroundWeb.DatesLive do
   end
 
   defp apply_hour_cycle(locale, _cycle, _family), do: locale
-
-  defp skeleton_atom(value) when is_binary(value) do
-    try do
-      String.to_existing_atom(value)
-    rescue
-      ArgumentError -> :"#{value}"
-    end
-  end
-
-  defp skeleton_atom(value), do: value
 
   defp parse_input(%{family: :date, date_text: text}) do
     case Date.from_iso8601(text) do
@@ -433,6 +423,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
 
   defp add_format(kvs, {:atom, atom}), do: [{:format, inspect(atom)} | kvs]
   defp add_format(kvs, {:string, string}), do: [{:format, inspect(string)} | kvs]
+  defp add_format(kvs, {:skeleton, text}), do: [{:format, "{:skeleton, #{inspect(text)}}"} | kvs]
 
   @impl true
   def render(assigns) do

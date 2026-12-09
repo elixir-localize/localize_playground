@@ -1,5 +1,6 @@
 defmodule LocalizePlaygroundWeb.DateTimeViewTest do
-  use ExUnit.Case, async: true
+  # Not async: the atom-table checks read a counter shared by the whole VM.
+  use ExUnit.Case, async: false
 
   alias LocalizePlaygroundWeb.DateTimeView
 
@@ -56,6 +57,24 @@ defmodule LocalizePlaygroundWeb.DateTimeViewTest do
 
       assert {:ok, "29 Kislev 5787"} =
                DateTimeView.format_date(date, locale: "en", format: :medium)
+    end
+  end
+
+  describe "resolve_skeleton/3" do
+    test "resolves a skeleton given as text" do
+      assert %{requested: "yMMMd", resolved: :yMMMd, pattern: "MMM d, y"} =
+               DateTimeView.resolve_skeleton("yMMMd", "en")
+    end
+
+    test "reports an unknown skeleton without making an atom" do
+      DateTimeView.resolve_skeleton("warmupQq1", "en")
+      before = :erlang.system_info(:atom_count)
+
+      for index <- 1..20 do
+        assert %{error: _} = DateTimeView.resolve_skeleton("zzQq#{index}x", "en")
+      end
+
+      assert :erlang.system_info(:atom_count) == before
     end
   end
 end

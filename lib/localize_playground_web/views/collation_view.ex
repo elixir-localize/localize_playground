@@ -162,6 +162,9 @@ defmodule LocalizePlaygroundWeb.CollationView do
     "chr" => ~w(Ꭰ Ꭱ Ꭲ Ꭳ Ꭴ Ꭵ Ꭶ Ꭷ Ꭸ Ꭹ Ꭺ Ꭻ Ꭼ Ꭽ)
   }
 
+  # The reorder codes that are not scripts, as `Localize.Collation` takes them.
+  @reorder_specials [:digit, :punct, :symbol, :currency, :space, :others]
+
   @doc """
   Returns the default word list for the given language. Falls back to
   the `en` list when no seed exists for the language.
@@ -581,13 +584,41 @@ defmodule LocalizePlaygroundWeb.CollationView do
   end
 
   @doc """
+  Returns whether `code` is one of the reorder codes offered by
+  `reorder_choices/0`.
+  """
+  @spec reorder_code?(term()) :: boolean()
+  def reorder_code?(code) do
+    Map.has_key?(reorder_atoms(), code)
+  end
+
+  @doc """
   Converts the UI's list of string codes into the atom list that
   `Localize.Collation.sort/2` expects for the `:reorder` option.
+
+  The codes come from the client, so each is looked up among the
+  known reorder codes rather than converted, and an unknown code is
+  dropped. No atom is ever made from one.
   """
   @spec normalize_reorder([String.t()]) :: [atom()]
   def normalize_reorder(codes) do
-    codes
-    |> Enum.reject(&(&1 in [nil, ""]))
-    |> Enum.map(&String.to_atom/1)
+    atoms = reorder_atoms()
+
+    Enum.flat_map(codes, fn code ->
+      case Map.fetch(atoms, code) do
+        {:ok, atom} -> [atom]
+        :error -> []
+      end
+    end)
+  end
+
+  defp reorder_atoms do
+    scripts =
+      case Localize.Script.scripts_for() do
+        {:ok, list} -> list
+        _ -> []
+      end
+
+    Map.new(@reorder_specials ++ scripts, &{to_string(&1), &1})
   end
 end

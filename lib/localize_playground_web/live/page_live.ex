@@ -480,7 +480,7 @@ defmodule LocalizePlaygroundWeb.PageLive do
 
     currency_opts =
       if assigns.style_group in [:currency, :compact] and style_atom in currency_styles() do
-        [currency: String.to_atom(assigns.currency)] ++
+        [currency: currency_option(assigns.currency)] ++
           currency_symbol_option(assigns.currency_symbol)
       else
         []
@@ -538,6 +538,16 @@ defmodule LocalizePlaygroundWeb.PageLive do
       :currency_long,
       :currency_long_with_symbol
     ]
+  end
+
+  # The currency param is free text from the client. A known code becomes
+  # its existing atom; anything else is passed on as text, which Localize
+  # validates and rejects, so no atom is ever made from the param.
+  defp currency_option(code) do
+    case Localize.validate_currency(code) do
+      {:ok, currency} -> currency
+      {:error, _exception} -> code
+    end
   end
 
   defp currency_symbol_option(nil), do: []
