@@ -640,7 +640,7 @@ msgstr "सेकंड में एक कच्चा अवधि"
 msgid "Approximate"
 msgstr "लगभग"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "लगभग चिह्न"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "घातीय"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "फ़ील्ड"
@@ -828,7 +828,7 @@ msgstr "स्वराघात चिह्न अनदेखा करें
 msgid "Include case differences — true / false."
 msgstr "अक्षर-आकार के अंतर सम्मिलित करें — true / false।"
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "अनंत"
@@ -863,7 +863,7 @@ msgstr "प्रकार"
 msgid "Line break"
 msgstr "लाइन ब्रेक"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "सूची विभाजक"
@@ -904,7 +904,7 @@ msgstr "नामित इकाइयाँ"
 msgid "Normalization"
 msgstr "सामान्यीकरण"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "संख्या नहीं"
@@ -1040,7 +1040,7 @@ msgstr "ऊपरी घातांक"
 msgid "Suppress segmentation"
 msgstr "खंडन दबाएँ"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "समय"
 msgid "Time pattern"
 msgstr "समय पैटर्न"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "समय विभाजक"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "इकाई-सजग संदेशों में प्रयुक्त लंबाई की इकाई।"
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "मान"
@@ -1417,7 +1417,7 @@ msgstr "स्पेस और विराम चिह्न सबसे न�
 msgid "Strength"
 msgstr "तीव्रता"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "उप-टैग"

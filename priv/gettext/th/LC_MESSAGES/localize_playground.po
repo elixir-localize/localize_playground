@@ -640,7 +640,7 @@ msgstr "ระยะเวลาเป็นวินาทีแบบดิบ
 msgid "Approximate"
 msgstr "โดยประมาณ"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "เครื่องหมายประมาณ"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "เอกซ์โพเนนเชียล"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "ฟิลด์"
@@ -828,7 +828,7 @@ msgstr "ละเว้นเครื่องหมายเสียง"
 msgid "Include case differences — true / false."
 msgstr "รวมความแตกต่างของตัวพิมพ์ใหญ่-เล็ก — true / false"
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "อนันต์"
@@ -863,7 +863,7 @@ msgstr "ชนิด"
 msgid "Line break"
 msgstr "การขึ้นบรรทัดใหม่"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "ตัวคั่นรายการ"
@@ -904,7 +904,7 @@ msgstr "หน่วยที่มีชื่อ"
 msgid "Normalization"
 msgstr "การปรับมาตรฐาน"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "ไม่ใช่ตัวเลข"
@@ -1040,7 +1040,7 @@ msgstr "เลขชี้กำลังแบบตัวยก"
 msgid "Suppress segmentation"
 msgstr "ระงับการแบ่งส่วน"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "เวลา"
 msgid "Time pattern"
 msgstr "รูปแบบเวลา"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "ตัวคั่นเวลา"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "หน่วยความยาวที่ใช้ในข้อความที่คำนึงถึงหน่วย"
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "ค่า"
@@ -1417,7 +1417,7 @@ msgstr "ช่องว่างและเครื่องหมายวร
 msgid "Strength"
 msgstr "ระดับความเข้ม"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "แท็กย่อย"

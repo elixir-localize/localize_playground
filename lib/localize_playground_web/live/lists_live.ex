@@ -178,9 +178,9 @@ defmodule LocalizePlaygroundWeb.ListsLive do
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("List")}>
+      <.section title={~t"List"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale">
+          <.field label={~t"Locale"} for="locale">
             <input id="locale" name="locale" type="text" list="list-locales" value={@locale} phx-debounce="200" />
             <datalist id="list-locales">
               <option :for={l <- @locale_options} value={l}></option>
@@ -189,20 +189,20 @@ defmodule LocalizePlaygroundWeb.ListsLive do
         </div>
       </.section>
 
-      <.section title={gettext("Formatted output")} class="lp-result-section">
+      <.section title={~t"Formatted output"} class="lp-result-section">
         <.result_card result={@result} />
         <.call_code code={@call_code} id="list-call" />
       </.section>
 
-      <.section title={gettext("Items")}>
-        <.field label={gettext("Items (one per line)")} for="items_text" hint={gettext("Each line becomes one element in the list.")}>
+      <.section title={~t"Items"}>
+        <.field label={~t"Items (one per line)"} for="items_text" hint={~t"Each line becomes one element in the list."}>
           <textarea id="items_text" name="items_text" class="lp-mf2-bindings" rows="5" spellcheck="false" phx-debounce="200">{@items_text}</textarea>
         </.field>
       </.section>
 
-      <.section title={gettext("List style")}>
+      <.section title={~t"List style"}>
         <p class="lp-muted lp-help-text">
-          {gettext("CLDR provides three list families — standard (conjunctive), or (disjunctive), and unit (measurement) — each in three widths. Pick a style below to see how the join pattern changes.")}
+          {~t"CLDR provides three list families — standard (conjunctive), or (disjunctive), and unit (measurement) — each in three widths. Pick a style below to see how the join pattern changes."}
         </p>
 
         <div class="lp-radio-cards lp-radio-cards-3col">
@@ -215,18 +215,18 @@ defmodule LocalizePlaygroundWeb.ListsLive do
 
         <label class="lp-checkbox-row">
           <input type="checkbox" name="treat_middle_as_end" value="true" checked={@treat_middle_as_end} />
-          <span>{gettext("Treat the last joiner as middle (omit the final conjunction)")}</span>
+          <span>{~t"Treat the last joiner as middle (omit the final conjunction)"}</span>
         </label>
       </.section>
 
-      <.section :if={@pattern} title={gettext("Pattern for this locale × style")}>
+      <.section :if={@pattern} title={~t"Pattern for this locale × style"}>
         <p class="lp-muted lp-help-text">
-          {gettext("CLDR list patterns use four slots — start, middle, end, and the special two-item pattern for lists of exactly two. `{0}` and `{1}` are substituted with list elements.")}
+          {~t"CLDR list patterns use four slots — start, middle, end, and the special two-item pattern for lists of exactly two. `{0}` and `{1}` are substituted with list elements."}
         </p>
         <.pattern_card pattern={@pattern} />
       </.section>
 
-      <.section title={gettext("Examples")}>
+      <.section title={~t"Examples"}>
         <div class="lp-mf2-toolbar">
           <div class="lp-mf2-examples">
             <button
@@ -252,12 +252,12 @@ defmodule LocalizePlaygroundWeb.ListsLive do
     ~H"""
     <div class="lp-call-code" phx-hook="CopyToClipboard" id={"#{@id}-wrapper"}>
       <LocalizePlaygroundWeb.HexDocs.code code={@code} id={@id} />
-      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={gettext("Copy")}>
+      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={~t"Copy"}>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="9" height="9" rx="1.5" />
           <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
         </svg>
-        <span class="lp-copy-label">{gettext("Copy")}</span>
+        <span class="lp-copy-label">{~t"Copy"}</span>
       </button>
     </div>
     """
@@ -272,7 +272,7 @@ defmodule LocalizePlaygroundWeb.ListsLive do
 
   defp result_card(%{result: {:error, msg}} = assigns) do
     assigns = assign(assigns, :msg, msg)
-    ~H|<div class="lp-error"><strong>{gettext("Error:")}</strong> {@msg}</div>|
+    ~H|<div class="lp-error"><strong>{~t"Error:"}</strong> {@msg}</div>|
   end
 
   defp result_card(assigns), do: ~H|<div class="lp-result lp-muted">—</div>|
@@ -282,13 +282,13 @@ defmodule LocalizePlaygroundWeb.ListsLive do
   defp pattern_card(assigns) do
     ~H"""
     <dl class="lp-meta-table lp-unit-summary">
-      <dt>{gettext("Start")}</dt>
+      <dt>{~t"Start"}</dt>
       <dd><code>{show_pattern_slot(@pattern, :start)}</code></dd>
-      <dt>{gettext("Middle")}</dt>
+      <dt>{~t"Middle"}</dt>
       <dd><code>{show_pattern_slot(@pattern, :middle)}</code></dd>
-      <dt>{gettext("End")}</dt>
+      <dt>{~t"End"}</dt>
       <dd><code>{show_pattern_slot(@pattern, :end)}</code></dd>
-      <dt>{gettext("Two (special)")}</dt>
+      <dt>{~t"Two (special)"}</dt>
       <dd><code>{show_pattern_slot(@pattern, :two)}</code></dd>
     </dl>
     """

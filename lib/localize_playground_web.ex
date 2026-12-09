@@ -41,6 +41,10 @@ defmodule LocalizePlaygroundWeb do
     quote do
       import Phoenix.HTML
       import LocalizePlaygroundWeb.CoreComponents
+      # `~t` translates text in place. `use Gettext` stays for
+      # `gettext_noop/1`, which marks option labels that are translated
+      # later with `Gettext.dgettext/3`.
+      use Localize.Message.Sigils, backend: LocalizePlaygroundWeb.Gettext
       use Gettext, backend: LocalizePlaygroundWeb.Gettext
       alias Phoenix.LiveView.JS
     end

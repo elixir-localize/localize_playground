@@ -640,7 +640,7 @@ msgstr "Thời lượng thô tính bằng giây"
 msgid "Approximate"
 msgstr "Xấp xỉ"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "Dấu xấp xỉ"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "Hàm mũ"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "Trường"
@@ -828,7 +828,7 @@ msgstr "Bỏ qua dấu phụ"
 msgid "Include case differences — true / false."
 msgstr "Tính đến khác biệt chữ hoa/thường — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "Vô cực"
@@ -863,7 +863,7 @@ msgstr "Loại"
 msgid "Line break"
 msgstr "Ngắt dòng"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "Dấu phân tách danh sách"
@@ -904,7 +904,7 @@ msgstr "Đơn vị có tên"
 msgid "Normalization"
 msgstr "Chuẩn hóa"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "Không phải số"
@@ -1040,7 +1040,7 @@ msgstr "Số mũ dạng chỉ số trên"
 msgid "Suppress segmentation"
 msgstr "Chặn phân đoạn"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "Giờ"
 msgid "Time pattern"
 msgstr "Mẫu thời gian"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "Dấu phân tách thời gian"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "Đơn vị độ dài dùng trong các thông điệp có nhận biết đơn vị."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "Giá trị"
@@ -1417,7 +1417,7 @@ msgstr "Khoảng trắng và dấu câu rơi xuống cấp thấp nhất."
 msgid "Strength"
 msgstr "Độ mạnh"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "Thẻ con"

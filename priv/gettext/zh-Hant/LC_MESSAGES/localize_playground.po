@@ -640,7 +640,7 @@ msgstr "原始秒數時長"
 msgid "Approximate"
 msgstr "約"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "約略符號"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "指數"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "欄位"
@@ -828,7 +828,7 @@ msgstr "忽略重音"
 msgid "Include case differences — true / false."
 msgstr "納入大小寫差異 —— true / false。"
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "無限大"
@@ -863,7 +863,7 @@ msgstr "種類"
 msgid "Line break"
 msgstr "換行"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "列表分隔符號"
@@ -904,7 +904,7 @@ msgstr "命名單位"
 msgid "Normalization"
 msgstr "正規化"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "非數值"
@@ -1040,7 +1040,7 @@ msgstr "上標指數"
 msgid "Suppress segmentation"
 msgstr "抑制分段"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "時間"
 msgid "Time pattern"
 msgstr "時間樣式"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "時間分隔符號"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "在涉及單位的訊息中使用的長度單位。"
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "值"
@@ -1417,7 +1417,7 @@ msgstr "空格和標點降至最低層級。"
 msgid "Strength"
 msgstr "強度"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "子標籤"

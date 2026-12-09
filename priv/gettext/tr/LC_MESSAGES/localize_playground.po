@@ -640,7 +640,7 @@ msgstr "Saniye cinsinden ham süre"
 msgid "Approximate"
 msgstr "Yaklaşık"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "Yaklaşık işareti"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "Üstel"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "Alan"
@@ -828,7 +828,7 @@ msgstr "Aksanları yoksay"
 msgid "Include case differences — true / false."
 msgstr "Büyük/küçük harf farklarını dahil et — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "Sonsuz"
@@ -863,7 +863,7 @@ msgstr "Tür"
 msgid "Line break"
 msgstr "Satır kesme"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "Liste ayırıcı"
@@ -904,7 +904,7 @@ msgstr "Adlı birimler"
 msgid "Normalization"
 msgstr "Normalleştirme"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "Sayı değil"
@@ -1040,7 +1040,7 @@ msgstr "Üst simge üs"
 msgid "Suppress segmentation"
 msgstr "Bölütlemeyi bastır"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "Saat"
 msgid "Time pattern"
 msgstr "Saat deseni"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "Saat ayırıcı"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "Birime duyarlı iletilerde kullanılan uzunluk birimi."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "Değer"
@@ -1417,7 +1417,7 @@ msgstr "Boşluklar ve noktalama en düşük seviyeye düşer."
 msgid "Strength"
 msgstr "Güç"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "Alt etiket"

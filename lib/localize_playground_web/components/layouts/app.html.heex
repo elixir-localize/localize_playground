@@ -2,10 +2,10 @@
   <div class="lp-header-top">
     <div class="lp-brand">
       <a class="lp-brand-home" href="/">
-        <img class="lp-logo" src="/assets/logo.png" alt={gettext("Localize")} />
+        <img class="lp-logo" src="/assets/logo.png" alt={~t"Localize"} />
       </a>
       <div class="lp-brand-text">
-        <h1><a class="lp-brand-home" href="/">{gettext("Localize Playground")}</a></h1>
+        <h1><a class="lp-brand-home" href="/">{~t"Localize Playground"}</a></h1>
         <p>
           <a class="lp-repo" href="https://github.com/elixir-localize/localize_playground" target="_blank" rel="noopener">github.com/elixir-localize/localize_playground</a>
         </p>
@@ -35,26 +35,26 @@
     </details>
   </div>
   <nav class="lp-tabs">
-    <a class={"#{if @live_action == :locales, do: "active"}"} href={tab_href(@current_locale, "/locales")}>{gettext("Locales")}</a>
-    <a class={"#{if @live_action == :numbers, do: "active"}"} href={tab_href(@current_locale, "/numbers")}>{gettext("Numbers")}</a>
-    <a class={"#{if @live_action == :inputs, do: "active"}"} href={tab_href(@current_locale, "/inputs")}>{gettext("Inputs")}</a>
-    <a class={"#{if @live_action == :dates, do: "active"}"} href={tab_href(@current_locale, "/dates")}>{gettext("Dates & Times")}</a>
-    <a class={"#{if @live_action == :intervals, do: "active"}"} href={tab_href(@current_locale, "/intervals")}>{gettext("Intervals")}</a>
-    <a class={"#{if @live_action == :durations, do: "active"}"} href={tab_href(@current_locale, "/durations")}>{gettext("Durations")}</a>
-    <a class={"#{if @live_action == :units, do: "active"}"} href={tab_href(@current_locale, "/units")}>{gettext("Units")}</a>
-    <a class={"#{if @live_action == :messages, do: "active"}"} href={tab_href(@current_locale, "/messages")}>{gettext("Messages")}</a>
-    <a class={"#{if @live_action == :calendars, do: "active"}"} href={tab_href(@current_locale, "/calendars")}>{gettext("Calendars")}</a>
-    <a class={"#{if @live_action == :lists, do: "active"}"} href={tab_href(@current_locale, "/lists")}>{gettext("Lists")}</a>
-    <a class={"#{if @live_action == :collation, do: "active"}"} href={tab_href(@current_locale, "/collation")}>{gettext("Collation")}</a>
+    <a class={"#{if @live_action == :locales, do: "active"}"} href={tab_href(@current_locale, "/locales")}>{~t"Locales"}</a>
+    <a class={"#{if @live_action == :numbers, do: "active"}"} href={tab_href(@current_locale, "/numbers")}>{~t"Numbers"}</a>
+    <a class={"#{if @live_action == :inputs, do: "active"}"} href={tab_href(@current_locale, "/inputs")}>{~t"Inputs"}</a>
+    <a class={"#{if @live_action == :dates, do: "active"}"} href={tab_href(@current_locale, "/dates")}>{~t"Dates & Times"}</a>
+    <a class={"#{if @live_action == :intervals, do: "active"}"} href={tab_href(@current_locale, "/intervals")}>{~t"Intervals"}</a>
+    <a class={"#{if @live_action == :durations, do: "active"}"} href={tab_href(@current_locale, "/durations")}>{~t"Durations"}</a>
+    <a class={"#{if @live_action == :units, do: "active"}"} href={tab_href(@current_locale, "/units")}>{~t"Units"}</a>
+    <a class={"#{if @live_action == :messages, do: "active"}"} href={tab_href(@current_locale, "/messages")}>{~t"Messages"}</a>
+    <a class={"#{if @live_action == :calendars, do: "active"}"} href={tab_href(@current_locale, "/calendars")}>{~t"Calendars"}</a>
+    <a class={"#{if @live_action == :lists, do: "active"}"} href={tab_href(@current_locale, "/lists")}>{~t"Lists"}</a>
+    <a class={"#{if @live_action == :collation, do: "active"}"} href={tab_href(@current_locale, "/collation")}>{~t"Collation"}</a>
   </nav>
 </header>
 <main class="lp-main">
   {@inner_content}
 </main>
 <footer class="lp-footer">
-  {raw(gettext("Explore CLDR via {$link}.", link: ~S|<a href="https://github.com/elixir-localize/localize">Localize</a>|))}
+  {raw(~t"Explore CLDR via #{link = ~S|<a href="https://github.com/elixir-localize/localize">Localize</a>|}.")}
   <span class="lp-footer-sep">·</span>
-  <a href="https://github.com/elixir-localize/localize_playground/discussions" target="_blank" rel="noopener">{gettext("Provide feedback")}</a>
+  <a href="https://github.com/elixir-localize/localize_playground/discussions" target="_blank" rel="noopener">{~t"Provide feedback"}</a>
 </footer>
 <LocalizePlaygroundWeb.HexDocs.panel />
 <LocalizePlaygroundWeb.PatternReference.panel />

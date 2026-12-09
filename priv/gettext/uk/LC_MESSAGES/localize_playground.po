@@ -640,7 +640,7 @@ msgstr "Чиста тривалість у секундах"
 msgid "Approximate"
 msgstr "Приблизний"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "Знак приблизно"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "Експоненційний"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "Поле"
@@ -828,7 +828,7 @@ msgstr "Ігнорувати діакритику"
 msgid "Include case differences — true / false."
 msgstr "Враховувати відмінності регістру — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "Нескінченність"
@@ -863,7 +863,7 @@ msgstr "Тип"
 msgid "Line break"
 msgstr "Перенесення рядка"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "Роздільник списку"
@@ -904,7 +904,7 @@ msgstr "Іменовані одиниці"
 msgid "Normalization"
 msgstr "Нормалізація"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "Не число"
@@ -1040,7 +1040,7 @@ msgstr "Надрядковий показник степеня"
 msgid "Suppress segmentation"
 msgstr "Придушити сегментацію"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "Час"
 msgid "Time pattern"
 msgstr "Шаблон часу"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "Роздільник часу"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "Одиниця довжини, що використовується в повідомленнях з урахуванням одиниць."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "Значення"
@@ -1417,7 +1417,7 @@ msgstr "Пробіли та пунктуація опускаються на н�
 msgid "Strength"
 msgstr "Сила"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "Підтег"

@@ -640,7 +640,7 @@ msgstr "秒単位の生の期間"
 msgid "Approximate"
 msgstr "近似"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "近似記号"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "指数"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "フィールド"
@@ -828,7 +828,7 @@ msgstr "アクセントを無視"
 msgid "Include case differences — true / false."
 msgstr "大文字小文字の違いを含める — true / false。"
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "無限大"
@@ -863,7 +863,7 @@ msgstr "種類"
 msgid "Line break"
 msgstr "改行"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "リスト区切り"
@@ -904,7 +904,7 @@ msgstr "名前付き単位"
 msgid "Normalization"
 msgstr "正規化"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "非数"
@@ -1040,7 +1040,7 @@ msgstr "上付き指数"
 msgid "Suppress segmentation"
 msgstr "セグメンテーション抑制"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "時刻"
 msgid "Time pattern"
 msgstr "時刻パターン"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "時刻区切り"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "単位認識メッセージで使用される長さの単位。"
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "値"
@@ -1417,7 +1417,7 @@ msgstr "スペースと句読点は最下レベルに落ちる。"
 msgid "Strength"
 msgstr "強度"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "サブタグ"

@@ -112,7 +112,7 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
          {:ok, d2} <- Date.from_iso8601(b) do
       {d1, d2, nil}
     else
-      _ -> {nil, nil, gettext("Invalid date in range")}
+      _ -> {nil, nil, ~t"Invalid date in range"}
     end
   end
 
@@ -121,7 +121,7 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
          {:ok, t2} <- Time.from_iso8601(b) do
       {t1, t2, nil}
     else
-      _ -> {nil, nil, gettext("Invalid time in range")}
+      _ -> {nil, nil, ~t"Invalid time in range"}
     end
   end
 
@@ -130,7 +130,7 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
          {:ok, d2} <- NaiveDateTime.from_iso8601(b) do
       {d1, d2, nil}
     else
-      _ -> {nil, nil, gettext("Invalid date/time in range")}
+      _ -> {nil, nil, ~t"Invalid date/time in range"}
     end
   end
 
@@ -152,44 +152,44 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("Locale & range")}>
+      <.section title={~t"Locale & range"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale">
+          <.field label={~t"Locale"} for="locale">
             <input id="locale" name="locale" type="text" list="iv-locales" value={@locale} phx-debounce="200" />
             <datalist id="iv-locales">
               <option :for={l <- @locale_options} value={l}></option>
             </datalist>
           </.field>
 
-          <.field :if={@family == :date} label={gettext("From")} for="from_date">
+          <.field :if={@family == :date} label={~t"From"} for="from_date">
             <input id="from_date" name="from_date" type="text" value={@from_date} phx-debounce="250" />
           </.field>
-          <.field :if={@family == :date} label={gettext("To")} for="to_date">
+          <.field :if={@family == :date} label={~t"To"} for="to_date">
             <input id="to_date" name="to_date" type="text" value={@to_date} phx-debounce="250" />
           </.field>
 
-          <.field :if={@family == :time} label={gettext("From (HH:MM:SS)")} for="from_time">
+          <.field :if={@family == :time} label={~t"From (HH:MM:SS)"} for="from_time">
             <input id="from_time" name="from_time" type="text" value={@from_time} phx-debounce="250" />
           </.field>
-          <.field :if={@family == :time} label={gettext("To (HH:MM:SS)")} for="to_time">
+          <.field :if={@family == :time} label={~t"To (HH:MM:SS)"} for="to_time">
             <input id="to_time" name="to_time" type="text" value={@to_time} phx-debounce="250" />
           </.field>
 
-          <.field :if={@family == :datetime} label={gettext("From (ISO 8601)")} for="from_datetime">
+          <.field :if={@family == :datetime} label={~t"From (ISO 8601)"} for="from_datetime">
             <input id="from_datetime" name="from_datetime" type="text" value={@from_datetime} phx-debounce="250" />
           </.field>
-          <.field :if={@family == :datetime} label={gettext("To (ISO 8601)")} for="to_datetime">
+          <.field :if={@family == :datetime} label={~t"To (ISO 8601)"} for="to_datetime">
             <input id="to_datetime" name="to_datetime" type="text" value={@to_datetime} phx-debounce="250" />
           </.field>
         </div>
       </.section>
 
-      <.section title={gettext("Formatted interval")} class="lp-result-section">
+      <.section title={~t"Formatted interval"} class="lp-result-section">
         <.call_code code={@call_code} />
         <.result_card result={@result} />
       </.section>
 
-      <.section title={gettext("Family")}>
+      <.section title={~t"Family"}>
         <div class="lp-radio-cards">
           <label :for={f <- @families} class={"lp-radio-card" <> if(@family == f.id, do: " active", else: "")}>
             <input type="radio" name="family" value={f.id} checked={@family == f.id} />
@@ -199,14 +199,14 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
         </div>
       </.section>
 
-      <.section title={gettext("Style & format")}>
+      <.section title={~t"Style & format"}>
         <div class="lp-sub-controls">
-          <.field label={gettext("Format")} hint={gettext("Tightness of the representation")}>
+          <.field label={~t"Format"} hint={~t"Tightness of the representation"}>
             <select name="format">
               <option :for={f <- @formats} value={f} selected={@format == f}>{f}</option>
             </select>
           </.field>
-          <.field label={gettext("Fields")} hint={gettext("Which date fields appear")}>
+          <.field label={~t"Fields"} hint={~t"Which date fields appear"}>
             <select name="fields">
               <option :for={f <- @field_options} value={f} selected={@fields == f}>{f}</option>
             </select>
@@ -223,12 +223,12 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
     ~H"""
     <div class="lp-call-code" phx-hook="CopyToClipboard" id="iv-call-wrapper">
       <LocalizePlaygroundWeb.HexDocs.code code={@code} id="iv-call-text" />
-      <button type="button" class="lp-copy-btn" data-copy-target="#iv-call-text" aria-label={gettext("Copy")}>
+      <button type="button" class="lp-copy-btn" data-copy-target="#iv-call-text" aria-label={~t"Copy"}>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="9" height="9" rx="1.5" />
           <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
         </svg>
-        <span class="lp-copy-label">{gettext("Copy")}</span>
+        <span class="lp-copy-label">{~t"Copy"}</span>
       </button>
     </div>
     """
@@ -243,7 +243,7 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
 
   defp result_card(%{result: {:error, msg}} = assigns) do
     assigns = assign(assigns, :msg, msg)
-    ~H|<div class="lp-error"><strong>{gettext("Error:")}</strong> {@msg}</div>|
+    ~H|<div class="lp-error"><strong>{~t"Error:"}</strong> {@msg}</div>|
   end
 
   defp result_card(assigns), do: ~H|<div class="lp-result lp-muted">—</div>|

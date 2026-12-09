@@ -289,9 +289,9 @@ Localize.Unit.to_string(converted#{locale_opt})|
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("Unit")}>
+      <.section title={~t"Unit"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale">
+          <.field label={~t"Locale"} for="locale">
             <input id="locale" name="locale" type="text" list="u-locales" value={@locale} phx-debounce="200" />
             <datalist id="u-locales">
               <option :for={l <- @locale_options} value={l}></option>
@@ -300,23 +300,23 @@ Localize.Unit.to_string(converted#{locale_opt})|
         </div>
       </.section>
 
-      <.section title={gettext("Unit")}>
+      <.section title={~t"Unit"}>
         <div class="lp-unit-builder">
-          <.field label={gettext("Number")} for="number">
+          <.field label={~t"Number"} for="number">
             <input id="number" name="number" type="text" value={@number} inputmode="decimal" phx-debounce="200" />
           </.field>
 
           <.field
-            label={gettext("Format")}
+            label={~t"Format"}
             for="format"
-            hint={gettext("Display width — to_string/2 takes it as :format, display_name/2 as :style")}
+            hint={~t"Display width — to_string/2 takes it as :format, display_name/2 as :style"}
           >
             <select id="format" name="format">
               <option :for={f <- @formats} value={f} selected={@format == f}>{f}</option>
             </select>
           </.field>
 
-          <.field label={gettext("Power")} for="source_power">
+          <.field label={~t"Power"} for="source_power">
             <select id="source_power" name="source_power">
               <option :for={p <- @powers} value={p} selected={@source_power == p}>
                 {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", Map.fetch!(@power_labels, p))}
@@ -324,7 +324,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
             </select>
           </.field>
 
-          <.field label={gettext("Prefix")} for="source_prefix">
+          <.field label={~t"Prefix"} for="source_prefix">
             <select id="source_prefix" name="source_prefix">
               <option :for={p <- @prefixes} value={p} selected={@source_prefix == p}>
                 {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", Map.fetch!(@prefix_labels, p))}
@@ -332,13 +332,13 @@ Localize.Unit.to_string(converted#{locale_opt})|
             </select>
           </.field>
 
-          <.field label={gettext("Category")} for="source_category">
+          <.field label={~t"Category"} for="source_category">
             <select id="source_category" name="source_category">
               <option :for={{category, _} <- @units_by_category} value={category} selected={@source_category == category}>{category}</option>
             </select>
           </.field>
 
-          <.field label={gettext("Unit")} for="source_unit">
+          <.field label={~t"Unit"} for="source_unit">
             <select id="source_unit" name="source_unit">
               <option :for={u <- UnitView.units_for_category(@units_by_category, @source_category)} value={u} selected={@source_unit == u}>{u}</option>
             </select>
@@ -346,13 +346,13 @@ Localize.Unit.to_string(converted#{locale_opt})|
         </div>
       </.section>
 
-      <.section title={gettext("Formatted output")} class="lp-result-section">
+      <.section title={~t"Formatted output"} class="lp-result-section">
         <.result_card result={source_formatted(@source_result)} />
         <.call_code code={@source_call_code} id="u-source-call" />
         <dl class="lp-meta-table lp-unit-summary">
-          <dt>{gettext("Unit name")}</dt>
+          <dt>{~t"Unit name"}</dt>
           <dd class="lp-iex-value"><code>{@source_unit_name}</code></dd>
-          <dt>{gettext("Display name")}</dt>
+          <dt>{~t"Display name"}</dt>
           <dd>
             <div class="lp-iex-session">
               <div class="lp-iex-line">
@@ -362,7 +362,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
               <div class="lp-iex-result">{inspect_result(@source_result, :display_name)}</div>
             </div>
           </dd>
-          <dt>{gettext("Category")}</dt>
+          <dt>{~t"Category"}</dt>
           <dd>
             <div class="lp-iex-session">
               <div class="lp-iex-line">
@@ -375,9 +375,9 @@ Localize.Unit.to_string(converted#{locale_opt})|
         </dl>
       </.section>
 
-      <.section title={gettext("Convert to")}>
+      <.section title={~t"Convert to"}>
         <div class="lp-unit-builder no-number">
-          <.field label={gettext("Power")} for="target_power">
+          <.field label={~t"Power"} for="target_power">
             <select id="target_power" name="target_power">
               <option :for={p <- @powers} value={p} selected={@target_power == p}>
                 {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", Map.fetch!(@power_labels, p))}
@@ -385,7 +385,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
             </select>
           </.field>
 
-          <.field label={gettext("Prefix")} for="target_prefix">
+          <.field label={~t"Prefix"} for="target_prefix">
             <select id="target_prefix" name="target_prefix">
               <option :for={p <- @prefixes} value={p} selected={@target_prefix == p}>
                 {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", Map.fetch!(@prefix_labels, p))}
@@ -393,13 +393,13 @@ Localize.Unit.to_string(converted#{locale_opt})|
             </select>
           </.field>
 
-          <.field label={gettext("Category")} for="target_category">
+          <.field label={~t"Category"} for="target_category">
             <select id="target_category" name="target_category">
               <option :for={{category, _} <- @units_by_category} value={category} selected={@target_category == category}>{category}</option>
             </select>
           </.field>
 
-          <.field label={gettext("Unit")} for="target_unit">
+          <.field label={~t"Unit"} for="target_unit">
             <select id="target_unit" name="target_unit">
               <option :for={u <- UnitView.units_for_category(@units_by_category, @target_category)} value={u} selected={@target_unit == u}>{u}</option>
             </select>
@@ -407,7 +407,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
         </div>
 
         <dl class="lp-meta-table lp-unit-summary">
-          <dt>{gettext("Target unit")}</dt>
+          <dt>{~t"Target unit"}</dt>
           <dd><code>{@target_unit_name}</code></dd>
         </dl>
 
@@ -415,8 +415,8 @@ Localize.Unit.to_string(converted#{locale_opt})|
         <.result_card result={@conversion_result} />
       </.section>
 
-      <.section title={gettext("Convert to preferred unit for measurement system")}>
-        <.field label={gettext("Measurement system")} for="system">
+      <.section title={~t"Convert to preferred unit for measurement system"}>
+        <.field label={~t"Measurement system"} for="system">
           <select id="system" name="system">
             <option :for={{id, label} <- @systems} value={id} selected={@system == id}>
               {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", label)}
@@ -428,9 +428,9 @@ Localize.Unit.to_string(converted#{locale_opt})|
         <.result_card result={@preferred_result} />
       </.section>
 
-      <.section title={gettext("Convert to preferred unit for the locale's territory")}>
+      <.section title={~t"Convert to preferred unit for the locale's territory"}>
         <p class="lp-muted">
-          {raw(gettext("Locale {$locale} → measurement system {$system}.", locale: "<code>#{@locale}</code>", system: "<code>#{@territory_system}</code>"))}
+          {raw(~t"Locale #{locale = "<code>#{@locale}</code>"} → measurement system #{system = "<code>#{@territory_system}</code>"}.")}
         </p>
 
         <.call_code code={@territory_call_code} id="u-terr-call" />
@@ -456,12 +456,12 @@ Localize.Unit.to_string(converted#{locale_opt})|
     ~H"""
     <div class="lp-call-code" phx-hook="CopyToClipboard" id={"#{@id}-wrapper"}>
       <LocalizePlaygroundWeb.HexDocs.code code={@code} id={@id} />
-      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={gettext("Copy")}>
+      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={~t"Copy"}>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="9" height="9" rx="1.5" />
           <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
         </svg>
-        <span class="lp-copy-label">{gettext("Copy")}</span>
+        <span class="lp-copy-label">{~t"Copy"}</span>
       </button>
     </div>
     """
@@ -481,7 +481,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
 
   defp result_card(%{result: {:error, msg}} = assigns) do
     assigns = assign(assigns, :msg, msg)
-    ~H|<div class="lp-error"><strong>{gettext("Error:")}</strong> {@msg}</div>|
+    ~H|<div class="lp-error"><strong>{~t"Error:"}</strong> {@msg}</div>|
   end
 
   defp result_card(assigns), do: ~H|<div class="lp-result lp-muted">—</div>|

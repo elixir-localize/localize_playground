@@ -410,9 +410,9 @@ defmodule LocalizePlaygroundWeb.DatesLive do
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("Locale & value")}>
+      <.section title={~t"Locale & value"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale">
+          <.field label={~t"Locale"} for="locale">
             <input
               id="locale"
               name="locale"
@@ -426,7 +426,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
             </datalist>
           </.field>
 
-          <.field label={gettext("Calendar")} hint={gettext("Which CLDR calendar to format in.")}>
+          <.field label={~t"Calendar"} hint={~t"Which CLDR calendar to format in."}>
             <select name="calendar">
               <option
                 :for={{value, label} <- @calendar_options}
@@ -438,29 +438,29 @@ defmodule LocalizePlaygroundWeb.DatesLive do
             </select>
           </.field>
 
-          <.field :if={@family == :date} label={gettext("Date (YYYY-MM-DD)")} for="date_text">
+          <.field :if={@family == :date} label={~t"Date (YYYY-MM-DD)"} for="date_text">
             <input id="date_text" name="date_text" type="text" value={@date_text} phx-debounce="250" />
           </.field>
 
-          <.field :if={@family == :time} label={gettext("Time (HH:MM:SS)")} for="time_text">
+          <.field :if={@family == :time} label={~t"Time (HH:MM:SS)"} for="time_text">
             <input id="time_text" name="time_text" type="text" value={@time_text} phx-debounce="250" />
           </.field>
 
-          <.field :if={@family == :datetime} label={gettext("Date & Time (ISO 8601)")} for="datetime_text" hint={gettext("Add a trailing Z or ±HH:MM offset to format as a DateTime with time zone.")}>
+          <.field :if={@family == :datetime} label={~t"Date & Time (ISO 8601)"} for="datetime_text" hint={~t"Add a trailing Z or ±HH:MM offset to format as a DateTime with time zone."}>
             <input id="datetime_text" name="datetime_text" type="text" value={@datetime_text} phx-debounce="250" />
           </.field>
 
-          <.field :if={@family == :datetime} label={gettext("Shift to time zone")} for="timezone" hint={gettext("Picks an IANA zone and calls DateTime.shift_zone/2.")}>
+          <.field :if={@family == :datetime} label={~t"Shift to time zone"} for="timezone" hint={~t"Picks an IANA zone and calls DateTime.shift_zone/2."}>
             <select id="timezone" name="timezone">
               <option :for={tz <- @common_timezones} value={tz} selected={@timezone == tz}>
-                {if tz == "", do: gettext("(none)"), else: tz}
+                {if tz == "", do: ~t"(none)", else: tz}
               </option>
             </select>
           </.field>
         </div>
 
         <div :if={@family in [:time, :datetime]} class="lp-dt-secondary-row">
-          <.field label={gettext("Hour cycle")}>
+          <.field label={~t"Hour cycle"}>
             <select name="hour_cycle">
               <option :for={{value, label} <- @hour_cycles} value={value} selected={@hour_cycle == value}>
                 {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", label)}
@@ -470,12 +470,12 @@ defmodule LocalizePlaygroundWeb.DatesLive do
         </div>
       </.section>
 
-      <.section title={gettext("Formatted output")} class="lp-result-section">
+      <.section title={~t"Formatted output"} class="lp-result-section">
         <.call_code code={@call_code} />
         <.result_card result={@result} />
       </.section>
 
-      <.section title={gettext("What to format")}>
+      <.section title={~t"What to format"}>
         <div class="lp-radio-cards">
           <label :for={f <- @families} class={"lp-radio-card" <> if(@family == f.id, do: " active", else: "")}>
             <input type="radio" name="family" value={f.id} checked={@family == f.id} />
@@ -485,7 +485,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
         </div>
       </.section>
 
-      <.section title={gettext("Format kind")}>
+      <.section title={~t"Format kind"}>
         <div class="lp-radio-cards">
           <label :for={k <- @format_kinds} class={"lp-radio-card" <> if(@format_kind == k.id, do: " active", else: "")}>
             <input type="radio" name="format_kind" value={k.id} checked={@format_kind == k.id} />
@@ -497,43 +497,43 @@ defmodule LocalizePlaygroundWeb.DatesLive do
         <div class="lp-dt-format-controls">
           <%= case @format_kind do %>
             <% :style -> %>
-              <.field label={gettext("Format")}>
+              <.field label={~t"Format"}>
                 <select name="style">
                   <option :for={s <- @standard_styles} value={s} selected={@style == s}>{String.capitalize(to_string(s))}</option>
                 </select>
               </.field>
-              <.field label={gettext("Prefer")}>
+              <.field label={~t"Prefer"}>
                 <select name="prefer">
-                  <option value="unicode" selected={@prefer == :unicode}>{gettext("Unicode (recommended)")}</option>
-                  <option value="ascii" selected={@prefer == :ascii}>{gettext("ASCII-only")}</option>
+                  <option value="unicode" selected={@prefer == :unicode}>{~t"Unicode (recommended)"}</option>
+                  <option value="ascii" selected={@prefer == :ascii}>{~t"ASCII-only"}</option>
                 </select>
               </.field>
             <% :skeleton -> %>
-              <.field label={gettext("Skeleton")} for="skeleton" hint={gettext("All CLDR skeletons for date, time, and datetime.")}>
+              <.field label={~t"Skeleton"} for="skeleton" hint={~t"All CLDR skeletons for date, time, and datetime."}>
                 <select id="skeleton" name="skeleton">
                   <option :for={s <- @skeletons} value={s} selected={to_string(@skeleton) == to_string(s)}>{s}</option>
                 </select>
               </.field>
-              <.field label={gettext("Prefer")}>
+              <.field label={~t"Prefer"}>
                 <select name="prefer">
-                  <option value="unicode" selected={@prefer == :unicode}>{gettext("Unicode (recommended)")}</option>
-                  <option value="ascii" selected={@prefer == :ascii}>{gettext("ASCII-only")}</option>
+                  <option value="unicode" selected={@prefer == :unicode}>{~t"Unicode (recommended)"}</option>
+                  <option value="ascii" selected={@prefer == :ascii}>{~t"ASCII-only"}</option>
                 </select>
               </.field>
             <% :pattern -> %>
-              <.field label={gettext("Pattern")} for="pattern" hint={gettext("CLDR pattern; quote literals with single quotes.")}>
+              <.field label={~t"Pattern"} for="pattern" hint={~t"CLDR pattern; quote literals with single quotes."}>
                 <input id="pattern" name="pattern" type="text" value={@pattern} phx-debounce="200" class="lp-mono-input" />
               </.field>
               <div class="lp-pattern-help">
                 <button type="button" class="lp-pattern-help-btn" data-pattern-open>
-                  {gettext("📖 Open pattern reference panel")}
+                  {~t"📖 Open pattern reference panel"}
                 </button>
               </div>
           <% end %>
         </div>
       </.section>
 
-      <.section :if={@skeleton_info} title={gettext("Skeleton resolution")}>
+      <.section :if={@skeleton_info} title={~t"Skeleton resolution"}>
         <.skeleton_info info={@skeleton_info} />
       </.section>
 
@@ -550,14 +550,14 @@ defmodule LocalizePlaygroundWeb.DatesLive do
       <button
         type="button"
         class="lp-copy-btn"
-        aria-label={gettext("Copy")}
+        aria-label={~t"Copy"}
         data-copy-target="#dt-call-text"
       >
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="9" height="9" rx="1.5" />
           <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
         </svg>
-        <span class="lp-copy-label">{gettext("Copy")}</span>
+        <span class="lp-copy-label">{~t"Copy"}</span>
       </button>
     </div>
     """
@@ -577,7 +577,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
     assigns = assign(assigns, :text, message)
 
     ~H"""
-    <div class="lp-error"><strong>{gettext("Error:")}</strong> {@text}</div>
+    <div class="lp-error"><strong>{~t"Error:"}</strong> {@text}</div>
     """
   end
 
@@ -598,11 +598,11 @@ defmodule LocalizePlaygroundWeb.DatesLive do
   defp skeleton_info(assigns) do
     ~H"""
     <dl class="lp-meta-table">
-      <dt>{gettext("Requested skeleton")}</dt>
+      <dt>{~t"Requested skeleton"}</dt>
       <dd><code>{inspect(@info.requested)}</code></dd>
-      <dt>{gettext("Resolved skeleton")}</dt>
+      <dt>{~t"Resolved skeleton"}</dt>
       <dd><code>{inspect(@info.resolved)}</code></dd>
-      <dt>{gettext("Derived pattern")}</dt>
+      <dt>{~t"Derived pattern"}</dt>
       <dd><code>{inspect(@info.pattern)}</code></dd>
     </dl>
     """

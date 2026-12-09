@@ -249,16 +249,16 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("Locale & calendar")}>
+      <.section title={~t"Locale & calendar"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale">
+          <.field label={~t"Locale"} for="locale">
             <input id="locale" name="locale" type="text" list="cal-locales" value={@locale} phx-debounce="200" />
             <datalist id="cal-locales">
               <option :for={l <- @locale_options} value={l}></option>
             </datalist>
           </.field>
 
-          <.field label={gettext("Calendar")} for="calendar">
+          <.field label={~t"Calendar"} for="calendar">
             <select id="calendar" name="calendar">
               <option :for={{c, label} <- @calendars} value={inspect(c)} selected={@calendar == c}>
                 {label} ({inspect(c)})
@@ -266,7 +266,7 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
             </select>
           </.field>
 
-          <.field label={gettext("Style / width")} for="style">
+          <.field label={~t"Style / width"} for="style">
             <select id="style" name="style">
               <option :for={{id, label} <- @styles} value={id} selected={@style == id}>
                 {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", label)}
@@ -274,7 +274,7 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
             </select>
           </.field>
 
-          <.field label={gettext("Context")} for="context" hint={gettext("Affects capitalisation + choice of variant.")}>
+          <.field label={~t"Context"} for="context" hint={~t"Affects capitalisation + choice of variant."}>
             <select id="context" name="context">
               <option :for={{id, label} <- @contexts} value={id} selected={@context == id}>
                 {Gettext.dgettext(LocalizePlaygroundWeb.Gettext, "localize_playground", label)}
@@ -284,67 +284,67 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
         </div>
       </.section>
 
-      <.section title={gettext("Calendar system")} class="lp-result-section">
+      <.section title={~t"Calendar system"} class="lp-result-section">
         <p class="lp-muted lp-help-text">
-          {gettext("The localized display name of the calendar system itself — derived from CLDR via Localize.Calendar.display_name/3.")}
+          {~t"The localized display name of the calendar system itself — derived from CLDR via Localize.Calendar.display_name/3."}
         </p>
         <div class="lp-result">{@calendar_name}</div>
         <.call_code code={@calendar_call_code} id="cal-call" />
       </.section>
 
-      <.section title={gettext("Months")}>
+      <.section title={~t"Months"}>
         <p class="lp-muted lp-help-text">
-          {gettext("Month numbers are 1-based. Some calendars (e.g. Hebrew) have 13 months.")}
+          {~t"Month numbers are 1-based. Some calendars (e.g. Hebrew) have 13 months."}
         </p>
-        <.name_table rows={@months} label={gettext("Month")} />
+        <.name_table rows={@months} label={~t"Month"} />
       </.section>
 
-      <.section title={gettext("Days of week")}>
+      <.section title={~t"Days of week"}>
         <p class="lp-muted lp-help-text">
-          {gettext("ISO 8601 day numbers: 1 = Monday through 7 = Sunday. The first day varies by locale — see the Week info panel below.")}
+          {~t"ISO 8601 day numbers: 1 = Monday through 7 = Sunday. The first day varies by locale — see the Week info panel below."}
         </p>
-        <.name_table rows={@days} label={gettext("Day")} />
+        <.name_table rows={@days} label={~t"Day"} />
       </.section>
 
-      <.section title={gettext("Quarters")}>
-        <.name_table rows={@quarters} label={gettext("Quarter")} />
+      <.section title={~t"Quarters"}>
+        <.name_table rows={@quarters} label={~t"Quarter"} />
       </.section>
 
-      <.section :if={@eras != []} title={gettext("Eras")}>
+      <.section :if={@eras != []} title={~t"Eras"}>
         <p class="lp-muted lp-help-text">
-          {gettext("Each calendar defines its own era sequence. E.g., :japanese has Meiji, Taisho, Shōwa, Heisei, Reiwa; :gregorian has BC / AD.")}
+          {~t"Each calendar defines its own era sequence. E.g., :japanese has Meiji, Taisho, Shōwa, Heisei, Reiwa; :gregorian has BC / AD."}
         </p>
-        <.name_table rows={@eras} label={gettext("Era")} />
+        <.name_table rows={@eras} label={~t"Era"} />
       </.section>
 
-      <.section :if={@day_periods != []} title={gettext("Day periods")}>
+      <.section :if={@day_periods != []} title={~t"Day periods"}>
         <p class="lp-muted lp-help-text">
-          {gettext("AM/PM plus CLDR's flexible day-period set: :morning1, :afternoon1, :evening1, :night1, etc. Not every locale defines every period.")}
+          {~t"AM/PM plus CLDR's flexible day-period set: :morning1, :afternoon1, :evening1, :night1, etc. Not every locale defines every period."}
         </p>
-        <.name_table rows={@day_periods} label={gettext("Period")} />
+        <.name_table rows={@day_periods} label={~t"Period"} />
       </.section>
 
-      <.section :if={@date_time_fields != []} title={gettext("Date-time field names")}>
+      <.section :if={@date_time_fields != []} title={~t"Date-time field names"}>
         <p class="lp-muted lp-help-text">
-          {gettext("Localized labels for the individual fields — useful for form captions, error messages, and chrono-aware UIs.")}
+          {~t"Localized labels for the individual fields — useful for form captions, error messages, and chrono-aware UIs."}
         </p>
-        <.name_table rows={@date_time_fields} label={gettext("Field")} />
+        <.name_table rows={@date_time_fields} label={~t"Field"} />
       </.section>
 
-      <.section :if={@week_info} title={gettext("Week info for the locale's territory")}>
+      <.section :if={@week_info} title={~t"Week info for the locale's territory"}>
         <p class="lp-muted lp-help-text">
-          {gettext("CLDR tracks per-territory week conventions: which day starts the week, how many days the first week of the year must contain, and which days are weekend.")}
+          {~t"CLDR tracks per-territory week conventions: which day starts the week, how many days the first week of the year must contain, and which days are weekend."}
         </p>
         <dl class="lp-meta-table lp-unit-summary">
-          <dt>{gettext("Territory")}</dt>
+          <dt>{~t"Territory"}</dt>
           <dd><code>{@week_info.territory}</code></dd>
-          <dt>{gettext("First day of week")}</dt>
+          <dt>{~t"First day of week"}</dt>
           <dd>{day_label(@week_info.first_day)}</dd>
-          <dt>{gettext("Minimum days in first week")}</dt>
+          <dt>{~t"Minimum days in first week"}</dt>
           <dd>{@week_info.min_days}</dd>
-          <dt>{gettext("Weekend")}</dt>
+          <dt>{~t"Weekend"}</dt>
           <dd>{@week_info.weekend |> Enum.map_join(", ", &day_label/1)}</dd>
-          <dt>{gettext("Weekdays")}</dt>
+          <dt>{~t"Weekdays"}</dt>
           <dd>{@week_info.weekdays |> Enum.map_join(", ", &day_label/1)}</dd>
         </dl>
       </.section>
@@ -359,12 +359,12 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     ~H"""
     <div class="lp-call-code" phx-hook="CopyToClipboard" id={"#{@id}-wrapper"}>
       <LocalizePlaygroundWeb.HexDocs.code code={@code} id={@id} />
-      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={gettext("Copy")}>
+      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={~t"Copy"}>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="9" height="9" rx="1.5" />
           <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
         </svg>
-        <span class="lp-copy-label">{gettext("Copy")}</span>
+        <span class="lp-copy-label">{~t"Copy"}</span>
       </button>
     </div>
     """
@@ -387,7 +387,7 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     ~H"""
     <table class="lp-pattern-table lp-cal-table">
       <thead>
-        <tr><th>{@label}</th><th>{gettext("Value")}</th><th>{gettext("Localized name")}</th></tr>
+        <tr><th>{@label}</th><th>{~t"Value"}</th><th>{~t"Localized name"}</th></tr>
       </thead>
       <tbody>
         <tr :for={{value, name} <- @rows}>

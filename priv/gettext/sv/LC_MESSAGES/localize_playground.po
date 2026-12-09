@@ -640,7 +640,7 @@ msgstr "Rå varaktighet i sekunder"
 msgid "Approximate"
 msgstr "Ungefärlig"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "Ungefärlighets­tecken"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "Exponentiell"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "Fält"
@@ -828,7 +828,7 @@ msgstr "Ignorera accenter"
 msgid "Include case differences — true / false."
 msgstr "Ta med skillnader i versaler och gemener — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "Oändligt"
@@ -863,7 +863,7 @@ msgstr "Typ"
 msgid "Line break"
 msgstr "Radbrytning"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "Listseparator"
@@ -904,7 +904,7 @@ msgstr "Namngivna enheter"
 msgid "Normalization"
 msgstr "Normalisering"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "Inte-ett-tal"
@@ -1040,7 +1040,7 @@ msgstr "Upphöjd exponent"
 msgid "Suppress segmentation"
 msgstr "Undertryck segmentering"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "Tid"
 msgid "Time pattern"
 msgstr "Tidsmönster"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "Tidsavgränsare"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "Längdenhet som används i enhetsmedvetna meddelanden."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "Värde"
@@ -1417,7 +1417,7 @@ msgstr "Mellanslag och interpunktion faller till lägsta nivå."
 msgid "Strength"
 msgstr "Styrka"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "Deltagg"

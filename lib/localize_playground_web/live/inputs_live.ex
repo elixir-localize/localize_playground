@@ -191,9 +191,9 @@ defmodule LocalizePlaygroundWeb.InputsLive do
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("Locale")}>
+      <.section title={~t"Locale"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale" hint={gettext("Drives both fields, the parser and the validator.")}>
+          <.field label={~t"Locale"} for="locale" hint={~t"Drives both fields, the parser and the validator."}>
             <input id="locale" name="locale" type="text" list="input-locales" value={@locale} phx-debounce="300" />
             <datalist id="input-locales">
               <option :for={l <- @locale_options} value={l}></option>
@@ -216,21 +216,21 @@ defmodule LocalizePlaygroundWeb.InputsLive do
         <label class="lp-checkbox-row">
           <input type="checkbox" name="js" value="true" checked={@js} />
           <span>
-            {gettext("Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors.")}
+            {~t"Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."}
           </span>
         </label>
 
         <div :if={@locale_error} class="lp-error">
-          <strong>{gettext("Error:")}</strong> {@locale_error} {gettext("The fields render in en.")}
+          <strong>{~t"Error:"}</strong> {@locale_error} {~t"The fields render in en."}
         </div>
       </.section>
 
-      <.section title={gettext("Number input")}>
+      <.section title={~t"Number input"}>
         <p class="lp-muted lp-help-text">
           <code>&lt;.number_input name="number" locale=&#123;@locale&#125; min=&#123;0&#125; max=&#123;1_000_000&#125; decimals=&#123;2&#125; /&gt;</code>
         </p>
 
-        <.field label={gettext("Number")} for={field_id("number", @js)}>
+        <.field label={~t"Number"} for={field_id("number", @js)}>
           <.number_input
             name="number"
             id={field_id("number", @js)}
@@ -252,16 +252,16 @@ defmodule LocalizePlaygroundWeb.InputsLive do
         />
       </.section>
 
-      <.section title={gettext("Percent input")}>
+      <.section title={~t"Percent input"}>
         <p class="lp-muted lp-help-text">
           <code>&lt;.percent_input name="percent" locale=&#123;@locale&#125; min=&#123;0&#125; max=&#123;100&#125; decimals=&#123;1&#125; /&gt;</code>
         </p>
 
         <p class="lp-muted lp-help-text">
-          {gettext("The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field.")}
+          {~t"The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."}
         </p>
 
-        <.field label={gettext("Percent")} for={field_id("percent", @js)}>
+        <.field label={~t"Percent"} for={field_id("percent", @js)}>
           <.percent_input
             name="percent"
             id={field_id("percent", @js)}
@@ -294,14 +294,14 @@ defmodule LocalizePlaygroundWeb.InputsLive do
   defp outcome(assigns) do
     ~H"""
     <dl class="lp-meta-table">
-      <dt>{gettext("Submitted")}</dt>
+      <dt>{~t"Submitted"}</dt>
       <dd><code dir={submitted_direction(@submitted)}>{submitted_text(@submitted)}</code></dd>
-      <dt>{gettext("Parsed")}</dt>
+      <dt>{~t"Parsed"}</dt>
       <dd>
         <code class="lp-input-call">{@call}</code>
         <code class={["lp-input-parsed", parse_failed?(@result) && "lp-input-failed"]}>{parsed_text(@result)}</code>
       </dd>
-      <dt>{gettext("Validation")}</dt>
+      <dt>{~t"Validation"}</dt>
       <dd>
         <ul :if={match?([_ | _], validation_errors(@validation))} class="lp-input-errors">
           <li :for={{kind, message} <- validation_errors(@validation)}><code>{inspect(kind)}</code> {message}</li>
@@ -324,7 +324,7 @@ defmodule LocalizePlaygroundWeb.InputsLive do
   end
 
   defp submitted_text(%Decimal{} = value) do
-    gettext("nothing yet: the field was rendered from {$value}", value: inspect(value))
+    ~t"nothing yet: the field was rendered from #{value = inspect(value)}"
   end
 
   defp submitted_text(nil) do
@@ -347,10 +347,8 @@ defmodule LocalizePlaygroundWeb.InputsLive do
 
   defp parse_call(function, %Decimal{}, _locale) do
     # The leading `#` keeps the line a comment in the code block it is shown in.
-    "# " <>
-      gettext("nothing to parse until the field submits text ({$function})",
-        function: "Parser.#{function}/2"
-      )
+    call = "Parser.#{function}/2"
+    "# " <> ~t"nothing to parse until the field submits text (#{function = call})"
   end
 
   defp parse_call(function, value, locale) do

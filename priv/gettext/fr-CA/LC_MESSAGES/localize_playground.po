@@ -640,7 +640,7 @@ msgstr "Une durée brute en secondes"
 msgid "Approximate"
 msgstr "Approximatif"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "Signe d'approximation"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "Exponentiel"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "Champ"
@@ -828,7 +828,7 @@ msgstr "Ignorer les accents"
 msgid "Include case differences — true / false."
 msgstr "Tenir compte des différences de casse — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "Infini"
@@ -863,7 +863,7 @@ msgstr "Type"
 msgid "Line break"
 msgstr "Saut de ligne"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "Séparateur de liste"
@@ -904,7 +904,7 @@ msgstr "Unités nommées"
 msgid "Normalization"
 msgstr "Normalisation"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "Non-nombre"
@@ -1040,7 +1040,7 @@ msgstr "Exposant en indice supérieur"
 msgid "Suppress segmentation"
 msgstr "Supprimer la segmentation"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "Heure"
 msgid "Time pattern"
 msgstr "Motif de temps"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "Séparateur de temps"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "Unité de longueur utilisée dans les messages sensibles aux unités."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "Valeur"
@@ -1417,7 +1417,7 @@ msgstr "Les espaces et la ponctuation tombent au niveau le plus bas."
 msgid "Strength"
 msgstr "Force"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "Sous-balise"

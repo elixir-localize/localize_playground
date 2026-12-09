@@ -640,7 +640,7 @@ msgstr "مدة خام بالثواني"
 msgid "Approximate"
 msgstr "تقريبي"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "علامة التقريب"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "أسي"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "الحقل"
@@ -828,7 +828,7 @@ msgstr "تجاهل علامات التشكيل"
 msgid "Include case differences — true / false."
 msgstr "تضمين فروق حالة الأحرف — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "ما لا نهاية"
@@ -863,7 +863,7 @@ msgstr "النوع"
 msgid "Line break"
 msgstr "فاصل الأسطر"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "فاصل القائمة"
@@ -904,7 +904,7 @@ msgstr "وحدات مسماة"
 msgid "Normalization"
 msgstr "التطبيع"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "ليس رقمًا"
@@ -1040,7 +1040,7 @@ msgstr "أُس مرتفع"
 msgid "Suppress segmentation"
 msgstr "تعطيل التقسيم"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "الوقت"
 msgid "Time pattern"
 msgstr "نمط الوقت"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "فاصل الوقت"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "وحدة الطول المستخدمة في الرسائل المراعية للوحدات."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "القيمة"
@@ -1417,7 +1417,7 @@ msgstr "تنخفض المسافات وعلامات الترقيم إلى أدن�
 msgid "Strength"
 msgstr "القوة"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "وسم فرعي"

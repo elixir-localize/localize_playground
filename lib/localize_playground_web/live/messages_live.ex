@@ -318,9 +318,9 @@ masculine * {{He invited {$count} guests.}}
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("Message")}>
+      <.section title={~t"Message"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale">
+          <.field label={~t"Locale"} for="locale">
             <input id="locale" name="locale" type="text" list="msg-locales" value={@locale} phx-debounce="200" />
             <datalist id="msg-locales">
               <option :for={l <- @locale_options} value={l}></option>
@@ -329,12 +329,12 @@ masculine * {{He invited {$count} guests.}}
         </div>
       </.section>
 
-      <.section title={gettext("Formatted output")} class="lp-result-section">
+      <.section title={~t"Formatted output"} class="lp-result-section">
         <.result_card result={@result} />
         <.call_code code={@call_code} id="msg-call" />
       </.section>
 
-      <.section title={gettext("Examples")}>
+      <.section title={~t"Examples"}>
         <div class="lp-mf2-toolbar">
           <div class="lp-mf2-examples">
             <button
@@ -348,14 +348,14 @@ masculine * {{He invited {$count} guests.}}
             </button>
           </div>
           <button type="button" class="lp-mf2-example-btn lp-mf2-help-btn" data-mf2-open>
-            {gettext("📖 Open MF2 syntax reference")}
+            {~t"📖 Open MF2 syntax reference"}
           </button>
         </div>
       </.section>
 
-      <.section title={gettext("Message and bindings")}>
+      <.section title={~t"Message and bindings"}>
         <p class="lp-field-hint">
-          {gettext("MessageFormat 2 syntax — see messageformat.unicode.org for the spec. Bindings are Elixir source; use a map or keyword list.")}
+          {~t"MessageFormat 2 syntax — see messageformat.unicode.org for the spec. Bindings are Elixir source; use a map or keyword list."}
         </p>
         <%!-- MF2_EDITOR_INTEGRATION: the hook element
 
@@ -391,7 +391,7 @@ masculine * {{He invited {$count} guests.}}
               class="lp-mf2-editor"
               phx-hook="MF2Editor"
               id="mf2-editor"
-              aria-label={gettext("MessageFormat 2 source")}
+              aria-label={~t"MessageFormat 2 source"}
             >
               <pre class="lp-mf2-highlight mf2-highlight" aria-hidden="true" phx-update="ignore" id="mf2-editor-pre"><code>{raw(@message_html)}</code></pre>
               <textarea
@@ -401,7 +401,7 @@ masculine * {{He invited {$count} guests.}}
                 spellcheck="false"
                 phx-debounce="100"
                 phx-update="ignore"
-                aria-label={gettext("MessageFormat 2 source")}
+                aria-label={~t"MessageFormat 2 source"}
               >{@message}</textarea>
             </div>
             <textarea
@@ -410,10 +410,10 @@ masculine * {{He invited {$count} guests.}}
               class="lp-mf2-bindings"
               spellcheck="false"
               phx-debounce="250"
-              aria-label={gettext("Bindings (Elixir map or keyword list)")}
+              aria-label={~t"Bindings (Elixir map or keyword list)"}
               placeholder="%{count: 3}"
             >{@bindings_text}</textarea>
-            <div :if={@binding_error} class="lp-error"><strong>{gettext("Binding error:")}</strong> {@binding_error}</div>
+            <div :if={@binding_error} class="lp-error"><strong>{~t"Binding error:"}</strong> {@binding_error}</div>
           </div>
           <.mf2_shortcuts />
         </div>
@@ -436,56 +436,56 @@ masculine * {{He invited {$count} guests.}}
   # Guide: https://hexdocs.pm/mf2_wasm_editor/features.html#editing-features-and-keyboard-bindings
   defp mf2_shortcuts(assigns) do
     ~H"""
-    <aside class="lp-mf2-shortcuts" aria-label={gettext("MF2 editor keyboard shortcuts")}>
-      <h4>{gettext("Navigation")}</h4>
+    <aside class="lp-mf2-shortcuts" aria-label={~t"MF2 editor keyboard shortcuts"}>
+      <h4>{~t"Navigation"}</h4>
       <dl>
         <dt><kbd>F12</kbd></dt>
-        <dd>{gettext("Go to definition of")} <code>$var</code></dd>
+        <dd>{~t"Go to definition of"} <code>$var</code></dd>
 
         <dt><kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>click</kbd></dt>
-        <dd>{gettext("Same, with the mouse")}</dd>
+        <dd>{~t"Same, with the mouse"}</dd>
 
         <dt><kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>O</kbd></dt>
-        <dd>{gettext("Outline: jump to any")} <code>.input</code> / <code>.local</code></dd>
+        <dd>{~t"Outline: jump to any"} <code>.input</code> / <code>.local</code></dd>
 
         <dt><kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>→</kbd></dt>
-        <dd>{gettext("Grow selection to enclosing node")}</dd>
+        <dd>{~t"Grow selection to enclosing node"}</dd>
 
         <dt><kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>←</kbd></dt>
-        <dd>{gettext("Shrink selection")}</dd>
+        <dd>{~t"Shrink selection"}</dd>
       </dl>
 
-      <h4>{gettext("Refactoring")}</h4>
+      <h4>{~t"Refactoring"}</h4>
       <dl>
         <dt><kbd>F2</kbd></dt>
-        <dd>{gettext("Rename variable in scope")}</dd>
+        <dd>{~t"Rename variable in scope"}</dd>
       </dl>
 
-      <h4>{gettext("Completion")}</h4>
+      <h4>{~t"Completion"}</h4>
       <dl>
         <dt><kbd>$</kbd></dt>
-        <dd>{gettext("In-scope variables")}</dd>
+        <dd>{~t"In-scope variables"}</dd>
 
         <dt><kbd>:</kbd></dt>
-        <dd>{gettext("Built-in functions")}</dd>
+        <dd>{~t"Built-in functions"}</dd>
 
         <dt><kbd>@</kbd></dt>
-        <dd>{gettext("Attributes")}</dd>
+        <dd>{~t"Attributes"}</dd>
 
         <dt><kbd>↑</kbd><kbd>↓</kbd> <kbd>⏎</kbd>/<kbd>⇥</kbd> <kbd>⎋</kbd></dt>
-        <dd>{gettext("Navigate, accept, dismiss")}</dd>
+        <dd>{~t"Navigate, accept, dismiss"}</dd>
       </dl>
 
-      <h4>{gettext("Smart typing")}</h4>
+      <h4>{~t"Smart typing"}</h4>
       <dl>
         <dt><kbd>&lbrace;</kbd> / <kbd>|</kbd></dt>
-        <dd>{gettext("Auto-close to brackets and pipes")}</dd>
+        <dd>{~t"Auto-close to brackets and pipes"}</dd>
 
         <dt><kbd>⏎</kbd></dt>
-        <dd>{gettext("Smart indent in patterns and matchers")}</dd>
+        <dd>{~t"Smart indent in patterns and matchers"}</dd>
 
         <dt><kbd>⇥</kbd></dt>
-        <dd>{gettext("Expand matcher skeleton with CLDR plurals")}</dd>
+        <dd>{~t"Expand matcher skeleton with CLDR plurals"}</dd>
       </dl>
     </aside>
     """
@@ -498,12 +498,12 @@ masculine * {{He invited {$count} guests.}}
     ~H"""
     <div class="lp-call-code" phx-hook="CopyToClipboard" id={"#{@id}-wrapper"}>
       <LocalizePlaygroundWeb.HexDocs.code code={@code} id={@id} />
-      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={gettext("Copy")}>
+      <button type="button" class="lp-copy-btn" data-copy-target={"##{@id}"} aria-label={~t"Copy"}>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="9" height="9" rx="1.5" />
           <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
         </svg>
-        <span class="lp-copy-label">{gettext("Copy")}</span>
+        <span class="lp-copy-label">{~t"Copy"}</span>
       </button>
     </div>
     """
@@ -518,11 +518,11 @@ masculine * {{He invited {$count} guests.}}
 
   defp result_card(%{result: {:error, msg}} = assigns) do
     assigns = assign(assigns, :msg, msg)
-    ~H|<div class="lp-error"><strong>{gettext("Error:")}</strong> {@msg}</div>|
+    ~H|<div class="lp-error"><strong>{~t"Error:"}</strong> {@msg}</div>|
   end
 
   defp result_card(%{result: :waiting} = assigns) do
-    ~H|<div class="lp-result lp-muted">{gettext("Waiting for valid MF2…")}</div>|
+    ~H|<div class="lp-result lp-muted">{~t"Waiting for valid MF2…"}</div>|
   end
 
   defp result_card(assigns), do: ~H|<div class="lp-result lp-muted">—</div>|

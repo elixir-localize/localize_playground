@@ -640,7 +640,7 @@ msgstr "משך גולמי בשניות"
 msgid "Approximate"
 msgstr "מקורב"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "סימן קירוב"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "מעריכי"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "שדה"
@@ -828,7 +828,7 @@ msgstr "התעלמות מסימני ניקוד"
 msgid "Include case differences — true / false."
 msgstr "הכללת הבדלי אותיות רישיות — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "אינסוף"
@@ -863,7 +863,7 @@ msgstr "סוג"
 msgid "Line break"
 msgstr "מעבר שורה"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "מפריד רשימה"
@@ -904,7 +904,7 @@ msgstr "יחידות בשם"
 msgid "Normalization"
 msgstr "נרמול"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "לא מספר"
@@ -1040,7 +1040,7 @@ msgstr "מעריך עילי"
 msgid "Suppress segmentation"
 msgstr "דיכוי הפילוח"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "שעה"
 msgid "Time pattern"
 msgstr "תבנית זמן"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "מפריד זמן"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "יחידת האורך המשמשת בהודעות מוכוונות יחידות."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "ערך"
@@ -1417,7 +1417,7 @@ msgstr "רווחים ופיסוק יורדים לרמה הנמוכה ביותר.
 msgid "Strength"
 msgstr "עוצמה"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "תת-תג"

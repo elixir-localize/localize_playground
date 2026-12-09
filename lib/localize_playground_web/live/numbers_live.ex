@@ -11,9 +11,9 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off"
       phx-hook="SyncStyleGroup" id="numbers-form" data-style-group={@style_group}>
-      <.section title={gettext("Locale and number")}>
+      <.section title={~t"Locale and number"}>
         <div class="lp-dt-top">
-          <.field label={gettext("Locale")} for="locale">
+          <.field label={~t"Locale"} for="locale">
             <input
               id="locale"
               name="locale"
@@ -27,7 +27,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
             </datalist>
           </.field>
 
-          <.field :if={@style_group != :range} label={gettext("Number")} for="number">
+          <.field :if={@style_group != :range} label={~t"Number"} for="number">
             <input
               id="number"
               name="number"
@@ -38,7 +38,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
             />
           </.field>
 
-          <.field :if={@style_group == :range} label={gettext("Range start")} for="number">
+          <.field :if={@style_group == :range} label={~t"Range start"} for="number">
             <input
               id="number"
               name="number"
@@ -49,7 +49,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
             />
           </.field>
 
-          <.field :if={@style_group == :range} label={gettext("Range end")} for="range_end">
+          <.field :if={@style_group == :range} label={~t"Range end"} for="range_end">
             <input
               id="range_end"
               name="range_end"
@@ -62,12 +62,12 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
         </div>
       </.section>
 
-      <.section title={gettext("Formatted number")} class="lp-result-section">
+      <.section title={~t"Formatted number"} class="lp-result-section">
         <.call_code_card code={@call_code} />
         <.result_card result={@result} />
       </.section>
 
-      <.section title={gettext("Format family")}>
+      <.section title={~t"Format family"}>
         <div class="lp-radio-cards">
           <label :for={group <- @style_groups} class={radio_card_class(group.id, @style_group)}>
             <input
@@ -82,11 +82,11 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
         </div>
       </.section>
 
-      <.section title={gettext("Format options")}>
+      <.section title={~t"Format options"}>
         <div class="lp-sub-controls">
           <%= case @style_group do %>
             <% :decimal -> %>
-              <.field label={gettext("Style")}>
+              <.field label={~t"Style"}>
                 <select name="decimal_style">
                   <option :for={{value, label} <- @decimal_styles} value={value} selected={@decimal_style == value}>
                     {label}
@@ -94,14 +94,14 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 </select>
               </.field>
             <% :currency -> %>
-              <.field label={gettext("Style")}>
+              <.field label={~t"Style"}>
                 <select name="currency_style">
                   <option :for={{value, label} <- @currency_styles} value={value} selected={@currency_style == value}>
                     {label}
                   </option>
                 </select>
               </.field>
-              <.field label={gettext("Currency")} for="currency" hint={gettext("ISO 4217 code")}>
+              <.field label={~t"Currency"} for="currency" hint={~t"ISO 4217 code"}>
                 <input
                   id="currency"
                   name="currency"
@@ -114,7 +114,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                   <option :for={code <- @currency_options} value={code}></option>
                 </datalist>
               </.field>
-              <.field label={gettext("Currency symbol")}>
+              <.field label={~t"Currency symbol"}>
                 <select name="currency_symbol">
                   <option :for={{value, label} <- @currency_symbol_options} value={value} selected={@currency_symbol == value}>
                     {label}
@@ -122,14 +122,14 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 </select>
               </.field>
             <% :compact -> %>
-              <.field label={gettext("Style")}>
+              <.field label={~t"Style"}>
                 <select name="compact_style">
                   <option :for={{value, label} <- @compact_styles} value={value} selected={@compact_style == value}>
                     {label}
                   </option>
                 </select>
               </.field>
-              <.field :if={currency_compact?(@compact_style)} label={gettext("Currency")} for="currency">
+              <.field :if={currency_compact?(@compact_style)} label={~t"Currency"} for="currency">
                 <input
                   id="currency"
                   name="currency"
@@ -143,7 +143,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 </datalist>
               </.field>
             <% :rbnf -> %>
-              <.field label={gettext("RBNF rule")} hint={gettext("Rule sets vary by locale")}>
+              <.field label={~t"RBNF rule"} hint={~t"Rule sets vary by locale"}>
                 <select name="rbnf_rule">
                   <option :if={@rbnf_rules == []} value="">(none available)</option>
                   <option :for={name <- @rbnf_rules} value={name} selected={@rbnf_rule == name}>
@@ -152,7 +152,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 </select>
               </.field>
             <% :range -> %>
-              <.field label={gettext("Style")}>
+              <.field label={~t"Style"}>
                 <select name="decimal_style">
                   <option :for={{value, label} <- @decimal_styles} value={value} selected={@decimal_style == value}>
                     {label}
@@ -160,7 +160,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 </select>
               </.field>
             <% :boundary -> %>
-              <.field label={gettext("Boundary")}>
+              <.field label={~t"Boundary"}>
                 <select name="boundary_kind">
                   <option :for={{value, label} <- @boundary_styles} value={value} selected={@boundary_kind == value}>
                     {label}
@@ -168,7 +168,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 </select>
               </.field>
             <% :pattern -> %>
-              <.field label={gettext("Custom pattern")} for="custom_pattern" hint={gettext("CLDR format, e.g. #,##0.00;(#,##0.00)")}>
+              <.field label={~t"Custom pattern"} for="custom_pattern" hint={~t"CLDR format, e.g. #,##0.00;(#,##0.00)"}>
                 <input
                   id="custom_pattern"
                   name="custom_pattern"
@@ -184,9 +184,9 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
         </div>
 
         <div class="lp-advanced-options">
-          <h3 class="lp-advanced-options-title">{gettext("Advanced formatting options")}</h3>
+          <h3 class="lp-advanced-options-title">{~t"Advanced formatting options"}</h3>
           <div class="lp-sub-controls">
-            <.field label={gettext("Min fractional digits")} for="min_fractional_digits">
+            <.field label={~t"Min fractional digits"} for="min_fractional_digits">
               <input
                 id="min_fractional_digits"
                 name="min_fractional_digits"
@@ -194,11 +194,11 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 min="0"
                 max="20"
                 value={@min_fractional_digits}
-                placeholder={gettext("auto")}
+                placeholder={~t"auto"}
                 phx-debounce="150"
               />
             </.field>
-            <.field label={gettext("Max fractional digits")} for="max_fractional_digits">
+            <.field label={~t"Max fractional digits"} for="max_fractional_digits">
               <input
                 id="max_fractional_digits"
                 name="max_fractional_digits"
@@ -206,29 +206,29 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 min="0"
                 max="20"
                 value={@max_fractional_digits}
-                placeholder={gettext("auto")}
+                placeholder={~t"auto"}
                 phx-debounce="150"
               />
             </.field>
-            <.field label={gettext("Rounding mode")}>
+            <.field label={~t"Rounding mode"}>
               <select name="rounding_mode">
                 <option :for={mode <- @rounding_modes} value={mode} selected={@rounding_mode == mode}>
                   {humanize_atom(mode)}
                 </option>
               </select>
             </.field>
-            <.field label={gettext("Round nearest")} for="round_nearest">
+            <.field label={~t"Round nearest"} for="round_nearest">
               <input
                 id="round_nearest"
                 name="round_nearest"
                 type="number"
                 min="0"
                 value={@round_nearest}
-                placeholder={gettext("off")}
+                placeholder={~t"off"}
                 phx-debounce="150"
               />
             </.field>
-            <.field label={gettext("Number system")} hint={gettext("Auto-set by a locale's -u-nu- subtag")}>
+            <.field label={~t"Number system"} hint={~t"Auto-set by a locale's -u-nu- subtag"}>
               <select name="number_system">
                 <option :for={{value, label} <- @number_systems} value={value} selected={@number_system == value}>
                   {label}
@@ -236,9 +236,9 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
               </select>
             </.field>
             <.field
-              label={gettext("Min integer digits")}
+              label={~t"Min integer digits"}
               for="minimum_integer_digits"
-              hint={gettext("Intl minimumIntegerDigits — zero-pads the integer part")}
+              hint={~t"Intl minimumIntegerDigits — zero-pads the integer part"}
             >
               <input
                 id="minimum_integer_digits"
@@ -247,11 +247,11 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 min="1"
                 max="21"
                 value={@minimum_integer_digits}
-                placeholder={gettext("auto")}
+                placeholder={~t"auto"}
                 phx-debounce="150"
               />
             </.field>
-            <.field label={gettext("Max integer digits")} for="maximum_integer_digits">
+            <.field label={~t"Max integer digits"} for="maximum_integer_digits">
               <input
                 id="maximum_integer_digits"
                 name="maximum_integer_digits"
@@ -259,14 +259,14 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 min="1"
                 max="21"
                 value={@maximum_integer_digits}
-                placeholder={gettext("auto")}
+                placeholder={~t"auto"}
                 phx-debounce="150"
               />
             </.field>
             <.field
-              label={gettext("Min significant digits")}
+              label={~t"Min significant digits"}
               for="minimum_significant_digits"
-              hint={gettext("Intl minimumSignificantDigits — overrides fractional digits")}
+              hint={~t"Intl minimumSignificantDigits — overrides fractional digits"}
             >
               <input
                 id="minimum_significant_digits"
@@ -275,11 +275,11 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 min="1"
                 max="21"
                 value={@minimum_significant_digits}
-                placeholder={gettext("auto")}
+                placeholder={~t"auto"}
                 phx-debounce="150"
               />
             </.field>
-            <.field label={gettext("Max significant digits")} for="maximum_significant_digits">
+            <.field label={~t"Max significant digits"} for="maximum_significant_digits">
               <input
                 id="maximum_significant_digits"
                 name="maximum_significant_digits"
@@ -287,18 +287,18 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 min="1"
                 max="21"
                 value={@maximum_significant_digits}
-                placeholder={gettext("auto")}
+                placeholder={~t"auto"}
                 phx-debounce="150"
               />
             </.field>
-            <.field label={gettext("Sign display")} hint={gettext("Intl signDisplay")}>
+            <.field label={~t"Sign display"} hint={~t"Intl signDisplay"}>
               <select name="sign_display">
                 <option :for={{value, label} <- @sign_displays} value={value} selected={@sign_display == value}>
                   {label}
                 </option>
               </select>
             </.field>
-            <.field label={gettext("Trailing zero display")} hint={gettext("Intl trailingZeroDisplay")}>
+            <.field label={~t"Trailing zero display"} hint={~t"Intl trailingZeroDisplay"}>
               <select name="trailing_zero_display">
                 <option
                   :for={{value, label} <- @trailing_zero_displays}
@@ -310,8 +310,8 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
               </select>
             </.field>
             <.field
-              label={gettext("Rounding priority")}
-              hint={gettext("Intl roundingPriority — only when both fraction and significant bounds are set")}
+              label={~t"Rounding priority"}
+              hint={~t"Intl roundingPriority — only when both fraction and significant bounds are set"}
             >
               <select name="rounding_priority">
                 <option
@@ -323,7 +323,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
                 </option>
               </select>
             </.field>
-            <.field label={gettext("Exponent style")} hint={gettext("Scientific formats only")}>
+            <.field label={~t"Exponent style"} hint={~t"Scientific formats only"}>
               <select name="exponent_style">
                 <option :for={{value, label} <- @exponent_styles} value={value} selected={@exponent_style == value}>
                   {label}
@@ -335,19 +335,19 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
       </.section>
     </form>
 
-    <.section title={gettext("Format pattern")}>
+    <.section title={~t"Format pattern"}>
       <.pattern_card pattern={@pattern} />
     </.section>
 
-    <.section title={gettext("Pattern metadata")}>
+    <.section title={~t"Pattern metadata"}>
       <.meta_card meta={@pattern_meta} />
     </.section>
 
-    <.section :if={map_size(@u_extensions) > 0} title={gettext("Locale U-extensions (applied automatically)")}>
+    <.section :if={map_size(@u_extensions) > 0} title={~t"Locale U-extensions (applied automatically)"}>
       <.u_extensions_card extensions={@u_extensions} />
     </.section>
 
-    <.section title={gettext("Format metadata")}>
+    <.section title={~t"Format metadata"}>
       <.locale_metadata_card symbols={@locale_symbols} locale={@locale} />
     </.section>
     """
@@ -364,7 +364,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
   defp result_card(%{result: {:error, _}} = assigns) do
     ~H"""
     <div class="lp-error">
-      <strong>{gettext("Error:")}</strong> {elem(@result, 1)}
+      <strong>{~t"Error:"}</strong> {elem(@result, 1)}
     </div>
     """
   end
@@ -394,7 +394,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
   defp pattern_card(%{pattern: {:error, _}} = assigns) do
     ~H"""
     <div class="lp-error">
-      <strong>{gettext("Could not resolve pattern:")}</strong> {elem(@pattern, 1)}
+      <strong>{~t"Could not resolve pattern:"}</strong> {elem(@pattern, 1)}
     </div>
     """
   end
@@ -434,9 +434,9 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
 
     ~H"""
     <dl class="lp-meta-table">
-      <dt>{gettext("Kind")}</dt>
+      <dt>{~t"Kind"}</dt>
       <dd>Rule-based number format (RBNF)</dd>
-      <dt>{gettext("Rule name")}</dt>
+      <dt>{~t"Rule name"}</dt>
       <dd><code>{@rule}</code></dd>
     </dl>
     """
@@ -447,10 +447,10 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
 
     ~H"""
     <dl class="lp-meta-table">
-      <dt>{gettext("Integer digits")}</dt>
+      <dt>{~t"Integer digits"}</dt>
       <dd>min: {@m.integer_digits.min} · max: {@m.integer_digits.max}</dd>
 
-      <dt>{gettext("Fractional digits")}</dt>
+      <dt>{~t"Fractional digits"}</dt>
       <dd>min: {@m.fractional_digits.min} · max: {@m.fractional_digits.max}</dd>
 
       <dt :if={@m.significant_digits.max > 0}>Significant digits</dt>
@@ -458,7 +458,7 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
         min: {@m.significant_digits.min} · max: {@m.significant_digits.max}
       </dd>
 
-      <dt>{gettext("Integer grouping")}</dt>
+      <dt>{~t"Integer grouping"}</dt>
       <dd>{grouping_sentence(@m.grouping.integer)}</dd>
 
       <dt :if={@m.grouping.fraction.first > 0}>Fraction grouping</dt>
@@ -466,13 +466,13 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
         {grouping_sentence(@m.grouping.fraction, :fraction)}
       </dd>
 
-      <dt>{gettext("Multiplier")}</dt>
+      <dt>{~t"Multiplier"}</dt>
       <dd>{multiplier_sentence(@m.multiplier)}</dd>
 
       <dt :if={@m.exponent_digits > 0}>Exponent digits</dt>
       <dd :if={@m.exponent_digits > 0}>{@m.exponent_digits}</dd>
 
-      <dt :if={@m.round_nearest != 0}>{gettext("Round nearest")}</dt>
+      <dt :if={@m.round_nearest != 0}>{~t"Round nearest"}</dt>
       <dd :if={@m.round_nearest != 0}>{@m.round_nearest}</dd>
     </dl>
     """
@@ -511,14 +511,14 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
       <button
         type="button"
         class="lp-copy-btn"
-        aria-label={gettext("Copy function call to clipboard")}
+        aria-label={~t"Copy function call to clipboard"}
         data-copy-target="#call-code-text"
       >
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="9" height="9" rx="1.5" />
           <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
         </svg>
-        <span class="lp-copy-label">{gettext("Copy")}</span>
+        <span class="lp-copy-label">{~t"Copy"}</span>
       </button>
     </div>
     """
@@ -578,21 +578,20 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
 
   defp locale_metadata_card(%{symbols: {system, symbols}} = assigns) do
     rows = [
-      {gettext("Number system"), :number_system, system},
-      {gettext("Decimal separator"), :decimal, symbols.decimal},
-      {gettext("Grouping separator"), :group, symbols.group},
-      {gettext("Minus sign"), :minus_sign, symbols.minus_sign},
-      {gettext("Plus sign"), :plus_sign, symbols.plus_sign},
-      {gettext("Percent sign"), :percent_sign, symbols.percent_sign},
-      {gettext("Per-mille sign"), :per_mille, symbols.per_mille},
-      {gettext("Exponential"), :exponential, symbols.exponential},
-      {gettext("Superscripting exponent"), :superscripting_exponent,
-       symbols.superscripting_exponent},
-      {gettext("Infinity"), :infinity, symbols.infinity},
-      {gettext("Not-a-number"), :nan, symbols.nan},
-      {gettext("Approximately sign"), :approximately_sign, symbols.approximately_sign},
-      {gettext("List separator"), :list, symbols.list},
-      {gettext("Time separator"), :time_separator, symbols.time_separator}
+      {~t"Number system", :number_system, system},
+      {~t"Decimal separator", :decimal, symbols.decimal},
+      {~t"Grouping separator", :group, symbols.group},
+      {~t"Minus sign", :minus_sign, symbols.minus_sign},
+      {~t"Plus sign", :plus_sign, symbols.plus_sign},
+      {~t"Percent sign", :percent_sign, symbols.percent_sign},
+      {~t"Per-mille sign", :per_mille, symbols.per_mille},
+      {~t"Exponential", :exponential, symbols.exponential},
+      {~t"Superscripting exponent", :superscripting_exponent, symbols.superscripting_exponent},
+      {~t"Infinity", :infinity, symbols.infinity},
+      {~t"Not-a-number", :nan, symbols.nan},
+      {~t"Approximately sign", :approximately_sign, symbols.approximately_sign},
+      {~t"List separator", :list, symbols.list},
+      {~t"Time separator", :time_separator, symbols.time_separator}
     ]
 
     rows = Enum.reject(rows, fn {_label, _key, value} -> value in [nil, ""] end)
@@ -602,9 +601,9 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
     <table class="lp-table">
       <thead>
         <tr>
-          <th>{gettext("Symbol")}</th>
-          <th>{gettext("Field")}</th>
-          <th>{gettext("Value")}</th>
+          <th>{~t"Symbol"}</th>
+          <th>{~t"Field"}</th>
+          <th>{~t"Value"}</th>
         </tr>
       </thead>
       <tbody>
@@ -667,9 +666,9 @@ defmodule LocalizePlaygroundWeb.NumbersLive do
     <table class="lp-table">
       <thead>
         <tr>
-          <th>{gettext("Subtag")}</th>
+          <th>{~t"Subtag"}</th>
           <th>Key</th>
-          <th>{gettext("Value")}</th>
+          <th>{~t"Value"}</th>
         </tr>
       </thead>
       <tbody>

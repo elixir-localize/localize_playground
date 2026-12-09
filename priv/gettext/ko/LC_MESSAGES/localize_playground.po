@@ -640,7 +640,7 @@ msgstr "초 단위의 원시 기간"
 msgid "Approximate"
 msgstr "대략"
 
-#: lib/localize_playground_web/live/numbers_live.ex:593
+#: lib/localize_playground_web/live/numbers_live.ex:592
 #, elixir-autogen, icu-format
 msgid "Approximately sign"
 msgstr "근사 기호"
@@ -771,7 +771,7 @@ msgid "Exponential"
 msgstr "지수"
 
 #: lib/localize_playground_web/live/calendars_live.ex:331
-#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:605
 #, elixir-autogen, icu-format
 msgid "Field"
 msgstr "필드"
@@ -828,7 +828,7 @@ msgstr "악센트 무시"
 msgid "Include case differences — true / false."
 msgstr "대소문자 차이 포함 — true / false."
 
-#: lib/localize_playground_web/live/numbers_live.ex:591
+#: lib/localize_playground_web/live/numbers_live.ex:590
 #, elixir-autogen, icu-format
 msgid "Infinity"
 msgstr "무한"
@@ -863,7 +863,7 @@ msgstr "종류"
 msgid "Line break"
 msgstr "줄 바꿈"
 
-#: lib/localize_playground_web/live/numbers_live.ex:594
+#: lib/localize_playground_web/live/numbers_live.ex:593
 #, elixir-autogen, icu-format
 msgid "List separator"
 msgstr "목록 구분자"
@@ -904,7 +904,7 @@ msgstr "이름이 있는 단위"
 msgid "Normalization"
 msgstr "정규화"
 
-#: lib/localize_playground_web/live/numbers_live.ex:592
+#: lib/localize_playground_web/live/numbers_live.ex:591
 #, elixir-autogen, icu-format
 msgid "Not-a-number"
 msgstr "숫자 아님"
@@ -1040,7 +1040,7 @@ msgstr "위 첨자 지수"
 msgid "Suppress segmentation"
 msgstr "분할 억제"
 
-#: lib/localize_playground_web/live/numbers_live.ex:605
+#: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
 msgid "Symbol"
@@ -1056,7 +1056,7 @@ msgstr "시간"
 msgid "Time pattern"
 msgstr "시간 패턴"
 
-#: lib/localize_playground_web/live/numbers_live.ex:595
+#: lib/localize_playground_web/live/numbers_live.ex:594
 #, elixir-autogen, icu-format
 msgid "Time separator"
 msgstr "시간 구분자"
@@ -1082,8 +1082,8 @@ msgid "Unit of length used in unit-aware messages."
 msgstr "단위를 인식하는 메시지에서 사용하는 길이 단위."
 
 #: lib/localize_playground_web/live/calendars_live.ex:390
-#: lib/localize_playground_web/live/numbers_live.ex:607
-#: lib/localize_playground_web/live/numbers_live.ex:672
+#: lib/localize_playground_web/live/numbers_live.ex:606
+#: lib/localize_playground_web/live/numbers_live.ex:671
 #, elixir-autogen, icu-format
 msgid "Value"
 msgstr "값"
@@ -1417,7 +1417,7 @@ msgstr "공백과 구두점은 가장 낮은 레벨로 떨어집니다."
 msgid "Strength"
 msgstr "강도"
 
-#: lib/localize_playground_web/live/numbers_live.ex:670
+#: lib/localize_playground_web/live/numbers_live.ex:669
 #, elixir-autogen, icu-format
 msgid "Subtag"
 msgstr "서브태그"

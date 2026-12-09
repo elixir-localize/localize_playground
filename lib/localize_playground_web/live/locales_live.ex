@@ -189,9 +189,9 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
   def render(assigns) do
     ~H"""
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
-      <.section title={gettext("Language, script, territory")}>
+      <.section title={~t"Language, script, territory"}>
         <div class="lp-lst-row">
-          <.field label={gettext("Language")} for="language" hint={gettext("e.g. en, zh, ar")}>
+          <.field label={~t"Language"} for="language" hint={~t"e.g. en, zh, ar"}>
             <input
               id="language"
               name="language"
@@ -205,25 +205,25 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
             </datalist>
           </.field>
 
-          <.field label={gettext("Script")} for="script" hint={if @scripts_for_lang == [], do: gettext("Any ISO-15924 script"), else: gettext("Known for this language")}>
+          <.field label={~t"Script"} for="script" hint={if @scripts_for_lang == [], do: ~t"Any ISO-15924 script", else: ~t"Known for this language"}>
             <select id="script" name="script">
-              <option value="">{gettext("(unspecified)")}</option>
-              <optgroup :if={@scripts_for_lang != []} label={gettext("For this language")}>
+              <option value="">{~t"(unspecified)"}</option>
+              <optgroup :if={@scripts_for_lang != []} label={~t"For this language"}>
                 <option :for={s <- @scripts_for_lang} value={s} selected={@script == s}>{s}</option>
               </optgroup>
-              <optgroup label={gettext("All scripts")}>
+              <optgroup label={~t"All scripts"}>
                 <option :for={s <- @all_scripts} value={s} selected={@script == s}>{s}</option>
               </optgroup>
             </select>
           </.field>
 
-          <.field label={gettext("Territory")} for="territory" hint={if @territories_for_lang == [], do: gettext("Any ISO-3166 territory"), else: gettext("Known for this language")}>
+          <.field label={~t"Territory"} for="territory" hint={if @territories_for_lang == [], do: ~t"Any ISO-3166 territory", else: ~t"Known for this language"}>
             <select id="territory" name="territory">
-              <option value="">{gettext("(unspecified)")}</option>
-              <optgroup :if={@territories_for_lang != []} label={gettext("For this language")}>
+              <option value="">{~t"(unspecified)"}</option>
+              <optgroup :if={@territories_for_lang != []} label={~t"For this language"}>
                 <option :for={t <- @territories_for_lang} value={t} selected={@territory == t}>{t}</option>
               </optgroup>
-              <optgroup label={gettext("All territories")}>
+              <optgroup label={~t"All territories"}>
                 <option :for={t <- @all_territories} value={t} selected={@territory == t}>{t}</option>
               </optgroup>
             </select>
@@ -231,12 +231,12 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
         </div>
       </.section>
 
-      <.section title={gettext("Canonical locale")} class="lp-canonical-section">
+      <.section title={~t"Canonical locale"} class="lp-canonical-section">
         <div :if={@raw_locale != @canonical_locale and !@error} class="lp-muted lp-helper lp-canon-hint">
-          {raw(gettext("You entered {$raw}; it canonicalized to {$canonical}.", raw: "<code>#{@raw_locale}</code>", canonical: "<code>#{@canonical_locale}</code>"))}
+          {raw(~t"You entered #{raw = "<code>#{@raw_locale}</code>"}; it canonicalized to #{canonical = "<code>#{@canonical_locale}</code>"}.")}
         </div>
         <div :if={@raw_locale == @canonical_locale and !@error} class="lp-muted lp-helper lp-canon-hint">
-          {raw(gettext("Your locale is already canonical: {$locale}.", locale: "<code>#{@canonical_locale}</code>"))}
+          {raw(~t"Your locale is already canonical: #{locale = "<code>#{@canonical_locale}</code>"}.")}
         </div>
         <.canonical_card
           canonical={@canonical_locale}
@@ -248,9 +248,9 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
         />
       </.section>
 
-      <.section title={gettext("Unicode -u extensions")}>
+      <.section title={~t"Unicode -u extensions"}>
         <p class="lp-muted lp-helper">
-          {raw(gettext("Each extension adds a {$segment} segment to the locale. Leave a field blank to omit it.", segment: "<code>-u-KEY-VALUE</code>"))}
+          {raw(~t"Each extension adds a #{segment = "<code>-u-KEY-VALUE</code>"} segment to the locale. Leave a field blank to omit it.")}
         </p>
         <.ext_group
           extensions={@u_extensions}
@@ -260,9 +260,9 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
         />
       </.section>
 
-      <.section title={gettext("Unicode -u collation extensions")}>
+      <.section title={~t"Unicode -u collation extensions"}>
         <p class="lp-muted lp-helper">
-          {raw(gettext("Collation-specific knobs that tune string sorting. These share the {$namespace} namespace with the fields above.", namespace: "<code>-u-</code>"))}
+          {raw(~t"Collation-specific knobs that tune string sorting. These share the #{namespace = "<code>-u-</code>"} namespace with the fields above.")}
         </p>
         <.ext_group
           extensions={@collation_extensions}
@@ -333,7 +333,7 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
         value="true"
         checked={@checked}
       />
-      <span>{gettext("Enable?")}</span>
+      <span>{~t"Enable?"}</span>
     </label>
     """
   end
@@ -371,7 +371,7 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
             <rect x="4" y="4" width="9" height="9" rx="1.5" />
             <path d="M10.5 4V2.5A1.5 1.5 0 0 0 9 1H3.5A1.5 1.5 0 0 0 2 2.5V8a1.5 1.5 0 0 0 1.5 1.5H4" />
           </svg>
-          <span class="lp-copy-label">{gettext("Copy")}</span>
+          <span class="lp-copy-label">{~t"Copy"}</span>
         </button>
       </div>
 
@@ -389,7 +389,7 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
       />
 
       <div :if={@error} class="lp-error">
-        <strong>{gettext("Not a valid locale yet:")}</strong> {@error}
+        <strong>{~t"Not a valid locale yet:"}</strong> {@error}
       </div>
     </div>
     """
