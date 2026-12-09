@@ -8,6 +8,7 @@ defmodule LocalizePlaygroundWeb.CollationLive do
   use LocalizePlaygroundWeb, :live_view
 
   alias LocalizePlaygroundWeb.CollationView
+  alias LocalizePlaygroundWeb.Params
 
   @impl true
   def mount(params, _session, socket) do
@@ -66,16 +67,9 @@ defmodule LocalizePlaygroundWeb.CollationLive do
         else: socket.assigns.collations
 
     collation =
-      case Map.get(params, "collation") do
-        nil ->
-          socket.assigns.collation
-
-        value ->
-          try do
-            String.to_existing_atom(value)
-          rescue
-            ArgumentError -> socket.assigns.collation
-          end
+      case Params.known_atom(Map.get(params, "collation"), collations) do
+        {:ok, collation} -> collation
+        :error -> socket.assigns.collation
       end
 
     collation = if collation in collations, do: collation, else: hd(collations)
@@ -182,29 +176,18 @@ defmodule LocalizePlaygroundWeb.CollationLive do
   end
 
   def handle_event("apply_preset", %{"preset" => name}, socket) do
-    preset_id =
-      try do
-        String.to_existing_atom(name)
-      rescue
-        ArgumentError -> nil
-      end
+    preset_ids = Enum.map(CollationView.presets(), &elem(&1, 0))
 
     options =
-      case preset_id do
-        # An unknown preset name never became an atom above; keep the
-        # options as they are. `nil` is itself an atom, so this clause
-        # has to come before the general one to be reachable.
-        nil ->
-          socket.assigns.options
-
-        :default ->
+      case Params.known_atom(name, preset_ids) do
+        {:ok, :default} ->
           CollationView.default_options(socket.assigns.option_specs)
 
-        id ->
-          case CollationView.preset_options(id) do
-            nil -> socket.assigns.options
-            overrides -> apply_preset_overrides(socket.assigns, overrides)
-          end
+        {:ok, id} ->
+          apply_preset_overrides(socket.assigns, CollationView.preset_options(id))
+
+        :error ->
+          socket.assigns.options
       end
 
     {:noreply, socket |> assign(:options, options) |> compute()}

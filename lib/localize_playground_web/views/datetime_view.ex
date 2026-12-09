@@ -127,15 +127,20 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
   """
   @spec available_skeletons(atom() | String.t(), atom()) :: [atom()]
   def available_skeletons(locale, calendar_type \\ :gregorian) do
-    try do
-      with {:ok, _tag} <- Localize.validate_locale(locale),
-           {:ok, formats} <- Format.available_formats(locale, calendar_type) do
-        formats |> Map.keys() |> Enum.sort_by(&Atom.to_string/1)
-      else
-        _ -> []
-      end
-    rescue
-      _ -> []
+    case available_formats(locale, calendar_type) do
+      {:ok, formats} ->
+        formats
+        |> Map.keys()
+        |> Enum.sort_by(&Atom.to_string/1)
+
+      {:error, _exception} ->
+        []
+    end
+  end
+
+  defp available_formats(locale, calendar_type) do
+    with {:ok, _tag} <- Localize.validate_locale(locale) do
+      Format.available_formats(locale, calendar_type)
     end
   end
 
@@ -151,28 +156,26 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
   @spec resolve_skeleton(atom() | String.t(), atom() | String.t(), atom()) :: map()
   def resolve_skeleton(skeleton, locale, calendar_type \\ :gregorian)
       when is_atom(skeleton) or is_binary(skeleton) do
-    try do
-      with {:ok, _tag} <- Localize.validate_locale(locale),
-           {:ok, resolved} <- Match.best_match(skeleton, locale, calendar_type),
-           {:ok, formats} <- Format.available_formats(locale, calendar_type) do
-        case resolved do
-          {date_skel, time_skel} ->
-            %{
-              requested: skeleton,
-              resolved: resolved,
-              pattern: {Map.get(formats, date_skel), Map.get(formats, time_skel)}
-            }
+    case match_skeleton(skeleton, locale, calendar_type) do
+      {:ok, {date_skeleton, time_skeleton} = resolved, formats} ->
+        %{
+          requested: skeleton,
+          resolved: resolved,
+          pattern: {Map.get(formats, date_skeleton), Map.get(formats, time_skeleton)}
+        }
 
-          atom when is_atom(atom) ->
-            %{requested: skeleton, resolved: resolved, pattern: Map.get(formats, resolved)}
-        end
-      else
-        {:error, exception} when is_exception(exception) -> %{error: Exception.message(exception)}
-        {:error, message} when is_binary(message) -> %{error: message}
-        _ -> %{error: "No match for #{inspect(skeleton)} in #{inspect(locale)}."}
-      end
-    rescue
-      exception -> %{error: Exception.message(exception)}
+      {:ok, resolved, formats} ->
+        %{requested: skeleton, resolved: resolved, pattern: Map.get(formats, resolved)}
+
+      {:error, exception} ->
+        %{error: Exception.message(exception)}
+    end
+  end
+
+  defp match_skeleton(skeleton, locale, calendar_type) do
+    with {:ok, formats} <- available_formats(locale, calendar_type),
+         {:ok, resolved} <- Match.best_match(skeleton, locale, calendar_type) do
+      {:ok, resolved, formats}
     end
   end
 
@@ -205,40 +208,31 @@ defmodule LocalizePlaygroundWeb.DateTimeView do
   calendar; convert it first with `convert_calendar/2`.
   """
   def format_date(%Date{} = date, options) do
-    safe(fn -> Localize.Date.to_string(date, options) end)
+    normalize_result(Localize.Date.to_string(date, options))
   end
 
   def format_time(%Time{} = time, options) do
-    safe(fn -> Localize.Time.to_string(time, options) end)
+    normalize_result(Localize.Time.to_string(time, options))
   end
 
   def format_datetime(%NaiveDateTime{} = datetime, options) do
-    safe(fn -> Localize.DateTime.to_string(datetime, options) end)
+    normalize_result(Localize.DateTime.to_string(datetime, options))
   end
 
   def format_datetime(%DateTime{} = datetime, options) do
-    safe(fn -> Localize.DateTime.to_string(datetime, options) end)
+    normalize_result(Localize.DateTime.to_string(datetime, options))
   end
 
   def format_interval(from, to, options) do
-    safe(fn -> Localize.Interval.to_string(from, to, options) end)
+    normalize_result(Localize.Interval.to_string(from, to, options))
   end
 
   def format_duration(%Localize.Duration{} = duration, options) do
-    safe(fn -> Localize.Duration.to_string(duration, options) end)
+    normalize_result(Localize.Duration.to_string(duration, options))
   end
 
   def format_duration_time(%Localize.Duration{} = duration, pattern) when is_binary(pattern) do
-    safe(fn -> Localize.Duration.to_time_string(duration, format: pattern) end)
-  end
-
-  # Localize sometimes raises (rather than returning {:error, _}) when
-  # the locale data isn't loaded or the format combination is unsupported.
-  # Catch those so the LiveView can show a clean error card.
-  defp safe(fun) do
-    fun.() |> normalize_result()
-  rescue
-    exception -> {:error, Exception.message(exception)}
+    normalize_result(Localize.Duration.to_time_string(duration, format: pattern))
   end
 
   @doc "Construct a Localize.Duration from two date-likes."

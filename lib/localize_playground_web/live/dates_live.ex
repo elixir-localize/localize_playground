@@ -11,6 +11,7 @@ defmodule LocalizePlaygroundWeb.DatesLive do
 
   alias LocalizePlaygroundWeb.DateTimeView
   alias LocalizePlaygroundWeb.NumberView
+  alias LocalizePlaygroundWeb.Params
 
   @families [
     %{
@@ -141,13 +142,13 @@ defmodule LocalizePlaygroundWeb.DatesLive do
         "datetime_text",
         "timezone"
       ])
-      |> apply_atom_params(params, [
-        "family",
-        "format_kind",
-        "style",
-        "prefer",
-        "hour_cycle"
-      ])
+      |> Params.assign_known_atoms(params,
+        family: Enum.map(@families, & &1.id),
+        format_kind: Enum.map(@format_kinds, & &1.id),
+        style: DateTimeView.standard_styles(),
+        prefer: [:unicode, :ascii],
+        hour_cycle: Keyword.keys(@hour_cycles)
+      )
       |> apply_calendar_param(params)
 
     socket =
@@ -184,22 +185,6 @@ defmodule LocalizePlaygroundWeb.DatesLive do
     end)
   end
 
-  defp apply_atom_params(socket, params, keys) do
-    Enum.reduce(keys, socket, fn key, acc ->
-      case Map.fetch(params, key) do
-        {:ok, value} when is_binary(value) and value != "" ->
-          try do
-            assign(acc, String.to_atom(key), String.to_existing_atom(value))
-          rescue
-            ArgumentError -> acc
-          end
-
-        _ ->
-          acc
-      end
-    end)
-  end
-
   defp apply_calendar_param(socket, %{"calendar" => value}) do
     case DateTimeView.calendar_from_param(value) do
       {:ok, calendar} -> assign(socket, :calendar, calendar)
@@ -229,15 +214,11 @@ defmodule LocalizePlaygroundWeb.DatesLive do
 
           skeleton_info =
             if socket.assigns.format_kind == :skeleton do
-              try do
-                DateTimeView.resolve_skeleton(
-                  socket.assigns.skeleton,
-                  locale,
-                  DateTimeView.cldr_calendar_type(socket.assigns.calendar)
-                )
-              rescue
-                _ -> nil
-              end
+              DateTimeView.resolve_skeleton(
+                socket.assigns.skeleton,
+                locale,
+                DateTimeView.cldr_calendar_type(socket.assigns.calendar)
+              )
             else
               nil
             end

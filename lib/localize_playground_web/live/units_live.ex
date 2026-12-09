@@ -5,6 +5,7 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
 
   alias LocalizePlaygroundWeb.UnitView
   alias LocalizePlaygroundWeb.NumberView
+  alias LocalizePlaygroundWeb.Params
 
   # Human-readable labels for SI prefixes. Extracted at compile time
   # via `gettext_noop/1` and translated at render time.
@@ -92,14 +93,14 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
     socket =
       socket
       |> apply_strings(params, ["locale", "number"])
-      |> apply_atoms(params, [
-        "source_power",
-        "source_prefix",
-        "target_power",
-        "target_prefix",
-        "format",
-        "system"
-      ])
+      |> Params.assign_known_atoms(params,
+        source_power: UnitView.powers(),
+        source_prefix: UnitView.si_prefixes(),
+        target_power: UnitView.powers(),
+        target_prefix: UnitView.si_prefixes(),
+        format: UnitView.unit_formats(),
+        system: Keyword.keys(@systems)
+      )
       |> apply_category_and_unit(params, :source)
       |> apply_category_and_unit(params, :target)
       |> assign(
@@ -160,25 +161,6 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
       case Map.get(params, key) do
         nil -> acc
         value -> assign(acc, String.to_atom(key), value)
-      end
-    end)
-  end
-
-  defp apply_atoms(socket, params, keys) do
-    Enum.reduce(keys, socket, fn key, acc ->
-      case Map.get(params, key) do
-        nil ->
-          acc
-
-        "" ->
-          acc
-
-        value ->
-          try do
-            assign(acc, String.to_atom(key), String.to_existing_atom(value))
-          rescue
-            ArgumentError -> acc
-          end
       end
     end)
   end
@@ -258,14 +240,13 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
   end
 
   defp territory_system_for_locale(locale) do
-    with {:ok, tag} <- Localize.LanguageTag.canonicalize(locale),
-         territory when not is_nil(territory) <- tag.territory do
-      Localize.Unit.measurement_system_for_territory(territory)
-    else
-      _ -> :metric
+    case Localize.LanguageTag.canonicalize(locale) do
+      {:ok, %{territory: territory}} when not is_nil(territory) ->
+        Localize.Unit.measurement_system_for_territory(territory)
+
+      _other ->
+        :metric
     end
-  rescue
-    _ -> :metric
   end
 
   # Trailing option list for the generated snippets. Each option is

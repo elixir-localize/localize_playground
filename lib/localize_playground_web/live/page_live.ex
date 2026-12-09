@@ -6,6 +6,7 @@ defmodule LocalizePlaygroundWeb.PageLive do
   use LocalizePlaygroundWeb, :live_view
 
   alias LocalizePlaygroundWeb.NumberView
+  alias LocalizePlaygroundWeb.Params
 
   # Each label/hint is wrapped in `gettext_noop/1` so that `mix
   # gettext.extract` picks the msgid up. At render time the template
@@ -201,23 +202,7 @@ defmodule LocalizePlaygroundWeb.PageLive do
   # Restore UI state from URL query params so selections survive
   # the full-page reload triggered by a UI locale change.
   defp restore_from_params(socket, params) do
-    socket
-    |> maybe_restore_atom(params, "style_group", :style_group, Enum.map(@style_groups, & &1.id))
-  end
-
-  defp maybe_restore_atom(socket, params, key, assign_key, valid) do
-    case Map.get(params, key) do
-      nil ->
-        socket
-
-      value ->
-        try do
-          atom = String.to_existing_atom(value)
-          if atom in valid, do: assign(socket, assign_key, atom), else: socket
-        rescue
-          ArgumentError -> socket
-        end
-    end
+    Params.assign_known_atoms(socket, params, style_group: Enum.map(@style_groups, & &1.id))
   end
 
   @impl true
@@ -276,21 +261,6 @@ defmodule LocalizePlaygroundWeb.PageLive do
       "maximum_significant_digits"
     ]
 
-    atom_keys = [
-      {"style_group", &atomize_style_group/1},
-      {"decimal_style", &atomize/1},
-      {"currency_style", &atomize/1},
-      {"compact_style", &atomize/1},
-      {"boundary_kind", &atomize/1},
-      {"currency_symbol", &atomize/1},
-      {"rounding_mode", &atomize/1},
-      {"number_system", &atomize/1},
-      {"sign_display", &atomize/1},
-      {"trailing_zero_display", &atomize/1},
-      {"rounding_priority", &atomize/1},
-      {"exponent_style", &atomize/1}
-    ]
-
     socket =
       Enum.reduce(string_keys, socket, fn key, acc ->
         case Map.fetch(params, key) do
@@ -299,15 +269,20 @@ defmodule LocalizePlaygroundWeb.PageLive do
         end
       end)
 
-    Enum.reduce(atom_keys, socket, fn {key, converter}, acc ->
-      case Map.fetch(params, key) do
-        {:ok, value} when is_binary(value) and value != "" ->
-          assign(acc, String.to_atom(key), converter.(value))
-
-        _ ->
-          acc
-      end
-    end)
+    Params.assign_known_atoms(socket, params,
+      style_group: Enum.map(@style_groups, & &1.id),
+      decimal_style: Keyword.keys(@decimal_styles),
+      currency_style: Keyword.keys(@currency_styles),
+      compact_style: Keyword.keys(@compact_styles),
+      boundary_kind: Keyword.keys(@boundary_styles),
+      currency_symbol: Keyword.keys(@currency_symbol_options),
+      rounding_mode: @rounding_modes,
+      number_system: Keyword.keys(@number_systems),
+      sign_display: Keyword.keys(@sign_displays),
+      trailing_zero_display: Keyword.keys(@trailing_zero_displays),
+      rounding_priority: Keyword.keys(@rounding_priorities),
+      exponent_style: Keyword.keys(@exponent_styles)
+    )
   end
 
   defp refresh_rbnf_rules_if_needed(socket) do
@@ -324,19 +299,6 @@ defmodule LocalizePlaygroundWeb.PageLive do
     socket
     |> assign(:rbnf_rules, rules)
     |> assign(:rbnf_rule, rule)
-  end
-
-  defp atomize(value) when is_binary(value), do: String.to_existing_atom(value)
-
-  defp atomize_style_group(value) when is_binary(value) do
-    known = Enum.map(@style_groups, & &1.id)
-
-    try do
-      atom = String.to_existing_atom(value)
-      if atom in known, do: atom, else: :decimal
-    rescue
-      ArgumentError -> :decimal
-    end
   end
 
   # --- output computation ---

@@ -199,6 +199,10 @@ defmodule LocalizePlaygroundWeb.BindingsParser do
 
   # ── Safe eval (only called after check_literal/1 has passed) ─
 
+  # The evaluation boundary: `check_literal/1` has admitted only
+  # literals, but a literal can still raise as it is built, such as
+  # `~D[2026-02-30]`, and `Code.eval_quoted/3` has no form that returns
+  # an error instead.
   defp safe_eval(ast) do
     try do
       Code.eval_quoted(ast, [], __ENV__)

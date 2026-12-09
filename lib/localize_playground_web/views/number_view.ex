@@ -169,15 +169,9 @@ defmodule LocalizePlaygroundWeb.NumberView do
   """
   @spec pattern_metadata(String.t()) :: {:ok, struct()} | {:error, String.t()}
   def pattern_metadata(pattern) when is_binary(pattern) do
-    try do
-      case Compiler.format_to_metadata(pattern) do
-        {:ok, meta} -> {:ok, meta}
-        {:error, exception} when is_exception(exception) -> {:error, Exception.message(exception)}
-        {:error, {_mod, message}} -> {:error, message}
-        %_{} = meta -> {:ok, meta}
-      end
-    rescue
-      e -> {:error, Exception.message(e)}
+    case Compiler.format_to_metadata(pattern) do
+      {:ok, meta} -> {:ok, meta}
+      {:error, exception} -> {:error, Exception.message(exception)}
     end
   end
 

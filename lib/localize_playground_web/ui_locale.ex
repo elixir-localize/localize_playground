@@ -80,8 +80,6 @@ defmodule LocalizePlaygroundWeb.UiLocale do
       {:ok, name} -> name
       _ -> locale_id
     end
-  rescue
-    _ -> locale_id
   end
 
   @doc """

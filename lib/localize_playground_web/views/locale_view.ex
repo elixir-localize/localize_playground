@@ -5,6 +5,8 @@ defmodule LocalizePlaygroundWeb.LocaleView do
   locale string assembly.
   """
 
+  alias LocalizePlaygroundWeb.Params
+
   use Gettext, backend: LocalizePlaygroundWeb.Gettext
 
   # Each title / description is wrapped in `gettext_noop/1` so the msgid
@@ -138,8 +140,6 @@ defmodule LocalizePlaygroundWeb.LocaleView do
       {:ok, %{keys: keys}} -> keys
       _ -> nil
     end
-  rescue
-    _ -> nil
   end
 
   @doc """
@@ -240,14 +240,10 @@ defmodule LocalizePlaygroundWeb.LocaleView do
   defp subdivision_options(""), do: []
 
   defp subdivision_options(territory) when is_binary(territory) do
-    atom =
-      try do
-        String.to_existing_atom(territory)
-      rescue
-        ArgumentError -> nil
-      end
-
-    subdivision_options(atom)
+    case Localize.validate_territory(territory) do
+      {:ok, territory} -> subdivision_options(territory)
+      {:error, _exception} -> []
+    end
   end
 
   defp subdivision_options(territory) when is_atom(territory) do
@@ -530,7 +526,7 @@ defmodule LocalizePlaygroundWeb.LocaleView do
     # Prefer CLDR's locale-translated name; fall back to the English
     # hardcoded map, then the raw code.
     name =
-      (types && Map.get(Map.get(types, :numbers, %{}), safe_atom(code))) ||
+      type_name(types, :numbers, code) ||
         Map.get(@number_system_names, code) ||
         code
 
@@ -567,22 +563,21 @@ defmodule LocalizePlaygroundWeb.LocaleView do
   defp lookup_calendar_name({:deprecated, name}), do: lookup_calendar_name(name)
 
   defp lookup_calendar_name(name) when is_binary(name) do
-    atom =
-      try do
-        String.to_existing_atom(name)
-      rescue
-        ArgumentError -> nil
-      end
-
-    case atom && Localize.Calendar.display_name(:calendar, atom) do
+    case calendar_display_name(name) do
       {:ok, display} -> display
-      _ -> nil
+      _other -> nil
     end
   end
 
   # The validity data is CLDR-derived and its value shapes can grow. Fall
   # back to the raw code rather than taking down the page.
   defp lookup_calendar_name(_other), do: nil
+
+  defp calendar_display_name(name) do
+    with {:ok, calendar_type} <- Params.known_atom(name, Localize.Calendar.known_calendars()) do
+      Localize.Calendar.display_name(:calendar, calendar_type)
+    end
+  end
 
   @day_names %{
     "sun" => "Sunday",
@@ -617,7 +612,7 @@ defmodule LocalizePlaygroundWeb.LocaleView do
     |> Map.keys()
     |> Enum.map(fn code ->
       name =
-        (types && Map.get(Map.get(types, :cf, %{}), safe_atom(code))) ||
+        type_name(types, :cf, code) ||
           Map.get(@currency_format_names, code) || code
 
       {code, "#{name} (#{code})"}
@@ -651,7 +646,7 @@ defmodule LocalizePlaygroundWeb.LocaleView do
     |> Map.keys()
     |> Enum.map(fn code ->
       name =
-        (types && Map.get(Map.get(types, :hc, %{}), safe_atom(code))) ||
+        type_name(types, :hc, code) ||
           Map.get(@hour_cycle_names, code) || code
 
       {code, "#{name} (#{code})"}
@@ -714,8 +709,6 @@ defmodule LocalizePlaygroundWeb.LocaleView do
         _ -> acc
       end
     end)
-  rescue
-    _ -> %{}
   end
 
   # Pulls the `locale_display_names.types` map for the given UI locale,
@@ -729,17 +722,23 @@ defmodule LocalizePlaygroundWeb.LocaleView do
       {:ok, %{types: types}} -> types
       _ -> nil
     end
-  rescue
-    _ -> nil
   end
 
-  # Safe String.to_existing_atom for BCP-47 codes we might not have
-  # seen yet. Returns nil instead of raising.
-  defp safe_atom(string) when is_binary(string) do
-    String.to_existing_atom(string)
-  rescue
-    ArgumentError -> nil
+  # The CLDR-translated name of a BCP 47 type code, such as a number
+  # system or an hour cycle, from the `types` map `types_for/1` loads.
+  # The code is matched against the map's keys rather than converted to
+  # an atom.
+  defp type_name(nil, _category, _code) do
+    nil
   end
 
-  defp safe_atom(_), do: nil
+  defp type_name(types, category, code) do
+    types
+    |> Map.get(category, %{})
+    |> Enum.find_value(fn {key, name} ->
+      if to_string(key) == code do
+        name
+      end
+    end)
+  end
 end

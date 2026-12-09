@@ -176,14 +176,10 @@ defmodule LocalizePlaygroundWeb.LocalesLive do
   end
 
   defp safe_display_name(canonical, options) do
-    Localize.Locale.LocaleDisplay.display_name(canonical, options)
-    |> case do
+    case Localize.Locale.LocaleDisplay.display_name(canonical, options) do
       {:ok, name} -> {:ok, name}
-      {:error, exception} when is_exception(exception) -> {:error, Exception.message(exception)}
-      other -> {:error, inspect(other)}
+      {:error, exception} -> {:error, Exception.message(exception)}
     end
-  rescue
-    exception -> {:error, Exception.message(exception)}
   end
 
   defp nilify(""), do: nil

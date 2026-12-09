@@ -5,6 +5,7 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
 
   alias LocalizePlaygroundWeb.DateTimeView
   alias LocalizePlaygroundWeb.NumberView
+  alias LocalizePlaygroundWeb.Params
 
   @families [
     %{id: :date, label: gettext_noop("Date interval"), hint: gettext_noop("Apr 22–25, 2024")},
@@ -60,7 +61,11 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
         "from_datetime",
         "to_datetime"
       ])
-      |> apply_atoms(params, ["family", "format", "fields"])
+      |> Params.assign_known_atoms(params,
+        family: Enum.map(@families, & &1.id),
+        format: DateTimeView.interval_formats(),
+        fields: DateTimeView.interval_fields()
+      )
       |> assign(
         :current_locale,
         if(params["locale"] in [nil, ""],
@@ -78,25 +83,6 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
       case Map.get(params, key) do
         nil -> acc
         value -> assign(acc, String.to_atom(key), value)
-      end
-    end)
-  end
-
-  defp apply_atoms(socket, params, keys) do
-    Enum.reduce(keys, socket, fn key, acc ->
-      case Map.get(params, key) do
-        nil ->
-          acc
-
-        "" ->
-          acc
-
-        value ->
-          try do
-            assign(acc, String.to_atom(key), String.to_existing_atom(value))
-          rescue
-            ArgumentError -> acc
-          end
       end
     end)
   end

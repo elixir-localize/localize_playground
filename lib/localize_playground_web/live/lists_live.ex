@@ -9,6 +9,7 @@ defmodule LocalizePlaygroundWeb.ListsLive do
   use LocalizePlaygroundWeb, :live_view
 
   alias LocalizePlaygroundWeb.NumberView
+  alias LocalizePlaygroundWeb.Params
 
   # The nine CLDR list style atoms. Each one maps to a different
   # grammatical function: :standard for conjunctions ("A, B, and C"),
@@ -116,20 +117,7 @@ defmodule LocalizePlaygroundWeb.ListsLive do
   end
 
   defp apply_style(socket, params) do
-    case Map.get(params, "style") do
-      nil ->
-        socket
-
-      "" ->
-        socket
-
-      value ->
-        try do
-          assign(socket, :style, String.to_existing_atom(value))
-        rescue
-          ArgumentError -> socket
-        end
-    end
+    Params.assign_known_atoms(socket, params, style: Enum.map(@styles, &elem(&1, 0)))
   end
 
   defp compute(socket) do

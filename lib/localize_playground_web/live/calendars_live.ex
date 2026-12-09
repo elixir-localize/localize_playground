@@ -9,7 +9,7 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
 
   use LocalizePlaygroundWeb, :live_view
 
-  alias LocalizePlaygroundWeb.{DateTimeView, NumberView}
+  alias LocalizePlaygroundWeb.{DateTimeView, NumberView, Params}
 
   @styles [
     {:wide, gettext_noop("wide — e.g. \"January\"")},
@@ -53,7 +53,10 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
     socket =
       socket
       |> maybe_assign(params, "locale", :locale)
-      |> apply_atoms(params, ["style", "context"])
+      |> Params.assign_known_atoms(params,
+        style: Keyword.keys(@styles),
+        context: Keyword.keys(@contexts)
+      )
       |> apply_calendar_param(params)
       |> assign(
         :current_locale,
@@ -72,25 +75,6 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
       {:ok, value} when is_binary(value) -> assign(socket, assign_key, value)
       _ -> socket
     end
-  end
-
-  defp apply_atoms(socket, params, keys) do
-    Enum.reduce(keys, socket, fn key, acc ->
-      case Map.get(params, key) do
-        nil ->
-          acc
-
-        "" ->
-          acc
-
-        value ->
-          try do
-            assign(acc, String.to_atom(key), String.to_existing_atom(value))
-          rescue
-            ArgumentError -> acc
-          end
-      end
-    end)
   end
 
   defp apply_calendar_param(socket, %{"calendar" => value}) do
@@ -214,21 +198,21 @@ defmodule LocalizePlaygroundWeb.CalendarsLive do
   end
 
   defp week_info(locale) do
-    with {:ok, tag} <- Localize.LanguageTag.canonicalize(locale) do
-      territory = tag.territory || :"001"
+    case Localize.LanguageTag.canonicalize(locale) do
+      {:ok, tag} ->
+        territory = tag.territory || :"001"
 
-      %{
-        territory: territory,
-        first_day: safe_first_day(territory),
-        min_days: Localize.Calendar.min_days_for_territory(territory),
-        weekend: Localize.Calendar.weekend(territory),
-        weekdays: Localize.Calendar.weekdays(territory)
-      }
-    else
-      _ -> nil
+        %{
+          territory: territory,
+          first_day: safe_first_day(territory),
+          min_days: Localize.Calendar.min_days_for_territory(territory),
+          weekend: Localize.Calendar.weekend(territory),
+          weekdays: Localize.Calendar.weekdays(territory)
+        }
+
+      {:error, _exception} ->
+        nil
     end
-  rescue
-    _ -> nil
   end
 
   defp build_calendar_call_code(calendar, locale, style, context) do

@@ -4,6 +4,8 @@ defmodule LocalizePlaygroundWeb.CollationView do
   collation variant lookup, and sort invocation.
   """
 
+  alias LocalizePlaygroundWeb.Params
+
   use Gettext, backend: LocalizePlaygroundWeb.Gettext
 
   # A small, carefully-chosen set of words per locale. Each list aims
@@ -165,6 +167,16 @@ defmodule LocalizePlaygroundWeb.CollationView do
   # The reorder codes that are not scripts, as `Localize.Collation` takes them.
   @reorder_specials [:digit, :punct, :symbol, :currency, :space, :others]
 
+  # The values each select in `option_specs/0` may set, as
+  # `Localize.Collation` takes them. A submitted value is matched
+  # against these, so a value the page never offered is dropped.
+  @select_option_values %{
+    strength: [:primary, :secondary, :tertiary, :quaternary, :identical],
+    alternate: [:non_ignorable, :shifted],
+    case_first: [:upper, :lower],
+    max_variable: [:punct, :space, :symbol, :currency]
+  }
+
   @doc """
   Returns the default word list for the given language. Falls back to
   the `en` list when no seed exists for the language.
@@ -209,9 +221,10 @@ defmodule LocalizePlaygroundWeb.CollationView do
   """
   @spec sort([String.t()], keyword()) :: {:ok, [String.t()]} | {:error, String.t()}
   def sort(words, options) do
-    {:ok, Localize.Collation.sort(words, options)}
-  rescue
-    exception -> {:error, Exception.message(exception)}
+    case Localize.Collation.sort(words, options) do
+      {:error, exception} -> {:error, Exception.message(exception)}
+      sorted -> {:ok, sorted}
+    end
   end
 
   @doc """
@@ -222,15 +235,12 @@ defmodule LocalizePlaygroundWeb.CollationView do
   @spec sort_keys([String.t()], keyword()) :: [{String.t(), String.t()}]
   def sort_keys(words, options) do
     Enum.map(words, fn word ->
-      key =
-        try do
-          Localize.Collation.sort_key(word, options)
-        rescue
-          _ -> <<>>
-        end
-
-      {word, format_key(key)}
+      {word, format_key(Localize.Collation.sort_key(word, options))}
     end)
+  end
+
+  defp format_key({:error, _exception}) do
+    ""
   end
 
   defp format_key(binary) when is_binary(binary) do
@@ -245,9 +255,10 @@ defmodule LocalizePlaygroundWeb.CollationView do
   """
   @spec compare(String.t(), String.t(), keyword()) :: :lt | :eq | :gt | {:error, String.t()}
   def compare(a, b, options) do
-    Localize.Collation.compare(a, b, options)
-  rescue
-    exception -> {:error, Exception.message(exception)}
+    case Localize.Collation.compare(a, b, options) do
+      {:error, exception} -> {:error, Exception.message(exception)}
+      order -> order
+    end
   end
 
   # Per-language captions for the seed word list. Each string is a
@@ -543,10 +554,13 @@ defmodule LocalizePlaygroundWeb.CollationView do
   defp coerce_option(_, nil), do: nil
   defp coerce_option(_, false), do: nil
 
-  defp coerce_option(:strength, value), do: String.to_existing_atom(value)
-  defp coerce_option(:alternate, value), do: String.to_existing_atom(value)
-  defp coerce_option(:case_first, value), do: String.to_existing_atom(value)
-  defp coerce_option(:max_variable, value), do: String.to_existing_atom(value)
+  defp coerce_option(key, value) when is_map_key(@select_option_values, key) do
+    case Params.known_atom(value, Map.fetch!(@select_option_values, key)) do
+      {:ok, atom} -> atom
+      :error -> nil
+    end
+  end
+
   defp coerce_option(:case_level, true), do: true
   defp coerce_option(:backwards, true), do: true
   defp coerce_option(:normalization, true), do: true

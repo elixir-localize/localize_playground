@@ -9,20 +9,42 @@ defmodule LocalizePlaygroundWeb.GettextPlural do
   @behaviour Gettext.Plural
 
   @impl true
-  def nplurals(locale) do
-    Gettext.Plural.nplurals(locale)
-  rescue
-    Gettext.Plural.UnknownLocaleError -> Gettext.Plural.nplurals(base(locale))
+  def nplurals(locale) when is_binary(locale) do
+    case plural_form(locale) do
+      {:ok, plural_form} -> plural_form.nplurals
+      :error -> raise Gettext.Plural.UnknownLocaleError, locale
+    end
+  end
+
+  def nplurals(plural_info) do
+    Gettext.Plural.nplurals(plural_info)
   end
 
   @impl true
-  def plural(locale, n) do
-    Gettext.Plural.plural(locale, n)
-  rescue
-    Gettext.Plural.UnknownLocaleError -> Gettext.Plural.plural(base(locale), n)
+  def plural(locale, count) when is_binary(locale) do
+    case plural_form(locale) do
+      {:ok, plural_form} -> Expo.PluralForms.index(plural_form, count)
+      :error -> raise Gettext.Plural.UnknownLocaleError, locale
+    end
   end
 
-  defp base(locale) when is_binary(locale) do
-    locale |> String.split(~r/[-_]/) |> hd()
+  def plural(plural_info, count) do
+    Gettext.Plural.plural(plural_info, count)
+  end
+
+  # The locale's own plural form, else its language's. Gettext's adapter
+  # contract is to raise `Gettext.Plural.UnknownLocaleError` when neither
+  # is known, as `Gettext.Plural` itself does.
+  defp plural_form(locale) do
+    case Expo.PluralForms.plural_form(locale) do
+      {:ok, plural_form} -> {:ok, plural_form}
+      :error -> Expo.PluralForms.plural_form(base(locale))
+    end
+  end
+
+  defp base(locale) do
+    locale
+    |> String.split(~r/[-_]/)
+    |> hd()
   end
 end

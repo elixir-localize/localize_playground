@@ -32,8 +32,6 @@ defmodule LocalizePlaygroundWeb.UiLocaleHook do
       {:ok, matched, _distance} -> matched
       _ -> UiLocale.default()
     end
-  rescue
-    _ -> UiLocale.default()
   end
 
   defp flag_for(locale_id) do
