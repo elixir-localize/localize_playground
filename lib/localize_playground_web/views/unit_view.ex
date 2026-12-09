@@ -81,6 +81,96 @@ defmodule LocalizePlaygroundWeb.UnitView do
   end
 
   @doc """
+  Chooses the category and unit after a form submits a category and a
+  unit, accepting only values the page offers.
+
+  ### Arguments
+
+  * `units_by_category` is the list `units_by_category/0` returns.
+
+  * `current` is the `{category, unit}` pair in effect before the
+    submission.
+
+  * `submitted` is the `{category, unit}` pair the form sent. Either may
+    be `nil` or any other value the client chose to send.
+
+  ### Returns
+
+  * `{category, unit}`. A submitted category that is not offered is
+    ignored, as is a submitted unit that is not in the resulting
+    category. Picking a different category selects that category's
+    first unit, or `""` when it has none.
+
+  ### Examples
+
+      iex> units = [{"length", ["foot", "meter"]}, {"mass", ["gram", "pound"]}]
+      iex> LocalizePlaygroundWeb.UnitView.select_category_and_unit(units, {"length", "meter"}, {"mass", "meter"})
+      {"mass", "gram"}
+      iex> LocalizePlaygroundWeb.UnitView.select_category_and_unit(units, {"length", "meter"}, {"bogus", "foot"})
+      {"length", "foot"}
+
+  """
+  @spec select_category_and_unit(
+          [{String.t(), [String.t()]}],
+          {String.t(), String.t()},
+          {term(), term()}
+        ) :: {String.t(), String.t()}
+  def select_category_and_unit(units_by_category, current, submitted) do
+    {current_category, current_unit} = current
+    {submitted_category, submitted_unit} = submitted
+
+    case List.keyfind(units_by_category, submitted_category, 0) do
+      {^current_category, units} ->
+        {current_category, offered_unit(units, submitted_unit, current_unit)}
+
+      {category, [first_unit | _]} ->
+        {category, first_unit}
+
+      {category, []} ->
+        {category, ""}
+
+      nil ->
+        units = units_for_category(units_by_category, current_category)
+        {current_category, offered_unit(units, submitted_unit, current_unit)}
+    end
+  end
+
+  @doc """
+  Returns the units of one category.
+
+  ### Arguments
+
+  * `units_by_category` is the list `units_by_category/0` returns.
+
+  * `category` is a category name.
+
+  ### Returns
+
+  * The category's units, or `[]` when the category is not in the list.
+
+  ### Example
+
+      iex> LocalizePlaygroundWeb.UnitView.units_for_category([{"length", ["foot", "meter"]}], "length")
+      ["foot", "meter"]
+
+  """
+  @spec units_for_category([{String.t(), [String.t()]}], term()) :: [String.t()]
+  def units_for_category(units_by_category, category) do
+    case List.keyfind(units_by_category, category, 0) do
+      {_category, units} -> units
+      nil -> []
+    end
+  end
+
+  defp offered_unit(units, submitted_unit, current_unit) do
+    if submitted_unit in units do
+      submitted_unit
+    else
+      current_unit
+    end
+  end
+
+  @doc """
   Returns a flat sorted list of all base unit names.
   """
   @spec all_units() :: [String.t()]

@@ -101,8 +101,8 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
         format: UnitView.unit_formats(),
         system: Keyword.keys(@systems)
       )
-      |> apply_category_and_unit(params, :source)
-      |> apply_category_and_unit(params, :target)
+      |> apply_category_and_unit(params, :source_category, :source_unit)
+      |> apply_category_and_unit(params, :target_category, :target_unit)
       |> assign(
         :current_locale,
         if(params["locale"] in [nil, ""],
@@ -115,45 +115,18 @@ defmodule LocalizePlaygroundWeb.UnitsLive do
     {:noreply, socket}
   end
 
-  # When the user picks a new category, reset the unit to the first member of
-  # that category. When they pick a new unit within the same category, just
-  # update the unit. Keeps the two selects in sync.
-  defp apply_category_and_unit(socket, params, which) do
-    cat_key = "#{which}_category"
-    unit_key = "#{which}_unit"
-    current_cat = Map.get(socket.assigns, String.to_atom(cat_key))
+  # The category and unit selects are matched against the categories and
+  # units the page offers; see `UnitView.select_category_and_unit/3`.
+  defp apply_category_and_unit(socket, params, category_key, unit_key) do
+    current = {Map.fetch!(socket.assigns, category_key), Map.fetch!(socket.assigns, unit_key)}
+    submitted = {params[Atom.to_string(category_key)], params[Atom.to_string(unit_key)]}
 
-    new_cat =
-      case Map.get(params, cat_key) do
-        nil -> current_cat
-        "" -> current_cat
-        value -> value
-      end
+    {category, unit} =
+      UnitView.select_category_and_unit(socket.assigns.units_by_category, current, submitted)
 
-    socket = assign(socket, String.to_atom(cat_key), new_cat)
-
-    if new_cat != current_cat do
-      # Category changed: snap the unit to the first one in the new category.
-      units_for_new = units_for_category(socket.assigns.units_by_category, new_cat)
-      assign(socket, String.to_atom(unit_key), List.first(units_for_new) || "")
-    else
-      # Category unchanged: honour any submitted unit that belongs to the category.
-      submitted = Map.get(params, unit_key)
-      units_for_cat = units_for_category(socket.assigns.units_by_category, new_cat)
-
-      cond do
-        submitted in [nil, ""] -> socket
-        submitted in units_for_cat -> assign(socket, String.to_atom(unit_key), submitted)
-        true -> socket
-      end
-    end
-  end
-
-  defp units_for_category(units_by_category, cat) do
-    case List.keyfind(units_by_category, cat, 0) do
-      {_, units} -> units
-      _ -> []
-    end
+    socket
+    |> assign(category_key, category)
+    |> assign(unit_key, unit)
   end
 
   defp apply_strings(socket, params, keys) do
@@ -367,7 +340,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
 
           <.field label={gettext("Unit")} for="source_unit">
             <select id="source_unit" name="source_unit">
-              <option :for={u <- units_for_category(@units_by_category, @source_category)} value={u} selected={@source_unit == u}>{u}</option>
+              <option :for={u <- UnitView.units_for_category(@units_by_category, @source_category)} value={u} selected={@source_unit == u}>{u}</option>
             </select>
           </.field>
         </div>
@@ -428,7 +401,7 @@ Localize.Unit.to_string(converted#{locale_opt})|
 
           <.field label={gettext("Unit")} for="target_unit">
             <select id="target_unit" name="target_unit">
-              <option :for={u <- units_for_category(@units_by_category, @target_category)} value={u} selected={@target_unit == u}>{u}</option>
+              <option :for={u <- UnitView.units_for_category(@units_by_category, @target_category)} value={u} selected={@target_unit == u}>{u}</option>
             </select>
           </.field>
         </div>
