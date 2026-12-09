@@ -34,15 +34,27 @@ defmodule LocalizePlayground.MixProject do
       # sibling-directory NODE_PATH entry in config/config.exs.
       {:localize, path: "../localize", override: true},
       {:localize_number_inputs, path: "../localize_number_inputs"},
+      # `Localize.Inputs.ValidationError` is matched on the Inputs page.
+      {:localize_inputs_core, "~> 0.3"},
       {:localize_web, "~> 1.7"},
       {:calendrical, "~> 2.6"},
       {:mf2_wasm_editor, "~> 0.2"},
       {:phoenix, "~> 1.8"},
+      # `Plug.Conn` is imported by the router and controller helpers.
+      {:plug, "~> 1.20"},
       {:phoenix_html, "~> 4.4"},
       {:phoenix_live_view, "~> 1.2"},
       {:tz, "~> 0.28"},
       {:bandit, "~> 1.15"},
       {:gettext, "~> 1.1"},
+      # Called directly by LocalizePlaygroundWeb.GettextPlural for
+      # `Expo.PluralForms.plural_form/1`, so declared rather than left to
+      # Gettext's own dependency on it.
+      {:expo, "~> 1.1"},
+      # Called directly (`Decimal.new/1` on the Inputs page, `Decimal.t()`
+      # in UnitView), so declared rather than left to Localize's own
+      # dependency on it.
+      {:decimal, "~> 3.2"},
       {:makeup, "~> 1.2"},
       {:makeup_elixir, "~> 1.0"},
       {:esbuild, "~> 0.10", runtime: Mix.env() == :dev},
