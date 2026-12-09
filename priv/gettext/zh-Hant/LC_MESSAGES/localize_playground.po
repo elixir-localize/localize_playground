@@ -357,7 +357,7 @@ msgstr "格式化的輸出"
 #: lib/localize_playground_web/live/intervals_live.ex:164
 #, elixir-autogen, icu-format
 msgid "From"
-msgstr "从"
+msgstr "從"
 
 #: lib/localize_playground_web/live/durations_live.ex:269
 #: lib/localize_playground_web/live/intervals_live.ex:178
