@@ -14,43 +14,43 @@ msgstr ""
 #: lib/localize_playground_web/components/layouts/app.html.heex:46
 #, elixir-autogen, icu-format
 msgid "Calendars"
-msgstr "日历"
+msgstr "日曆"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:48
 #: lib/localize_playground_web/views/locale_view.ex:55
 #, elixir-autogen, icu-format
 msgid "Collation"
-msgstr "排序规则"
+msgstr "排序規則"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:41
 #, elixir-autogen, icu-format
 msgid "Dates & Times"
-msgstr "日期和时间"
+msgstr "日期和時間"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:43
 #, elixir-autogen, icu-format
 msgid "Durations"
-msgstr "时长"
+msgstr "時長"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:55
 #, elixir-autogen, icu-format
 msgid "Explore CLDR via {$link}."
-msgstr "通过 {$link} 探索 CLDR。"
+msgstr "透過 {$link} 探索 CLDR。"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:42
 #, elixir-autogen, icu-format
 msgid "Intervals"
-msgstr "时间段"
+msgstr "區間"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:47
 #, elixir-autogen, icu-format
 msgid "Lists"
-msgstr "列表"
+msgstr "清單"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:38
 #, elixir-autogen, icu-format
 msgid "Locales"
-msgstr "区域设置"
+msgstr "地區設定"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:5
 #, elixir-autogen, icu-format
@@ -65,17 +65,17 @@ msgstr "Localize Playground"
 #: lib/localize_playground_web/components/layouts/app.html.heex:45
 #, elixir-autogen, icu-format
 msgid "Messages"
-msgstr "消息"
+msgstr "訊息"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:39
 #, elixir-autogen, icu-format
 msgid "Numbers"
-msgstr "数字"
+msgstr "數字"
 
 #: lib/localize_playground_web/components/layouts/app.html.heex:44
 #, elixir-autogen, icu-format
 msgid "Units"
-msgstr "单位"
+msgstr "單位"
 
 #: lib/localize_playground_web/live/locales_live.ex:210
 #: lib/localize_playground_web/live/locales_live.ex:222
@@ -91,7 +91,7 @@ msgstr "所有文字"
 #: lib/localize_playground_web/live/locales_live.ex:226
 #, elixir-autogen, icu-format
 msgid "All territories"
-msgstr "所有地区"
+msgstr "所有地區"
 
 #: lib/localize_playground_web/live/locales_live.ex:208
 #, elixir-autogen, icu-format
@@ -101,44 +101,44 @@ msgstr "任何 ISO-15924 文字"
 #: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Any ISO-3166 territory"
-msgstr "任何 ISO-3166 地区"
+msgstr "任何 ISO-3166 地區"
 
 #: lib/localize_playground_web/live/locales_live.ex:234
 #, elixir-autogen, icu-format
 msgid "Canonical locale"
-msgstr "规范区域设置"
+msgstr "規範化地區設定"
 
 #: lib/localize_playground_web/live/locales_live.ex:265
 #, elixir-autogen, icu-format
 msgid "Collation-specific knobs that tune string sorting. These share the {$namespace} namespace with the fields above."
-msgstr "用于微调字符串排序的排序专用选项。它们与上面的字段共享 {$namespace} 命名空间。"
+msgstr "用於微調字串排序的排序專用選項。它們與上面的欄位共用 {$namespace} 命名空間。"
 
 #: lib/localize_playground_web/live/locales_live.ex:253
 #, elixir-autogen, icu-format
 msgid "Each extension adds a {$segment} segment to the locale. Leave a field blank to omit it."
-msgstr "每个扩展都会向区域设置添加一个 {$segment} 段。若要省略,请保持字段为空。"
+msgstr "每個擴充都會在地區設定中加入一個 {$segment} 區段。若要省略，請將欄位留空。"
 
 #: lib/localize_playground_web/live/locales_live.ex:211
 #: lib/localize_playground_web/live/locales_live.ex:223
 #, elixir-autogen, icu-format
 msgid "For this language"
-msgstr "适用于此语言"
+msgstr "適用於此語言"
 
 #: lib/localize_playground_web/live/locales_live.ex:208
 #: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Known for this language"
-msgstr "此语言已知"
+msgstr "此語言已知"
 
 #: lib/localize_playground_web/live/locales_live.ex:194
 #, elixir-autogen, icu-format
 msgid "Language"
-msgstr "语言"
+msgstr "語言"
 
 #: lib/localize_playground_web/live/locales_live.ex:192
 #, elixir-autogen, icu-format
 msgid "Language, script, territory"
-msgstr "语言、文字、地区"
+msgstr "語言、文字、地區"
 
 #: lib/localize_playground_web/live/locales_live.ex:208
 #, elixir-autogen, icu-format
@@ -149,22 +149,22 @@ msgstr "文字"
 #: lib/localize_playground_web/live/locales_live.ex:220
 #, elixir-autogen, icu-format
 msgid "Territory"
-msgstr "地区"
+msgstr "地區"
 
 #: lib/localize_playground_web/live/locales_live.ex:263
 #, elixir-autogen, icu-format
 msgid "Unicode -u collation extensions"
-msgstr "Unicode -u 排序扩展"
+msgstr "Unicode -u 排序擴充"
 
 #: lib/localize_playground_web/live/locales_live.ex:251
 #, elixir-autogen, icu-format
 msgid "Unicode -u extensions"
-msgstr "Unicode -u 扩展"
+msgstr "Unicode -u 擴充"
 
 #: lib/localize_playground_web/live/locales_live.ex:236
 #, elixir-autogen, icu-format
 msgid "You entered {$raw}; it canonicalized to {$canonical}."
-msgstr "您输入的是 {$raw};已规范化为 {$canonical}。"
+msgstr "您輸入的是 {$raw}；已規範化為 {$canonical}。"
 
 #: lib/localize_playground_web/live/locales_live.ex:194
 #, elixir-autogen, icu-format
@@ -174,27 +174,27 @@ msgstr "例如 en、zh、ar"
 #: lib/localize_playground_web/live/numbers_live.ex:187
 #, elixir-autogen, icu-format
 msgid "Advanced formatting options"
-msgstr "高级格式化选项"
+msgstr "進階格式化選項"
 
 #: lib/localize_playground_web/live/numbers_live.ex:231
 #, elixir-autogen, icu-format
 msgid "Auto-set by a locale's -u-nu- subtag"
-msgstr "由区域设置的 -u-nu- 子标签自动设置"
+msgstr "由地區設定的 -u-nu- 子標籤自動設定"
 
 #: lib/localize_playground_web/live/numbers_live.ex:163
 #, elixir-autogen, icu-format
 msgid "Boundary"
-msgstr "边界"
+msgstr "邊界"
 
 #: lib/localize_playground_web/live/numbers_live.ex:171
 #, elixir-autogen, icu-format
 msgid "CLDR format, e.g. #,##0.00;(#,##0.00)"
-msgstr "CLDR 格式,例如 #,##0.00;(#,##0.00)"
+msgstr "CLDR 格式，例如 #,##0.00;(#,##0.00)"
 
 #: lib/localize_playground_web/live/dates_live.ex:524
 #, elixir-autogen, icu-format
 msgid "CLDR pattern; quote literals with single quotes."
-msgstr "CLDR 模式;用单引号包围文字字面。"
+msgstr "CLDR 樣式；以單引號括住字面文字。"
 
 #: lib/localize_playground_web/live/calendars_live.ex:261
 #: lib/localize_playground_web/live/dates_live.ex:429
@@ -206,17 +206,17 @@ msgstr "日曆"
 #: lib/localize_playground_web/live/collation_live.ex:565
 #, elixir-autogen, icu-format
 msgid "Collation error:"
-msgstr "排序错误:"
+msgstr "排序錯誤："
 
 #: lib/localize_playground_web/live/collation_live.ex:400
 #, elixir-autogen, icu-format
 msgid "Collation options"
-msgstr "排序选项"
+msgstr "排序選項"
 
 #: lib/localize_playground_web/live/collation_live.ex:352
 #, elixir-autogen, icu-format
 msgid "Collation variant"
-msgstr "排序变体"
+msgstr "排序變體"
 
 #: lib/localize_playground_web/live/calendars_live.ex:362
 #: lib/localize_playground_web/live/calendars_live.ex:367
@@ -237,22 +237,22 @@ msgstr "排序变体"
 #: lib/localize_playground_web/live/units_live.ex:464
 #, elixir-autogen, icu-format
 msgid "Copy"
-msgstr "复制"
+msgstr "複製"
 
 #: lib/localize_playground_web/live/numbers_live.ex:514
 #, elixir-autogen, icu-format
 msgid "Copy function call to clipboard"
-msgstr "将函数调用复制到剪贴板"
+msgstr "將函式呼叫複製到剪貼簿"
 
 #: lib/localize_playground_web/live/collation_live.ex:544
 #, elixir-autogen, icu-format
 msgid "Copy sort call to clipboard"
-msgstr "将排序调用复制到剪贴板"
+msgstr "將排序呼叫複製到剪貼簿"
 
 #: lib/localize_playground_web/live/numbers_live.ex:397
 #, elixir-autogen, icu-format
 msgid "Could not resolve pattern:"
-msgstr "无法解析模式:"
+msgstr "無法解析樣式："
 
 #: lib/localize_playground_web/live/numbers_live.ex:104
 #: lib/localize_playground_web/live/numbers_live.ex:132
@@ -261,24 +261,24 @@ msgstr "无法解析模式:"
 #: lib/localize_playground_web/views/locale_view.ex:25
 #, elixir-autogen, icu-format
 msgid "Currency"
-msgstr "货币"
+msgstr "貨幣"
 
 #: lib/localize_playground_web/live/numbers_live.ex:117
 #, elixir-autogen, icu-format
 msgid "Currency symbol"
-msgstr "货币符号"
+msgstr "貨幣符號"
 
 #: lib/localize_playground_web/live/dates_live.ex:43
 #: lib/localize_playground_web/live/numbers_live.ex:171
 #: lib/localize_playground_web/live/page_live.ex:40
 #, elixir-autogen, icu-format
 msgid "Custom pattern"
-msgstr "自定义模式"
+msgstr "自訂樣式"
 
 #: lib/localize_playground_web/live/dates_live.ex:449
 #, elixir-autogen, icu-format
 msgid "Date & Time (ISO 8601)"
-msgstr "日期和时间 (ISO 8601)"
+msgstr "日期和時間 (ISO 8601)"
 
 #: lib/localize_playground_web/live/dates_live.ex:441
 #, elixir-autogen, icu-format
@@ -295,7 +295,7 @@ msgstr "日期 (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/units_live.ex:485
 #, elixir-autogen, icu-format
 msgid "Error:"
-msgstr "错误:"
+msgstr "錯誤："
 
 #: lib/localize_playground_web/live/intervals_live.ex:192
 #, elixir-autogen, icu-format
@@ -319,32 +319,32 @@ msgstr "格式系列"
 #: lib/localize_playground_web/live/dates_live.ex:488
 #, elixir-autogen, icu-format
 msgid "Format kind"
-msgstr "格式种类"
+msgstr "格式種類"
 
 #: lib/localize_playground_web/live/numbers_live.ex:85
 #, elixir-autogen, icu-format
 msgid "Format options"
-msgstr "格式选项"
+msgstr "格式選項"
 
 #: lib/localize_playground_web/live/numbers_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Format pattern"
-msgstr "格式模式"
+msgstr "格式樣式"
 
 #: lib/localize_playground_web/live/durations_live.ex:283
 #, elixir-autogen, icu-format
 msgid "Formatted duration"
-msgstr "格式化的时长"
+msgstr "格式化的時長"
 
 #: lib/localize_playground_web/live/intervals_live.ex:187
 #, elixir-autogen, icu-format
 msgid "Formatted interval"
-msgstr "格式化的区间"
+msgstr "格式化的區間"
 
 #: lib/localize_playground_web/live/numbers_live.ex:65
 #, elixir-autogen, icu-format
 msgid "Formatted number"
-msgstr "格式化的数字"
+msgstr "格式化的數字"
 
 #: lib/localize_playground_web/live/dates_live.ex:473
 #: lib/localize_playground_web/live/lists_live.ex:192
@@ -352,7 +352,7 @@ msgstr "格式化的数字"
 #: lib/localize_playground_web/live/units_live.ex:349
 #, elixir-autogen, icu-format
 msgid "Formatted output"
-msgstr "格式化的输出"
+msgstr "格式化的輸出"
 
 #: lib/localize_playground_web/live/intervals_live.ex:164
 #, elixir-autogen, icu-format
@@ -363,17 +363,17 @@ msgstr "从"
 #: lib/localize_playground_web/live/intervals_live.ex:178
 #, elixir-autogen, icu-format
 msgid "From (ISO 8601)"
-msgstr "从 (ISO 8601)"
+msgstr "從 (ISO 8601)"
 
 #: lib/localize_playground_web/live/numbers_live.ex:104
 #, elixir-autogen, icu-format
 msgid "ISO 4217 code"
-msgstr "ISO 4217 代码"
+msgstr "ISO 4217 代碼"
 
 #: lib/localize_playground_web/live/durations_live.ex:253
 #, elixir-autogen, icu-format
 msgid "Input mode"
-msgstr "输入模式"
+msgstr "輸入模式"
 
 #: lib/localize_playground_web/live/calendars_live.ex:254
 #: lib/localize_playground_web/live/collation_live.ex:343
@@ -393,32 +393,32 @@ msgstr "地區設定"
 #: lib/localize_playground_web/live/collation_live.ex:341
 #, elixir-autogen, icu-format
 msgid "Locale & collation"
-msgstr "区域设置与排序"
+msgstr "地區設定與排序"
 
 #: lib/localize_playground_web/live/intervals_live.ex:155
 #, elixir-autogen, icu-format
 msgid "Locale & range"
-msgstr "区域设置与范围"
+msgstr "地區設定與範圍"
 
 #: lib/localize_playground_web/live/dates_live.ex:413
 #, elixir-autogen, icu-format
 msgid "Locale & value"
-msgstr "区域设置与值"
+msgstr "地區設定與值"
 
 #: lib/localize_playground_web/live/numbers_live.ex:346
 #, elixir-autogen, icu-format
 msgid "Locale U-extensions (applied automatically)"
-msgstr "区域设置 U 扩展 (自动应用)"
+msgstr "地區設定 U 擴充（自動套用）"
 
 #: lib/localize_playground_web/live/numbers_live.ex:201
 #, elixir-autogen, icu-format
 msgid "Max fractional digits"
-msgstr "最大小数位数"
+msgstr "最大小數位數"
 
 #: lib/localize_playground_web/live/numbers_live.ex:189
 #, elixir-autogen, icu-format
 msgid "Min fractional digits"
-msgstr "最小小数位数"
+msgstr "最小小數位數"
 
 #: lib/localize_playground_web/live/collation_live.ex:461
 #, elixir-autogen, icu-format
@@ -433,7 +433,7 @@ msgstr "上移"
 #: lib/localize_playground_web/live/locales_live.ex:392
 #, elixir-autogen, icu-format
 msgid "Not a valid locale yet:"
-msgstr "还不是有效的区域设置:"
+msgstr "尚非有效的地區設定："
 
 #: lib/localize_playground_web/live/inputs_live.ex:233
 #: lib/localize_playground_web/live/numbers_live.ex:30
@@ -447,38 +447,38 @@ msgstr "數字"
 #: lib/localize_playground_web/views/locale_view.ex:39
 #, elixir-autogen, icu-format
 msgid "Number system"
-msgstr "数字系统"
+msgstr "數字系統"
 
 #: lib/localize_playground_web/live/dates_live.ex:524
 #: lib/localize_playground_web/live/durations_live.ex:306
 #, elixir-autogen, icu-format
 msgid "Pattern"
-msgstr "模式"
+msgstr "樣式"
 
 #: lib/localize_playground_web/live/numbers_live.ex:342
 #, elixir-autogen, icu-format
 msgid "Pattern metadata"
-msgstr "模式元数据"
+msgstr "樣式中繼資料"
 
 #: lib/localize_playground_web/live/collation_live.ex:385
 #, elixir-autogen, icu-format
 msgid "Quick presets"
-msgstr "快捷预设"
+msgstr "快速預設"
 
 #: lib/localize_playground_web/live/numbers_live.ex:146
 #, elixir-autogen, icu-format
 msgid "RBNF rule"
-msgstr "RBNF 规则"
+msgstr "RBNF 規則"
 
 #: lib/localize_playground_web/live/numbers_live.ex:52
 #, elixir-autogen, icu-format
 msgid "Range end"
-msgstr "范围结束"
+msgstr "範圍結束"
 
 #: lib/localize_playground_web/live/numbers_live.ex:41
 #, elixir-autogen, icu-format
 msgid "Range start"
-msgstr "范围起点"
+msgstr "範圍開始"
 
 #: lib/localize_playground_web/live/collation_live.ex:467
 #, elixir-autogen, icu-format
@@ -488,23 +488,23 @@ msgstr "移除"
 #: lib/localize_playground_web/live/collation_live.ex:417
 #, elixir-autogen, icu-format
 msgid "Reorder codes (-u-kr)"
-msgstr "重排序代码 (-u-kr)"
+msgstr "重新排序代碼 (-u-kr)"
 
 #: lib/localize_playground_web/live/numbers_live.ex:220
 #: lib/localize_playground_web/live/numbers_live.ex:475
 #, elixir-autogen, icu-format
 msgid "Round nearest"
-msgstr "四舍五入到最近"
+msgstr "捨入至最接近值"
 
 #: lib/localize_playground_web/live/numbers_live.ex:213
 #, elixir-autogen, icu-format
 msgid "Rounding mode"
-msgstr "舍入模式"
+msgstr "捨入模式"
 
 #: lib/localize_playground_web/live/numbers_live.ex:146
 #, elixir-autogen, icu-format
 msgid "Rule sets vary by locale"
-msgstr "规则集因区域设置而异"
+msgstr "規則集因地區設定而異"
 
 #: lib/localize_playground_web/live/durations_live.ex:276
 #, elixir-autogen, icu-format
@@ -524,7 +524,7 @@ msgstr "骨架解析"
 #: lib/localize_playground_web/live/collation_live.ex:362
 #, elixir-autogen, icu-format
 msgid "Sorted result"
-msgstr "排序结果"
+msgstr "排序結果"
 
 #: lib/localize_playground_web/live/numbers_live.ex:89
 #: lib/localize_playground_web/live/numbers_live.ex:97
@@ -532,22 +532,22 @@ msgstr "排序结果"
 #: lib/localize_playground_web/live/numbers_live.ex:155
 #, elixir-autogen, icu-format
 msgid "Style"
-msgstr "样式"
+msgstr "樣式"
 
 #: lib/localize_playground_web/live/intervals_live.ex:202
 #, elixir-autogen, icu-format
 msgid "Style & format"
-msgstr "样式与格式"
+msgstr "樣式與格式"
 
 #: lib/localize_playground_web/live/intervals_live.ex:204
 #, elixir-autogen, icu-format
 msgid "Tightness of the representation"
-msgstr "表示的紧凑度"
+msgstr "表示的緊湊程度"
 
 #: lib/localize_playground_web/live/dates_live.ex:445
 #, elixir-autogen, icu-format
 msgid "Time (HH:MM:SS)"
-msgstr "时间 (HH:MM:SS)"
+msgstr "時間 (HH:MM:SS)"
 
 #: lib/localize_playground_web/live/intervals_live.ex:167
 #, elixir-autogen, icu-format
@@ -563,22 +563,22 @@ msgstr "至 (ISO 8601)"
 #: lib/localize_playground_web/live/collation_live.ex:352
 #, elixir-autogen, icu-format
 msgid "Variants available for this language."
-msgstr "此语言可用的变体。"
+msgstr "此語言可用的變體。"
 
 #: lib/localize_playground_web/live/dates_live.ex:478
 #, elixir-autogen, icu-format
 msgid "What to format"
-msgstr "要格式化什么"
+msgstr "要格式化的內容"
 
 #: lib/localize_playground_web/live/dates_live.ex:429
 #, elixir-autogen, icu-format
 msgid "Which CLDR calendar to format in."
-msgstr "要使用哪个 CLDR 日历进行格式化。"
+msgstr "要使用哪個 CLDR 日曆進行格式化。"
 
 #: lib/localize_playground_web/live/collation_live.ex:475
 #, elixir-autogen, icu-format
 msgid "Word list"
-msgstr "单词列表"
+msgstr "單字清單"
 
 #: lib/localize_playground_web/live/numbers_live.ex:197
 #: lib/localize_playground_web/live/numbers_live.ex:209
@@ -588,7 +588,7 @@ msgstr "单词列表"
 #: lib/localize_playground_web/live/numbers_live.ex:290
 #, elixir-autogen, icu-format
 msgid "auto"
-msgstr "自动"
+msgstr "自動"
 
 #: lib/localize_playground_web/live/durations_live.ex:306
 #, elixir-autogen, icu-format
@@ -598,17 +598,17 @@ msgstr "例如 hh:mm:ss、h:mm、mm:ss"
 #: lib/localize_playground_web/live/collation_live.ex:374
 #, elixir-autogen, icu-format
 msgid "first word"
-msgstr "第一个单词"
+msgstr "第一個單字"
 
 #: lib/localize_playground_web/live/numbers_live.ex:227
 #, elixir-autogen, icu-format
 msgid "off"
-msgstr "关闭"
+msgstr "關閉"
 
 #: lib/localize_playground_web/live/collation_live.ex:379
 #, elixir-autogen, icu-format
 msgid "second word"
-msgstr "第二个单词"
+msgstr "第二個單字"
 
 #: lib/localize_playground_web/live/durations_live.ex:37
 #, elixir-autogen, icu-format
@@ -1345,7 +1345,7 @@ msgstr "兩兩比較"
 #: lib/localize_playground_web/live/collation_live.ex:424
 #, elixir-autogen, icu-format
 msgid "Pick a script or group…"
-msgstr "選擇腳本或群組…"
+msgstr "選擇文字或群組…"
 
 #: lib/localize_playground_web/views/collation_view.ex:452
 #, elixir-autogen, icu-format
@@ -1365,7 +1365,7 @@ msgstr "四級 — 含標點"
 #: lib/localize_playground_web/live/collation_live.ex:419
 #, elixir-autogen, icu-format
 msgid "Reorder groups of scripts relative to each other. Earlier entries sort first; anything not listed keeps its default position. Example: add {$script_a} then {$script_b} to make Cyrillic sort before Latin."
-msgstr "相對地重新排序腳本群組。較早的項目先排序；未列出的保持預設位置。範例：先加入 {$script_a} 再加入 {$script_b}，使西里爾排在拉丁之前。"
+msgstr "相對地重新排序文字群組。較早的項目先排序；未列出的保持預設位置。範例：先加入 {$script_a} 再加入 {$script_b}，使西里爾文排在拉丁文之前。"
 
 #: lib/localize_playground_web/live/dates_live.ex:601
 #, elixir-autogen, icu-format
