@@ -22,7 +22,13 @@ config :esbuild,
     args:
       ~w(js/app.js --bundle --target=es2020 --outdir=../priv/static/assets --external:/fonts/* --external:/images/*),
     cd: Path.expand("../assets", __DIR__),
-    env: %{"NODE_PATH" => Path.expand("../deps", __DIR__)}
+    # The sibling directory resolves `import ... from "localize_number_inputs"`
+    # while that library is a `path:` dependency, which Mix does not copy into
+    # deps/. Remove it when mix.exs is back on the hex release.
+    env: %{
+      "NODE_PATH" =>
+        Enum.join([Path.expand("../deps", __DIR__), Path.expand("../..", __DIR__)], ":")
+    }
   ]
 
 import_config "#{config_env()}.exs"

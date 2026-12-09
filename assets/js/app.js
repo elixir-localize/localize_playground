@@ -1,6 +1,7 @@
 import "phoenix_html"
 import {Socket} from "phoenix"
 import {LiveSocket} from "phoenix_live_view"
+import NumberInputHooks from "localize_number_inputs"
 
 const Hooks = {}
 
@@ -241,7 +242,17 @@ const csrfToken = document
 // the module failing to load — the rest of the app still starts.
 //
 // Guide: https://hexdocs.pm/mf2_wasm_editor/wiring.html#3-merge-the-hook-into-your-livesocket
-const AllHooks = Object.assign({}, Hooks, window.Mf2WasmEditor?.Hooks || {})
+// localize_number_inputs: the NumberInput hook drives <.number_input> and
+// <.percent_input> on the Inputs tab. AutoNumeric comes from the CDN script
+// in the root layout; without it the hook falls back to a plain input.
+NumberInputHooks.configure({AutoNumeric: window.AutoNumeric})
+
+const AllHooks = Object.assign(
+  {},
+  Hooks,
+  {NumberInput: NumberInputHooks.NumberInput},
+  window.Mf2WasmEditor?.Hooks || {}
+)
 
 const liveSocket = new LiveSocket("/live", Socket, {
   hooks: AllHooks,

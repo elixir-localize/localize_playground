@@ -1612,3 +1612,21 @@ input[type="text"],
   .lp-meta-table { grid-template-columns: 1fr; gap: 2px 0; }
   .lp-meta-table dd { margin-bottom: 8px; }
 }
+
+/* ── Inputs tab (localize_number_inputs) ─────────────────────────── */
+
+/* The locale quick-picks: a Cluster of buttons. */
+.lp-input-locales { display: flex; flex-wrap: wrap; gap: var(--lp-space-sm); }
+.lp-input-locales .lp-mf2-example-btn { display: inline-flex; gap: var(--lp-space-sm); align-items: baseline; }
+.lp-input-locales .lp-mf2-example-btn.active { border-color: var(--lp-accent); background: var(--lp-border); }
+
+/* The field and its percent sign sit on one line; the field suggests a
+   width rather than prescribing one. */
+.lp-number-input { display: flex; align-items: center; gap: var(--lp-space-xs); max-inline-size: 20rem; }
+.lp-number-input .number-input-field { flex: 1 1 auto; }
+.lp-number-input .percent-input-sign { color: var(--lp-text-dim); white-space: pre; }
+
+.lp-input-call { display: block; color: var(--lp-text-dim); overflow-wrap: anywhere; }
+.lp-input-parsed { display: block; margin-block-start: var(--lp-space-xs); overflow-wrap: anywhere; }
+.lp-input-failed { color: var(--lp-fail); }
+.lp-input-errors { margin: 0; padding-inline-start: var(--lp-space-lg); }

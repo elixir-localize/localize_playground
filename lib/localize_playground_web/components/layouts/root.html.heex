@@ -45,6 +45,12 @@
 
           Guide: https://hexdocs.pm/mf2_wasm_editor/wiring.html#2-emit-the-script-tags-in-the-root-layout --%>
     {raw(Mf2WasmEditor.script_tags())}
+    <%!-- AutoNumeric formats the localize_number_inputs fields as the user
+          types (Inputs tab). It is a peer dependency of that library; loaded
+          from a CDN because the playground has no npm toolchain. A classic
+          deferred script runs before app.js, which hands it to the hooks. --%>
+    <script defer src="https://cdn.jsdelivr.net/npm/autonumeric@4.10.10/dist/autoNumeric.min.js">
+    </script>
     <script defer phx-track-static type="text/javascript" src="/assets/app.js">
     </script>
   </head>

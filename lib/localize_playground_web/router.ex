@@ -28,6 +28,7 @@ defmodule LocalizePlaygroundWeb.Router do
     live("/", LocalesLive, :locales)
     live("/locales", LocalesLive, :locales)
     live("/numbers", PageLive, :numbers)
+    live("/inputs", InputsLive, :inputs)
     live("/dates", DatesLive, :dates)
     live("/intervals", IntervalsLive, :intervals)
     live("/durations", DurationsLive, :durations)
