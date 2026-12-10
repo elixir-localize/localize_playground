@@ -73,7 +73,7 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [x] **Formatter options form on the Money page** — ported from `MoneyInputPlayground.Visualizer.FormatterOptionsForm`, reading the same `fo_` parameters. Landed 2026-12-10: `FormatterOptionsView` reads the parameters (no atoms made, refused values passed on as typed), and the page shows `validate/1`, `encode/1` and the `formatter_options={...}` attribute; the hook applies a changed option on the next patch.
 
-* [x] **Plain-form page** — `/inputs/form`, controller-rendered, one input of each family. Landed 2026-12-10: `InputsFormController` and `InputsFormHTML` render the four components with `js={false}` in a posted form and show what each parser makes of the submission. Without its hook the unit picker cannot change the unit, a `localize_number_inputs` gap, so the unit field submits its default unit.
+* [x] **Plain-form page** — `/inputs/form`, controller-rendered, one input of each family. Landed 2026-12-10: `InputsFormController` and `InputsFormHTML` render the four components with `js={false}` in a posted form and show what each parser makes of the submission. With `js={false}` the unit picker is a native select from `localize_number_inputs` 0.5.1, which the playground requires.
 
 * [x] **Redirects for the old paths** — every row of the URL map, with a test each. Landed 2026-12-10: all of `localize_inputs_playground`'s number, date, unit and money paths, and `money_input_playground`'s `/input`, `/parse`, `/format` and `/locale`, `/parse` and `/format` following its `mode` parameter; its `/` stays the Locales page. Each is tested with and without a query string.
 

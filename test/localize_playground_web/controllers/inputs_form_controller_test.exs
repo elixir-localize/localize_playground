@@ -50,12 +50,25 @@ defmodule LocalizePlaygroundWeb.InputsFormControllerTest do
       assert html =~ ~s(aria-current="page" href="/inputs/form?locale=de")
     end
 
-    test "renders the number, date and money fields without their hooks" do
+    test "renders every field without its hook" do
       html = html_response(get(build_conn(), "/inputs/form", %{"ui_locale" => "en"}), 200)
 
       refute html =~ ~s(phx-hook="NumberInput")
       refute html =~ ~s(phx-hook="DatePicker")
       refute html =~ ~s(phx-hook="MoneyInput")
+      refute html =~ ~s(phx-hook="UnitPicker")
+    end
+
+    test "offers the units in a native select, labelled in the field's locale" do
+      html =
+        html_response(
+          get(build_conn(), "/inputs/form", %{"locale" => "de", "ui_locale" => "en"}),
+          200
+        )
+
+      assert html =~ ~r{<select[^>]*name="unit\[unit\]"}
+      assert html =~ ~s(<option value="kilometer")
+      assert html =~ ~s(label="Bevorzugt")
     end
   end
 
@@ -75,6 +88,13 @@ defmodule LocalizePlaygroundWeb.InputsFormControllerTest do
       assert result(html, "money") =~ ~s|{:ok, Money.new(:EUR, &quot;12.50&quot;)}|
       assert result(html, "unit") =~ ~s|name: &quot;meter&quot;|
       assert result(html, "unit") =~ ~s|value: Decimal.new(&quot;1.8&quot;)|
+    end
+
+    test "submits the unit chosen in the select" do
+      html = post_form(%{"locale" => "de", "unit" => %{"amount" => "2,5", "unit" => "kilometer"}})
+
+      assert result(html, "unit") =~ ~s|name: &quot;kilometer&quot;|
+      assert html =~ ~r{<option value="kilometer"[^>]*selected}
     end
 
     test "keeps what was typed in the fields" do

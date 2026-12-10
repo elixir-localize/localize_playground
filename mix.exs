@@ -28,7 +28,7 @@ defmodule LocalizePlayground.MixProject do
     [
       {:localize, "~> 1.14"},
       # The percent input and the unit picker arrive in 0.4.
-      {:localize_number_inputs, "~> 0.5"},
+      {:localize_number_inputs, "~> 0.5 and >= 0.5.1"},
       {:localize_datetime_inputs, "~> 0.4 and >= 0.4.1"},
       # `:formatter_options` arrives in 0.4.
       {:ex_money_input, "~> 0.4"},
