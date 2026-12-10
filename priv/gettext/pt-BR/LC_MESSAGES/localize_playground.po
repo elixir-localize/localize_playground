@@ -287,6 +287,7 @@ msgstr "Data e hora (ISO 8601)"
 msgid "Date (YYYY-MM-DD)"
 msgstr "Data (AAAA-MM-DD)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
@@ -307,8 +308,8 @@ msgstr "Erro:"
 msgid "Family"
 msgstr "Família"
 
-#: lib/localize_playground_web/components/inputs_components.ex:133
-#: lib/localize_playground_web/components/inputs_components.ex:151
+#: lib/localize_playground_web/components/inputs_components.ex:136
+#: lib/localize_playground_web/components/inputs_components.ex:154
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -382,8 +383,9 @@ msgstr "Código ISO 4217"
 msgid "Input mode"
 msgstr "Modo de entrada"
 
-#: lib/localize_playground_web/components/inputs_components.ex:134
-#: lib/localize_playground_web/components/inputs_components.ex:152
+#: lib/localize_playground_web/components/inputs_components.ex:137
+#: lib/localize_playground_web/components/inputs_components.ex:155
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
@@ -448,7 +450,8 @@ msgstr "Mover para cima"
 msgid "Not a valid locale yet:"
 msgstr "Ainda não é uma localidade válida:"
 
-#: lib/localize_playground_web/components/inputs_components.ex:122
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:65
 #: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -725,7 +728,8 @@ msgstr "Formato de moeda"
 msgid "Custom script-reordering list."
 msgstr "Lista personalizada de reordenação de escritas."
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:69
 #: lib/localize_playground_web/live/dates_live.ex:19
 #: lib/localize_playground_web/live/inputs/date_live.ex:333
 #: lib/localize_playground_web/live/inputs/date_live.ex:375
@@ -974,7 +978,7 @@ msgstr "Sinal de mais"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "Colocar maiúsculas ou minúsculas primeiro — upper / lower / false."
 
-#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/components/inputs_components.ex:144
 #: lib/localize_playground_web/live/inputs/date_live.ex:347
 #: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
@@ -1548,7 +1552,7 @@ msgstr "Imperial britânico"
 msgid "US customary"
 msgstr "Consuetudinário (EUA)"
 
-#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/components/inputs_components.ex:127
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2594,6 +2598,7 @@ msgstr "Enviado"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "O campo contém o número, 45 para 45%, e o analisador retorna a fração, 0.45. O sinal é posicionado conforme o padrão de porcentagem da localidade. Colar 45% coloca 45 no campo."
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
@@ -2625,6 +2630,7 @@ msgstr "nada para analisar até o campo enviar texto ({$function})"
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "ainda nada: o campo foi gerado a partir de {$value}"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:84
 #: lib/localize_playground_web/live/inputs/unit_live.ex:257
 #, elixir-autogen, icu-format
 msgid "Amount and unit"
@@ -2635,7 +2641,7 @@ msgstr "Quantidade e unidade"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "Controla o campo, o seletor de unidades, o analisador e os dados de unidades."
 
-#: lib/localize_playground_web/components/inputs_components.ex:45
+#: lib/localize_playground_web/components/inputs_components.ex:47
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "Tipos de entrada"
@@ -2676,6 +2682,7 @@ msgstr "nenhuma unidade é construída até que a quantidade seja lida como núm
 msgid "(empty)"
 msgstr "(vazio)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:73
 #: lib/localize_playground_web/live/inputs/money_live.ex:369
 #: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
@@ -2718,9 +2725,9 @@ msgstr "Agrupamento"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "Na forma canônica: um ponto como separador decimal e sem agrupamento, como 1234567.89."
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
-#: lib/localize_playground_web/components/inputs_components.ex:140
-#: lib/localize_playground_web/components/inputs_components.ex:149
+#: lib/localize_playground_web/components/inputs_components.ex:134
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:152
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "Entrada"
@@ -2735,13 +2742,13 @@ msgstr "Dados numéricos da localidade"
 msgid "Minus"
 msgstr "Sinal de menos"
 
-#: lib/localize_playground_web/components/inputs_components.ex:55
+#: lib/localize_playground_web/components/inputs_components.ex:57
 #, elixir-autogen, icu-format
 msgid "Pages"
 msgstr "Páginas"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
-#: lib/localize_playground_web/components/inputs_components.ex:150
+#: lib/localize_playground_web/components/inputs_components.ex:135
+#: lib/localize_playground_web/components/inputs_components.ex:153
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "Análise"
@@ -2837,7 +2844,7 @@ msgstr "Incorporar o seletor de moeda no campo"
 msgid "ISO carrier"
 msgstr "Valor ISO associado"
 
-#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/components/inputs_components.ex:126
 #, elixir-autogen, icu-format
 msgid "Money"
 msgstr "Dinheiro"
@@ -2862,7 +2869,7 @@ msgstr "Um único pop-up para todo o intervalo: o primeiro clique define o iníc
 msgid "Preferred currencies"
 msgstr "Moedas preferidas"
 
-#: lib/localize_playground_web/components/inputs_components.ex:142
+#: lib/localize_playground_web/components/inputs_components.ex:145
 #, elixir-autogen, icu-format
 msgid "Range picker"
 msgstr "Seletor de intervalo"
@@ -2882,7 +2889,7 @@ msgstr "Dados da localidade resolvidos"
 msgid "Server-rendered date grid"
 msgstr "Grade de datas gerada no servidor"
 
-#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:146
 #, elixir-autogen, icu-format
 msgid "Server-rendered grid"
 msgstr "Grade do servidor"
@@ -2978,3 +2985,39 @@ msgstr "Fornecido"
 #, elixir-autogen, icu-format
 msgid "One punctuation mark or symbol; none turns it off."
 msgstr "Um sinal de pontuação ou símbolo; none o desativa."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:128
+#, elixir-autogen, icu-format
+msgid "Nothing was submitted."
+msgstr "Nada foi enviado."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:47
+#, elixir-autogen, icu-format
+msgid "One input of each family in an ordinary HTML form posted to the server, with no LiveView and no hooks. Without its hook each field is a plain text field: type in the locale's format, submit, and the server parses what you typed with the same locale."
+msgstr "Um campo de cada família em um formulário HTML comum enviado ao servidor, sem LiveView e sem hooks. Sem o seu hook cada campo é um campo de texto simples: digite no formato da localidade, envie, e o servidor analisa o que você digitou com a mesma localidade."
+
+#: lib/localize_playground_web/components/inputs_components.ex:128
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:45
+#, elixir-autogen, icu-format
+msgid "Plain form"
+msgstr "Formulário simples"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:97
+#, elixir-autogen, icu-format
+msgid "Submit"
+msgstr "Enviar"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
+#, elixir-autogen, icu-format
+msgid "Submit the form to render the fields in another locale."
+msgstr "Envie o formulário para mostrar os campos em outra localidade."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:101
+#, elixir-autogen, icu-format
+msgid "Submit the form to see what the server parses."
+msgstr "Envie o formulário para ver o que o servidor analisa."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:100
+#, elixir-autogen, icu-format
+msgid "What the server parses"
+msgstr "O que o servidor analisa"

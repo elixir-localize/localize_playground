@@ -16,7 +16,7 @@
 
 ## In progress
 
-* [ ] **Fold the two input playgrounds into this app** — `localize_inputs_playground` and `money_input_playground` become this app's Inputs section, and the two apps are retired. The section, its Number and Unit pages, the number parse, format and locale tables, the redirects for the old number and unit paths, the adversarial and atom-safety tests for those pages, hex dependencies, the date and money dependencies and hooks, the Date and Money pages with their redirects, the money parse, format and locale tables, and the formatter options form have landed. Plan and tasks in [plans/playground-consolidation.md](plans/playground-consolidation.md).
+* [ ] **Fold the two input playgrounds into this app** — `localize_inputs_playground` and `money_input_playground` become this app's Inputs section, and the two apps are retired. The section, its Number and Unit pages, the number parse, format and locale tables, the redirects for the old number and unit paths, the adversarial and atom-safety tests for those pages, hex dependencies, the date and money dependencies and hooks, the Date and Money pages with their redirects, the money parse, format and locale tables, the formatter options form, and the plain-form page have landed. Plan and tasks in [plans/playground-consolidation.md](plans/playground-consolidation.md).
 
 ## Blocked
 

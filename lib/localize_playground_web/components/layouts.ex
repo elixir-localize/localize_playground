@@ -4,7 +4,8 @@ defmodule LocalizePlaygroundWeb.Layouts do
   embed_templates("layouts/*")
 
   # The live actions of the pages in the Inputs section, which all
-  # light the one Inputs tab.
+  # light the one Inputs tab. The plain-form page is controller
+  # rendered and assigns `:inputs_form` itself.
   @inputs_actions [
     :inputs_number,
     :inputs_number_parse,
@@ -18,7 +19,8 @@ defmodule LocalizePlaygroundWeb.Layouts do
     :inputs_money_parse,
     :inputs_money_format,
     :inputs_money_locale,
-    :inputs_unit
+    :inputs_unit,
+    :inputs_form
   ]
 
   def tab_href(nil, path), do: path

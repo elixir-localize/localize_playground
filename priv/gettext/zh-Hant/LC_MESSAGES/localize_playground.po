@@ -287,6 +287,7 @@ msgstr "日期和時間 (ISO 8601)"
 msgid "Date (YYYY-MM-DD)"
 msgstr "日期 (YYYY-MM-DD)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
@@ -307,8 +308,8 @@ msgstr "錯誤："
 msgid "Family"
 msgstr "系列"
 
-#: lib/localize_playground_web/components/inputs_components.ex:133
-#: lib/localize_playground_web/components/inputs_components.ex:151
+#: lib/localize_playground_web/components/inputs_components.ex:136
+#: lib/localize_playground_web/components/inputs_components.ex:154
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -382,8 +383,9 @@ msgstr "ISO 4217 代碼"
 msgid "Input mode"
 msgstr "輸入模式"
 
-#: lib/localize_playground_web/components/inputs_components.ex:134
-#: lib/localize_playground_web/components/inputs_components.ex:152
+#: lib/localize_playground_web/components/inputs_components.ex:137
+#: lib/localize_playground_web/components/inputs_components.ex:155
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
@@ -448,7 +450,8 @@ msgstr "上移"
 msgid "Not a valid locale yet:"
 msgstr "尚非有效的地區設定："
 
-#: lib/localize_playground_web/components/inputs_components.ex:122
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:65
 #: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -725,7 +728,8 @@ msgstr "貨幣格式"
 msgid "Custom script-reordering list."
 msgstr "自訂文字重新排序清單。"
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:69
 #: lib/localize_playground_web/live/dates_live.ex:19
 #: lib/localize_playground_web/live/inputs/date_live.ex:333
 #: lib/localize_playground_web/live/inputs/date_live.ex:375
@@ -974,7 +978,7 @@ msgstr "加號"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "將大寫或小寫排在前面 —— upper / lower / false。"
 
-#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/components/inputs_components.ex:144
 #: lib/localize_playground_web/live/inputs/date_live.ex:347
 #: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
@@ -1548,7 +1552,7 @@ msgstr "英制"
 msgid "US customary"
 msgstr "美制"
 
-#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/components/inputs_components.ex:127
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2594,6 +2598,7 @@ msgstr "提交值"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "欄位中儲存數值（45% 對應 45），剖析器傳回分數 0.45。符號依地區設定的百分比模式放置。貼上 45% 會在欄位中填入 45。"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
@@ -2625,6 +2630,7 @@ msgstr "在欄位提交文字之前沒有可剖析的內容（{$function}）"
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "尚無：欄位由 {$value} 呈現"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:84
 #: lib/localize_playground_web/live/inputs/unit_live.ex:257
 #, elixir-autogen, icu-format
 msgid "Amount and unit"
@@ -2635,7 +2641,7 @@ msgstr "數量和單位"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "控制欄位、單位選擇器、剖析器和單位資料。"
 
-#: lib/localize_playground_web/components/inputs_components.ex:45
+#: lib/localize_playground_web/components/inputs_components.ex:47
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "輸入類型"
@@ -2676,6 +2682,7 @@ msgstr "在數量剖析為數字並選擇單位之前,不會建立單位"
 msgid "(empty)"
 msgstr "(空)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:73
 #: lib/localize_playground_web/live/inputs/money_live.ex:369
 #: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
@@ -2718,9 +2725,9 @@ msgstr "分組符號"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "採用標準形式:以句點作小數分隔符號,不分組,例如 1234567.89。"
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
-#: lib/localize_playground_web/components/inputs_components.ex:140
-#: lib/localize_playground_web/components/inputs_components.ex:149
+#: lib/localize_playground_web/components/inputs_components.ex:134
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:152
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "輸入"
@@ -2735,13 +2742,13 @@ msgstr "地區設定的數字資料"
 msgid "Minus"
 msgstr "負號"
 
-#: lib/localize_playground_web/components/inputs_components.ex:55
+#: lib/localize_playground_web/components/inputs_components.ex:57
 #, elixir-autogen, icu-format
 msgid "Pages"
 msgstr "頁面"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
-#: lib/localize_playground_web/components/inputs_components.ex:150
+#: lib/localize_playground_web/components/inputs_components.ex:135
+#: lib/localize_playground_web/components/inputs_components.ex:153
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "剖析"
@@ -2837,7 +2844,7 @@ msgstr "在欄位中嵌入貨幣選擇器"
 msgid "ISO carrier"
 msgstr "ISO 附帶值"
 
-#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/components/inputs_components.ex:126
 #, elixir-autogen, icu-format
 msgid "Money"
 msgstr "貨幣金額"
@@ -2862,7 +2869,7 @@ msgstr "整個範圍只用一個彈出視窗：第一次點擊設定開始，第
 msgid "Preferred currencies"
 msgstr "偏好貨幣"
 
-#: lib/localize_playground_web/components/inputs_components.ex:142
+#: lib/localize_playground_web/components/inputs_components.ex:145
 #, elixir-autogen, icu-format
 msgid "Range picker"
 msgstr "範圍選擇器"
@@ -2882,7 +2889,7 @@ msgstr "解析後的地區設定資料"
 msgid "Server-rendered date grid"
 msgstr "伺服器繪製的日期網格"
 
-#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:146
 #, elixir-autogen, icu-format
 msgid "Server-rendered grid"
 msgstr "伺服器網格"
@@ -2978,3 +2985,39 @@ msgstr "給定值"
 #, elixir-autogen, icu-format
 msgid "One punctuation mark or symbol; none turns it off."
 msgstr "一個標點符號或符號；none 表示關閉。"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:128
+#, elixir-autogen, icu-format
+msgid "Nothing was submitted."
+msgstr "未送出任何內容。"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:47
+#, elixir-autogen, icu-format
+msgid "One input of each family in an ordinary HTML form posted to the server, with no LiveView and no hooks. Without its hook each field is a plain text field: type in the locale's format, submit, and the server parses what you typed with the same locale."
+msgstr "每個系列各一個輸入欄位，放在送到伺服器的一般 HTML 表單中，不使用 LiveView，也沒有掛鉤。沒有掛鉤時，每個欄位都是一般文字欄位：依地區設定的格式輸入並送出，伺服器會以同一地區設定剖析你輸入的內容。"
+
+#: lib/localize_playground_web/components/inputs_components.ex:128
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:45
+#, elixir-autogen, icu-format
+msgid "Plain form"
+msgstr "一般表單"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:97
+#, elixir-autogen, icu-format
+msgid "Submit"
+msgstr "送出"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
+#, elixir-autogen, icu-format
+msgid "Submit the form to render the fields in another locale."
+msgstr "送出表單即可以另一個地區設定顯示這些欄位。"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:101
+#, elixir-autogen, icu-format
+msgid "Submit the form to see what the server parses."
+msgstr "送出表單即可查看伺服器剖析的結果。"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:100
+#, elixir-autogen, icu-format
+msgid "What the server parses"
+msgstr "伺服器剖析的結果"

@@ -287,6 +287,7 @@ msgstr "תאריך ושעה (ISO 8601)"
 msgid "Date (YYYY-MM-DD)"
 msgstr "תאריך (YYYY-MM-DD)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
@@ -307,8 +308,8 @@ msgstr "שגיאה:"
 msgid "Family"
 msgstr "משפחה"
 
-#: lib/localize_playground_web/components/inputs_components.ex:133
-#: lib/localize_playground_web/components/inputs_components.ex:151
+#: lib/localize_playground_web/components/inputs_components.ex:136
+#: lib/localize_playground_web/components/inputs_components.ex:154
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -382,8 +383,9 @@ msgstr "קוד ISO 4217"
 msgid "Input mode"
 msgstr "מצב קלט"
 
-#: lib/localize_playground_web/components/inputs_components.ex:134
-#: lib/localize_playground_web/components/inputs_components.ex:152
+#: lib/localize_playground_web/components/inputs_components.ex:137
+#: lib/localize_playground_web/components/inputs_components.ex:155
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
@@ -448,7 +450,8 @@ msgstr "הזז למעלה"
 msgid "Not a valid locale yet:"
 msgstr "עדיין לא הגדרה אזורית תקפה:"
 
-#: lib/localize_playground_web/components/inputs_components.ex:122
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:65
 #: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -725,7 +728,8 @@ msgstr "פורמט מטבע"
 msgid "Custom script-reordering list."
 msgstr "רשימה מותאמת אישית לסידור מחדש של כתבים."
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:69
 #: lib/localize_playground_web/live/dates_live.ex:19
 #: lib/localize_playground_web/live/inputs/date_live.ex:333
 #: lib/localize_playground_web/live/inputs/date_live.ex:375
@@ -974,7 +978,7 @@ msgstr "סימן חיבור"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "להעדיף אותיות רישיות או קטנות — upper / lower / false."
 
-#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/components/inputs_components.ex:144
 #: lib/localize_playground_web/live/inputs/date_live.ex:347
 #: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
@@ -1548,7 +1552,7 @@ msgstr "אימפריאלי בריטי"
 msgid "US customary"
 msgstr "מקובל בארה\"ב"
 
-#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/components/inputs_components.ex:127
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2594,6 +2598,7 @@ msgstr "נשלח"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "השדה מכיל את המספר, 45 עבור 45%, והמנתח מחזיר את השבר, 0.45. הסימן ממוקם לפי תבנית האחוזים של ההגדרה האזורית. הדבקת 45% מכניסה 45 לשדה."
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
@@ -2625,6 +2630,7 @@ msgstr "אין מה לפענח עד שהשדה ישלח טקסט ({$function})"
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "עדיין כלום: השדה הוצג מתוך {$value}"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:84
 #: lib/localize_playground_web/live/inputs/unit_live.ex:257
 #, elixir-autogen, icu-format
 msgid "Amount and unit"
@@ -2635,7 +2641,7 @@ msgstr "כמות ויחידה"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "שולט בשדה, בבורר היחידות, במנתח ובנתוני היחידות."
 
-#: lib/localize_playground_web/components/inputs_components.ex:45
+#: lib/localize_playground_web/components/inputs_components.ex:47
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "סוגי שדות"
@@ -2676,6 +2682,7 @@ msgstr "לא נבנית יחידה עד שהכמות מנותחת למספר ו�
 msgid "(empty)"
 msgstr "(ריק)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:73
 #: lib/localize_playground_web/live/inputs/money_live.ex:369
 #: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
@@ -2718,9 +2725,9 @@ msgstr "קיבוץ"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "בצורה קנונית: נקודה כמפריד עשרוני וללא קיבוץ, כמו 1234567.89."
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
-#: lib/localize_playground_web/components/inputs_components.ex:140
-#: lib/localize_playground_web/components/inputs_components.ex:149
+#: lib/localize_playground_web/components/inputs_components.ex:134
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:152
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "קלט"
@@ -2735,13 +2742,13 @@ msgstr "נתוני המספרים של ההגדרה האזורית"
 msgid "Minus"
 msgstr "סימן מינוס"
 
-#: lib/localize_playground_web/components/inputs_components.ex:55
+#: lib/localize_playground_web/components/inputs_components.ex:57
 #, elixir-autogen, icu-format
 msgid "Pages"
 msgstr "דפים"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
-#: lib/localize_playground_web/components/inputs_components.ex:150
+#: lib/localize_playground_web/components/inputs_components.ex:135
+#: lib/localize_playground_web/components/inputs_components.ex:153
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "פענוח"
@@ -2837,7 +2844,7 @@ msgstr "הטמעת בוחר המטבע בשדה"
 msgid "ISO carrier"
 msgstr "ערך ISO נלווה"
 
-#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/components/inputs_components.ex:126
 #, elixir-autogen, icu-format
 msgid "Money"
 msgstr "כסף"
@@ -2862,7 +2869,7 @@ msgstr "חלון קופץ אחד לכל הטווח: הלחיצה הראשונה 
 msgid "Preferred currencies"
 msgstr "מטבעות מועדפים"
 
-#: lib/localize_playground_web/components/inputs_components.ex:142
+#: lib/localize_playground_web/components/inputs_components.ex:145
 #, elixir-autogen, icu-format
 msgid "Range picker"
 msgstr "בוחר טווח"
@@ -2882,7 +2889,7 @@ msgstr "נתוני ההגדרה האזורית שנקבעו"
 msgid "Server-rendered date grid"
 msgstr "רשת תאריכים שמצוירת בשרת"
 
-#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:146
 #, elixir-autogen, icu-format
 msgid "Server-rendered grid"
 msgstr "רשת מהשרת"
@@ -2978,3 +2985,39 @@ msgstr "שניתן"
 #, elixir-autogen, icu-format
 msgid "One punctuation mark or symbol; none turns it off."
 msgstr "סימן פיסוק או סמל אחד; none מכבה אותו."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:128
+#, elixir-autogen, icu-format
+msgid "Nothing was submitted."
+msgstr "לא נשלח דבר."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:47
+#, elixir-autogen, icu-format
+msgid "One input of each family in an ordinary HTML form posted to the server, with no LiveView and no hooks. Without its hook each field is a plain text field: type in the locale's format, submit, and the server parses what you typed with the same locale."
+msgstr "שדה אחד מכל משפחה בטופס HTML רגיל שנשלח לשרת, בלי LiveView ובלי hooks. בלי ה-hook שלו כל שדה הוא שדה טקסט פשוט: הקלידו בתבנית של ההגדרה האזורית, שלחו, והשרת מנתח את מה שהקלדתם באותה הגדרה אזורית."
+
+#: lib/localize_playground_web/components/inputs_components.ex:128
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:45
+#, elixir-autogen, icu-format
+msgid "Plain form"
+msgstr "טופס פשוט"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:97
+#, elixir-autogen, icu-format
+msgid "Submit"
+msgstr "שליחה"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
+#, elixir-autogen, icu-format
+msgid "Submit the form to render the fields in another locale."
+msgstr "שלחו את הטופס כדי להציג את השדות בהגדרה אזורית אחרת."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:101
+#, elixir-autogen, icu-format
+msgid "Submit the form to see what the server parses."
+msgstr "שלחו את הטופס כדי לראות מה השרת מנתח."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:100
+#, elixir-autogen, icu-format
+msgid "What the server parses"
+msgstr "מה השרת מנתח"

@@ -43,6 +43,8 @@ defmodule LocalizePlaygroundWeb.Router do
     live("/inputs/money/format", Inputs.TablesLive, :inputs_money_format)
     live("/inputs/money/locale", Inputs.TablesLive, :inputs_money_locale)
     live("/inputs/unit", Inputs.UnitLive, :inputs_unit)
+    get("/inputs/form", InputsFormController, :show)
+    post("/inputs/form", InputsFormController, :create)
 
     # The pages of the retired localize_inputs_playground, so its links
     # keep working once inputs.elixir-localize.com points here. The

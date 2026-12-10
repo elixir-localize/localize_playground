@@ -12,17 +12,41 @@ defmodule LocalizePlaygroundWeb.UiLocaleHook do
   alias LocalizePlaygroundWeb.UiLocale
 
   def on_mount(:default, _params, session, socket) do
-    ui_locale = resolve(session)
-    Localize.put_locale(ui_locale)
-    Gettext.put_locale(LocalizePlaygroundWeb.Gettext, ui_locale)
+    assigns = ui_assigns(session)
+    Localize.put_locale(assigns.ui_locale)
+    Gettext.put_locale(LocalizePlaygroundWeb.Gettext, assigns.ui_locale)
 
     {:cont,
-     socket
-     |> assign(:ui_locale, ui_locale)
-     |> assign(:ui_locale_label, UiLocale.native_display_name(ui_locale))
-     |> assign(:ui_locale_flag, flag_for(ui_locale))
-     |> assign(:ui_locale_options, UiLocale.picker_options())
-     |> assign(:current_path, "/")}
+     Enum.reduce(assigns, socket, fn {key, value}, socket -> assign(socket, key, value) end)}
+  end
+
+  @doc """
+  Returns the assigns the layouts read to render the UI locale picker.
+
+  LiveViews get them from `on_mount/4`; a controller-rendered page
+  assigns them itself.
+
+  ### Arguments
+
+  * `session` is the Plug session map, or `nil`.
+
+  ### Returns
+
+  * A map of `:ui_locale`, `:ui_locale_label`, `:ui_locale_flag`,
+    `:ui_locale_options` and `:current_path`.
+
+  """
+  @spec ui_assigns(map() | nil) :: %{atom() => term()}
+  def ui_assigns(session) do
+    ui_locale = resolve(session)
+
+    %{
+      ui_locale: ui_locale,
+      ui_locale_label: UiLocale.native_display_name(ui_locale),
+      ui_locale_flag: flag_for(ui_locale),
+      ui_locale_options: UiLocale.picker_options(),
+      current_path: "/"
+    }
   end
 
   defp resolve(session) do

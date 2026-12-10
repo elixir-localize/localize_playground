@@ -2,7 +2,8 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
   @moduledoc """
   Components shared by the pages of the Inputs section.
 
-  The section has one page per input family. `inputs_nav/1` renders
+  The section has one page per input family, and a plain-form page
+  with one input of each. `inputs_nav/1` renders
   the sub-navigation between them, below the app's tabs, and
   `parse_result/1` and `validation_result/1` show what the server
   makes of a submitted field.
@@ -25,10 +26,11 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
   ### Arguments
 
   * `assigns` holds `:current`, the family of the page being shown
-    (`:number`, `:date`, `:money` or `:unit`), `:page`, the page of that
-    family (`:input` by default; `:parse`, `:format` and `:locale`
-    for numbers and money, `:range`, `:range_picker` and `:live` for dates), and `:locale`, the locale each link carries as its
-    `locale` parameter.
+    (`:number`, `:date`, `:money` or `:unit`, or `:form` for the
+    plain-form page), `:page`, the page of that family (`:input` by
+    default; `:parse`, `:format` and `:locale` for numbers and money,
+    `:range`, `:range_picker` and `:live` for dates), and `:locale`,
+    the locale each link carries as its `locale` parameter.
 
   ### Returns
 
@@ -122,7 +124,8 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
       {:number, ~t"Number", "/inputs/number"},
       {:date, ~t"Date", "/inputs/date"},
       {:money, ~t"Money", "/inputs/money"},
-      {:unit, ~t"Unit", "/inputs/unit"}
+      {:unit, ~t"Unit", "/inputs/unit"},
+      {:form, ~t"Plain form", "/inputs/form"}
     ]
   end
 

@@ -18,7 +18,7 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
 
   @pages ~w(/inputs/number /inputs/unit /inputs/number/parse /inputs/number/format /inputs/number/locale
              /inputs/date /inputs/date/range /inputs/date/range-picker /inputs/date/live /inputs/money
-             /inputs/money/parse /inputs/money/format /inputs/money/locale)
+             /inputs/money/parse /inputs/money/format /inputs/money/locale /inputs/form)
 
   @redirects ~w(/inputs /number /number/input /number/parse /number/format /number/locale /unit /unit/input
                  /date /date/input /date/range /date/range-picker /date/live /money /money/input
@@ -126,6 +126,42 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
 
       for value <- @bad_text ++ @bad_formatter_values do
         assert_renders("/inputs/money", Enum.map(names, &{&1, value}))
+      end
+    end
+  end
+
+  describe "the plain form" do
+    test "parses hostile text in every field" do
+      for text <- @bad_text, locale <- ["en", "ar", "xx-XX"] do
+        params = %{
+          "ui_locale" => "en",
+          "locale" => locale,
+          "number" => text,
+          "date" => text,
+          "money" => %{"amount" => text, "currency" => text},
+          "unit" => %{"amount" => text, "unit" => text}
+        }
+
+        conn = post(build_conn(), "/inputs/form", params)
+
+        assert conn.status == 200, "#{inspect(text)} in #{locale} answered #{conn.status}"
+      end
+    end
+
+    test "parses fields of the wrong shape" do
+      for value <- [["1"], %{"a" => "1"}, "1", [%{}], %{"amount" => ["1"], "unit" => %{}}] do
+        params = %{
+          "ui_locale" => "en",
+          "locale" => value,
+          "number" => value,
+          "date" => value,
+          "money" => value,
+          "unit" => value
+        }
+
+        conn = post(build_conn(), "/inputs/form", params)
+
+        assert conn.status == 200, "#{inspect(value)} answered #{conn.status}"
       end
     end
   end

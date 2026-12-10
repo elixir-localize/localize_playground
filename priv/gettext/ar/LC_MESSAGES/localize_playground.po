@@ -287,6 +287,7 @@ msgstr "التاريخ والوقت (ISO 8601)"
 msgid "Date (YYYY-MM-DD)"
 msgstr "التاريخ (YYYY-MM-DD)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
@@ -307,8 +308,8 @@ msgstr "خطأ:"
 msgid "Family"
 msgstr "العائلة"
 
-#: lib/localize_playground_web/components/inputs_components.ex:133
-#: lib/localize_playground_web/components/inputs_components.ex:151
+#: lib/localize_playground_web/components/inputs_components.ex:136
+#: lib/localize_playground_web/components/inputs_components.ex:154
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -382,8 +383,9 @@ msgstr "رمز ISO 4217"
 msgid "Input mode"
 msgstr "وضع الإدخال"
 
-#: lib/localize_playground_web/components/inputs_components.ex:134
-#: lib/localize_playground_web/components/inputs_components.ex:152
+#: lib/localize_playground_web/components/inputs_components.ex:137
+#: lib/localize_playground_web/components/inputs_components.ex:155
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
@@ -448,7 +450,8 @@ msgstr "تحريك لأعلى"
 msgid "Not a valid locale yet:"
 msgstr "ليس إعداداً محلياً صالحاً بعد:"
 
-#: lib/localize_playground_web/components/inputs_components.ex:122
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:65
 #: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -725,7 +728,8 @@ msgstr "تنسيق العملة"
 msgid "Custom script-reordering list."
 msgstr "قائمة مخصّصة لإعادة ترتيب النصوص الكتابية."
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:69
 #: lib/localize_playground_web/live/dates_live.ex:19
 #: lib/localize_playground_web/live/inputs/date_live.ex:333
 #: lib/localize_playground_web/live/inputs/date_live.ex:375
@@ -974,7 +978,7 @@ msgstr "علامة زائد"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "وضع الأحرف الكبيرة أو الصغيرة أولًا — upper / lower / false."
 
-#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/components/inputs_components.ex:144
 #: lib/localize_playground_web/live/inputs/date_live.ex:347
 #: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
@@ -1548,7 +1552,7 @@ msgstr "إمبراطوري بريطاني"
 msgid "US customary"
 msgstr "النظام الأمريكي"
 
-#: lib/localize_playground_web/components/inputs_components.ex:125
+#: lib/localize_playground_web/components/inputs_components.ex:127
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2594,6 +2598,7 @@ msgstr "القيمة المرسلة"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "يحتوي الحقل على العدد، 45 لـ 45%، ويُرجع المحلل الكسر، 0.45. توضع العلامة وفق نمط النسبة المئوية للإعداد المحلي. لصق 45% يضع 45 في الحقل."
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:62
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
@@ -2625,6 +2630,7 @@ msgstr "لا شيء للتحليل حتى يرسل الحقل نصًا ({$functi
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "لا شيء بعد: عُرض الحقل من {$value}"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:84
 #: lib/localize_playground_web/live/inputs/unit_live.ex:257
 #, elixir-autogen, icu-format
 msgid "Amount and unit"
@@ -2635,7 +2641,7 @@ msgstr "الكمية والوحدة"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "يتحكم في الحقل ومنتقي الوحدات والمحلل وبيانات الوحدات."
 
-#: lib/localize_playground_web/components/inputs_components.ex:45
+#: lib/localize_playground_web/components/inputs_components.ex:47
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "فئات الحقول"
@@ -2676,6 +2682,7 @@ msgstr "لا تُنشأ وحدة حتى تُحلَّل الكمية إلى رق�
 msgid "(empty)"
 msgstr "(فارغ)"
 
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:73
 #: lib/localize_playground_web/live/inputs/money_live.ex:369
 #: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
@@ -2718,9 +2725,9 @@ msgstr "فاصل المجموعات"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "بالصيغة القياسية: نقطة فاصلًا عشريًا ودون تجميع، مثل 1234567.89."
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
-#: lib/localize_playground_web/components/inputs_components.ex:140
-#: lib/localize_playground_web/components/inputs_components.ex:149
+#: lib/localize_playground_web/components/inputs_components.ex:134
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:152
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "الحقل"
@@ -2735,13 +2742,13 @@ msgstr "بيانات الأرقام للإعداد المحلي"
 msgid "Minus"
 msgstr "علامة السالب"
 
-#: lib/localize_playground_web/components/inputs_components.ex:55
+#: lib/localize_playground_web/components/inputs_components.ex:57
 #, elixir-autogen, icu-format
 msgid "Pages"
 msgstr "الصفحات"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
-#: lib/localize_playground_web/components/inputs_components.ex:150
+#: lib/localize_playground_web/components/inputs_components.ex:135
+#: lib/localize_playground_web/components/inputs_components.ex:153
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "التحليل"
@@ -2837,7 +2844,7 @@ msgstr "تضمين منتقي العملة في الحقل"
 msgid "ISO carrier"
 msgstr "قيمة ISO المرافقة"
 
-#: lib/localize_playground_web/components/inputs_components.ex:124
+#: lib/localize_playground_web/components/inputs_components.ex:126
 #, elixir-autogen, icu-format
 msgid "Money"
 msgstr "المال"
@@ -2862,7 +2869,7 @@ msgstr "نافذة منبثقة واحدة للنطاق كله: النقرة ا�
 msgid "Preferred currencies"
 msgstr "العملات المفضلة"
 
-#: lib/localize_playground_web/components/inputs_components.ex:142
+#: lib/localize_playground_web/components/inputs_components.ex:145
 #, elixir-autogen, icu-format
 msgid "Range picker"
 msgstr "منتقي النطاق"
@@ -2882,7 +2889,7 @@ msgstr "بيانات الإعداد المحلي المحلولة"
 msgid "Server-rendered date grid"
 msgstr "شبكة تاريخ مرسومة على الخادم"
 
-#: lib/localize_playground_web/components/inputs_components.ex:143
+#: lib/localize_playground_web/components/inputs_components.ex:146
 #, elixir-autogen, icu-format
 msgid "Server-rendered grid"
 msgstr "شبكة مرسومة على الخادم"
@@ -2978,3 +2985,39 @@ msgstr "المُعطى"
 #, elixir-autogen, icu-format
 msgid "One punctuation mark or symbol; none turns it off."
 msgstr "علامة ترقيم أو رمز واحد؛ none يوقفه."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:128
+#, elixir-autogen, icu-format
+msgid "Nothing was submitted."
+msgstr "لم يُرسَل شيء."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:47
+#, elixir-autogen, icu-format
+msgid "One input of each family in an ordinary HTML form posted to the server, with no LiveView and no hooks. Without its hook each field is a plain text field: type in the locale's format, submit, and the server parses what you typed with the same locale."
+msgstr "حقل إدخال واحد من كل عائلة في نموذج HTML عادي يُرسَل إلى الخادم، دون LiveView ودون خطافات. من دون الخطاف يكون كل حقل حقلًا نصيًا عاديًا: اكتب بتنسيق الإعداد المحلي، وأرسل، فيحلل الخادم ما كتبته بالإعداد المحلي نفسه."
+
+#: lib/localize_playground_web/components/inputs_components.ex:128
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:45
+#, elixir-autogen, icu-format
+msgid "Plain form"
+msgstr "نموذج عادي"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:97
+#, elixir-autogen, icu-format
+msgid "Submit"
+msgstr "إرسال"
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:53
+#, elixir-autogen, icu-format
+msgid "Submit the form to render the fields in another locale."
+msgstr "أرسل النموذج لعرض الحقول بإعداد محلي آخر."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:101
+#, elixir-autogen, icu-format
+msgid "Submit the form to see what the server parses."
+msgstr "أرسل النموذج لترى ما يحلله الخادم."
+
+#: lib/localize_playground_web/controllers/inputs_form_html.ex:100
+#, elixir-autogen, icu-format
+msgid "What the server parses"
+msgstr "ما يحلله الخادم"
