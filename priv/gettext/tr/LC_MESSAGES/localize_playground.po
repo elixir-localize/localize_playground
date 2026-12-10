@@ -287,7 +287,8 @@ msgstr "Tarih (YYYY-AA-GG)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
@@ -379,8 +380,9 @@ msgstr "Giriş modu"
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
-#: lib/localize_playground_web/live/inputs_live.ex:194
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:200
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
@@ -435,7 +437,8 @@ msgstr "Yukarı taşı"
 msgid "Not a valid locale yet:"
 msgstr "Henüz geçerli bir yerel ayar değil:"
 
-#: lib/localize_playground_web/live/inputs_live.ex:233
+#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -929,7 +932,7 @@ msgstr "Bölgeye özgü veriler için bölgeyi geçersiz kıl (örneğin en-u-rg
 msgid "Per-mille sign"
 msgstr "Binde işareti"
 
-#: lib/localize_playground_web/live/inputs_live.ex:264
+#: lib/localize_playground_web/live/inputs/number_live.ex:270
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -1474,6 +1477,7 @@ msgstr "alternate = shifted olduğunda hangi karakter sınıflarının değişke
 msgid "(none)"
 msgstr "(yok)"
 
+#: lib/localize_playground_web/live/inputs/unit_live.ex:240
 #: lib/localize_playground_web/live/units_live.ex:340
 #: lib/localize_playground_web/live/units_live.ex:370
 #: lib/localize_playground_web/live/units_live.ex:401
@@ -1523,6 +1527,8 @@ msgstr "İngiliz emperyal"
 msgid "US customary"
 msgstr "ABD geleneksel"
 
+#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
 #: lib/localize_playground_web/live/units_live.ex:346
@@ -2456,7 +2462,7 @@ msgstr "Hangi tarih alanlarının görüneceği"
 msgid "Your locale is already canonical: {$locale}."
 msgstr "Yerel ayarınız zaten kanonik: {$locale}."
 
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "Her iki alanı, ayrıştırıcıyı ve doğrulayıcıyı yönetir."
@@ -2466,7 +2472,7 @@ msgstr "Her iki alanı, ayrıştırıcıyı ve doğrulayıcıyı yönetir."
 msgid "Exponent style"
 msgstr "Üs stili"
 
-#: lib/localize_playground_web/live/inputs_live.ex:219
+#: lib/localize_playground_web/live/inputs/number_live.ex:225
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "Kullanıcı yazarken biçimlendir (AutoNumeric ile NumberInput kancası). Sunucuya herhangi bir metin gönderip ayrıştırıcı ve doğrulayıcı hatalarını görmek için kapatın."
@@ -2521,17 +2527,18 @@ msgstr "Min. tam sayı basamağı"
 msgid "Min significant digits"
 msgstr "Min. anlamlı basamak"
 
-#: lib/localize_playground_web/live/inputs_live.ex:228
+#: lib/localize_playground_web/live/inputs/number_live.ex:234
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "Sayı girişi"
 
-#: lib/localize_playground_web/live/inputs_live.ex:299
+#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "Ayrıştırılan"
 
-#: lib/localize_playground_web/live/inputs_live.ex:255
+#: lib/localize_playground_web/live/inputs/number_live.ex:261
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "Yüzde girişi"
@@ -2551,17 +2558,18 @@ msgstr "Yalnızca bilimsel biçimler"
 msgid "Sign display"
 msgstr "İşaret gösterimi"
 
-#: lib/localize_playground_web/live/inputs_live.ex:297
+#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "Gönderilen"
 
-#: lib/localize_playground_web/live/inputs_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:267
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "Alan rakamı tutar, %45 için 45, ve ayrıştırıcı kesri döndürür, 0.45. İşaret, yerel ayarın yüzde kalıbına göre yerleştirilir. %45 yapıştırmak alana 45 koyar."
 
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "Alanlar en dilinde gösterilir."
@@ -2571,17 +2579,64 @@ msgstr "Alanlar en dilinde gösterilir."
 msgid "Trailing zero display"
 msgstr "Sondaki sıfırların gösterimi"
 
-#: lib/localize_playground_web/live/inputs_live.ex:304
+#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Doğrulama"
 
-#: lib/localize_playground_web/live/inputs_live.ex:351
+#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "alan metin gönderene kadar ayrıştırılacak bir şey yok ({$function})"
 
-#: lib/localize_playground_web/live/inputs_live.ex:327
+#: lib/localize_playground_web/live/inputs/number_live.ex:328
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "henüz bir şey yok: alan {$value} değerinden oluşturuldu"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:257
+#, elixir-autogen, icu-format
+msgid "Amount and unit"
+msgstr "Miktar ve birim"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
+#, elixir-autogen, icu-format
+msgid "Drives the field, the picker, the parser and the unit data."
+msgstr "Alanı, birim seçiciyi, ayrıştırıcıyı ve birim verilerini yönetir."
+
+#: lib/localize_playground_web/components/inputs_components.ex:37
+#, elixir-autogen, icu-format
+msgid "Input families"
+msgstr "Giriş türleri"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:231
+#, elixir-autogen, icu-format
+msgid "Locale and category"
+msgstr "Yerel ayar ve kategori"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
+#, elixir-autogen, icu-format
+msgid "The field renders in en."
+msgstr "Alan en dilinde gösterilir."
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:287
+#, elixir-autogen, icu-format
+msgid "Unit data"
+msgstr "Birim verileri"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:252
+#, elixir-autogen, icu-format
+msgid "Unit input"
+msgstr "Birim girişi"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:289
+#, elixir-autogen, icu-format
+msgid "What {$function} returns for the locale and category: the measurement system, the preferred units and every unit of the category, named in the locale."
+msgstr "{$function} işlevinin yerel ayar ve kategori için döndürdüğü: ölçü sistemi, tercih edilen birimler ve kategorinin tüm birimleri, yerel ayardaki adlarıyla."
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:317
+#, elixir-autogen, icu-format
+msgid "no unit is built until the amount parses to a number and a unit is chosen"
+msgstr "miktar bir sayı olarak ayrıştırılıp bir birim seçilene kadar birim oluşturulmaz"

@@ -242,15 +242,17 @@ const csrfToken = document
 // the module failing to load — the rest of the app still starts.
 //
 // Guide: https://hexdocs.pm/mf2_wasm_editor/wiring.html#3-merge-the-hook-into-your-livesocket
-// localize_number_inputs: the NumberInput hook drives <.number_input> and
-// <.percent_input> on the Inputs tab. AutoNumeric comes from the CDN script
-// in the root layout; without it the hook falls back to a plain input.
+// localize_number_inputs: the NumberInput hook drives <.number_input>,
+// <.percent_input> and the amount of <.unit_input> in the Inputs section,
+// and the UnitPicker hook drives the unit picker. AutoNumeric comes from the
+// CDN script in the root layout; without it the hook falls back to a plain
+// input.
 NumberInputHooks.configure({AutoNumeric: window.AutoNumeric})
 
 const AllHooks = Object.assign(
   {},
   Hooks,
-  {NumberInput: NumberInputHooks.NumberInput},
+  {NumberInput: NumberInputHooks.NumberInput, UnitPicker: NumberInputHooks.UnitPicker},
   window.Mf2WasmEditor?.Hooks || {}
 )
 

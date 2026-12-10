@@ -1630,3 +1630,38 @@ input[type="text"],
 .lp-input-parsed { display: block; margin-block-start: var(--lp-space-xs); overflow-wrap: anywhere; }
 .lp-input-failed { color: var(--lp-fail); }
 .lp-input-errors { margin: 0; padding-inline-start: var(--lp-space-lg); }
+
+/* The input components read the `--li-*` tokens localize_inputs_core
+   defines; the host sets them, so here they take the playground's
+   palette. */
+:root {
+  --li-border: var(--lp-border);
+  --li-border-focus: var(--lp-accent);
+  --li-bg: var(--lp-surface);
+  --li-bg-muted: var(--lp-surface-2);
+  --li-fg: var(--lp-text);
+  --li-fg-muted: var(--lp-text-dim);
+  --li-accent: var(--lp-accent-strong);
+  --li-accent-fg: var(--lp-text);
+  --li-row-hover: var(--lp-surface-2);
+  --li-radius: var(--lp-radius-sm);
+}
+
+/* Inputs section — the sub-navigation between the input families sits
+   below the app's tabs, in the same style one size down. */
+nav.lp-subtabs { display: flex; flex-wrap: wrap; gap: var(--lp-space-xs); margin-block-end: var(--lp-space-md); }
+nav.lp-subtabs a {
+  padding-block: 4px;
+  padding-inline: 10px;
+  border-radius: var(--lp-radius-sm);
+  color: var(--lp-text-dim);
+  font-size: 13px;
+  font-weight: 500;
+}
+nav.lp-subtabs a:hover { background: var(--lp-surface-2); text-decoration: none; }
+nav.lp-subtabs a.active { background: var(--lp-surface-2); color: var(--lp-text); }
+
+/* The amount and the unit picker sit on one line and wrap when the
+   column is narrow. */
+.lp-unit-input { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lp-space-xs); max-inline-size: 32rem; }
+.lp-unit-input .unit-input-field { flex: 1 1 10rem; }

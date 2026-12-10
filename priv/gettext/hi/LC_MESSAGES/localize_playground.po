@@ -287,7 +287,8 @@ msgstr "तिथि (YYYY-MM-DD)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
@@ -379,8 +380,9 @@ msgstr "इनपुट मोड"
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
-#: lib/localize_playground_web/live/inputs_live.ex:194
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:200
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
@@ -435,7 +437,8 @@ msgstr "ऊपर ले जाएँ"
 msgid "Not a valid locale yet:"
 msgstr "अभी तक मान्य लोकेल नहीं:"
 
-#: lib/localize_playground_web/live/inputs_live.ex:233
+#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -929,7 +932,7 @@ msgstr "क्षेत्र-विशिष्ट डेटा के लि�
 msgid "Per-mille sign"
 msgstr "प्रति-हज़ार चिह्न"
 
-#: lib/localize_playground_web/live/inputs_live.ex:264
+#: lib/localize_playground_web/live/inputs/number_live.ex:270
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -1474,6 +1477,7 @@ msgstr "alternate = shifted होने पर किस अक्षर वर
 msgid "(none)"
 msgstr "(कोई नहीं)"
 
+#: lib/localize_playground_web/live/inputs/unit_live.ex:240
 #: lib/localize_playground_web/live/units_live.ex:340
 #: lib/localize_playground_web/live/units_live.ex:370
 #: lib/localize_playground_web/live/units_live.ex:401
@@ -1523,6 +1527,8 @@ msgstr "यूके इंपीरियल"
 msgid "US customary"
 msgstr "यूएस कस्टमरी"
 
+#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
 #: lib/localize_playground_web/live/units_live.ex:346
@@ -2456,7 +2462,7 @@ msgstr "कौन-से दिनांक फ़ील्ड दिखते �
 msgid "Your locale is already canonical: {$locale}."
 msgstr "आपका लोकेल पहले से ही विहित है: {$locale}।"
 
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "दोनों फ़ील्ड, पार्सर और वैलिडेटर को नियंत्रित करता है।"
@@ -2466,7 +2472,7 @@ msgstr "दोनों फ़ील्ड, पार्सर और वैल�
 msgid "Exponent style"
 msgstr "घातांक शैली"
 
-#: lib/localize_playground_web/live/inputs_live.ex:219
+#: lib/localize_playground_web/live/inputs/number_live.ex:225
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "टाइप करते समय फ़ॉर्मैट करें (AutoNumeric के साथ NumberInput हुक)। सर्वर पर कोई भी टेक्स्ट भेजने और पार्सर व वैलिडेटर की त्रुटियाँ देखने के लिए इसे बंद करें।"
@@ -2521,17 +2527,18 @@ msgstr "न्यूनतम पूर्णांक अंक"
 msgid "Min significant digits"
 msgstr "न्यूनतम सार्थक अंक"
 
-#: lib/localize_playground_web/live/inputs_live.ex:228
+#: lib/localize_playground_web/live/inputs/number_live.ex:234
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "संख्या इनपुट"
 
-#: lib/localize_playground_web/live/inputs_live.ex:299
+#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "पार्स किया गया"
 
-#: lib/localize_playground_web/live/inputs_live.ex:255
+#: lib/localize_playground_web/live/inputs/number_live.ex:261
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "प्रतिशत इनपुट"
@@ -2551,17 +2558,18 @@ msgstr "केवल वैज्ञानिक फ़ॉर्मैट"
 msgid "Sign display"
 msgstr "चिह्न प्रदर्शन"
 
-#: lib/localize_playground_web/live/inputs_live.ex:297
+#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "सबमिट किया गया"
 
-#: lib/localize_playground_web/live/inputs_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:267
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "फ़ील्ड में अंक रहता है, 45% के लिए 45, और पार्सर भिन्न लौटाता है, 0.45। चिह्न लोकेल के प्रतिशत पैटर्न से रखा जाता है। 45% पेस्ट करने पर फ़ील्ड में 45 आता है।"
 
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "फ़ील्ड en में दिखते हैं।"
@@ -2571,17 +2579,64 @@ msgstr "फ़ील्ड en में दिखते हैं।"
 msgid "Trailing zero display"
 msgstr "अंत के शून्य का प्रदर्शन"
 
-#: lib/localize_playground_web/live/inputs_live.ex:304
+#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "सत्यापन"
 
-#: lib/localize_playground_web/live/inputs_live.ex:351
+#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "फ़ील्ड के टेक्स्ट सबमिट करने तक पार्स करने को कुछ नहीं ({$function})"
 
-#: lib/localize_playground_web/live/inputs_live.ex:327
+#: lib/localize_playground_web/live/inputs/number_live.ex:328
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "अभी कुछ नहीं: फ़ील्ड {$value} से रेंडर किया गया"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:257
+#, elixir-autogen, icu-format
+msgid "Amount and unit"
+msgstr "मात्रा और इकाई"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
+#, elixir-autogen, icu-format
+msgid "Drives the field, the picker, the parser and the unit data."
+msgstr "फ़ील्ड, इकाई चयनकर्ता, पार्सर और इकाई डेटा को नियंत्रित करता है।"
+
+#: lib/localize_playground_web/components/inputs_components.ex:37
+#, elixir-autogen, icu-format
+msgid "Input families"
+msgstr "इनपुट के प्रकार"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:231
+#, elixir-autogen, icu-format
+msgid "Locale and category"
+msgstr "लोकेल और श्रेणी"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
+#, elixir-autogen, icu-format
+msgid "The field renders in en."
+msgstr "फ़ील्ड en में दिखता है।"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:287
+#, elixir-autogen, icu-format
+msgid "Unit data"
+msgstr "इकाई डेटा"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:252
+#, elixir-autogen, icu-format
+msgid "Unit input"
+msgstr "इकाई इनपुट"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:289
+#, elixir-autogen, icu-format
+msgid "What {$function} returns for the locale and category: the measurement system, the preferred units and every unit of the category, named in the locale."
+msgstr "लोकेल और श्रेणी के लिए {$function} क्या लौटाता है: मापन प्रणाली, पसंदीदा इकाइयाँ और श्रेणी की हर इकाई, लोकेल में उनके नामों के साथ।"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:317
+#, elixir-autogen, icu-format
+msgid "no unit is built until the amount parses to a number and a unit is chosen"
+msgstr "जब तक मात्रा संख्या के रूप में पार्स न हो और इकाई न चुनी जाए, कोई इकाई नहीं बनती"

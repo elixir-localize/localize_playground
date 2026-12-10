@@ -287,7 +287,8 @@ msgstr "Datum (ÅÅÅÅ-MM-DD)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
@@ -379,8 +380,9 @@ msgstr "Inmatningsläge"
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
-#: lib/localize_playground_web/live/inputs_live.ex:194
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:200
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
@@ -435,7 +437,8 @@ msgstr "Flytta upp"
 msgid "Not a valid locale yet:"
 msgstr "Inte en giltig språkinställning ännu:"
 
-#: lib/localize_playground_web/live/inputs_live.ex:233
+#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -929,7 +932,7 @@ msgstr "Åsidosätt regionen för regionsspecifika data (till exempel en-u-rg-gb
 msgid "Per-mille sign"
 msgstr "Promille­tecken"
 
-#: lib/localize_playground_web/live/inputs_live.ex:264
+#: lib/localize_playground_web/live/inputs/number_live.ex:270
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -1474,6 +1477,7 @@ msgstr "Vilka teckenklasser som behandlas som variabel-viktade när alternate = 
 msgid "(none)"
 msgstr "(inget)"
 
+#: lib/localize_playground_web/live/inputs/unit_live.ex:240
 #: lib/localize_playground_web/live/units_live.ex:340
 #: lib/localize_playground_web/live/units_live.ex:370
 #: lib/localize_playground_web/live/units_live.ex:401
@@ -1523,6 +1527,8 @@ msgstr "Brittisk imperial"
 msgid "US customary"
 msgstr "USA-vanlig"
 
+#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
 #: lib/localize_playground_web/live/units_live.ex:346
@@ -2456,7 +2462,7 @@ msgstr "Vilka datumfält som visas"
 msgid "Your locale is already canonical: {$locale}."
 msgstr "Din lokal är redan kanonisk: {$locale}."
 
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "Styr båda fälten, parsern och valideraren."
@@ -2466,7 +2472,7 @@ msgstr "Styr båda fälten, parsern och valideraren."
 msgid "Exponent style"
 msgstr "Exponentstil"
 
-#: lib/localize_playground_web/live/inputs_live.ex:219
+#: lib/localize_playground_web/live/inputs/number_live.ex:225
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "Formatera medan användaren skriver (NumberInput-hooken med AutoNumeric). Stäng av för att skicka valfri text till servern och se parserns och validerarens fel."
@@ -2521,17 +2527,18 @@ msgstr "Min heltalssiffror"
 msgid "Min significant digits"
 msgstr "Min signifikanta siffror"
 
-#: lib/localize_playground_web/live/inputs_live.ex:228
+#: lib/localize_playground_web/live/inputs/number_live.ex:234
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "Talinmatning"
 
-#: lib/localize_playground_web/live/inputs_live.ex:299
+#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "Tolkat"
 
-#: lib/localize_playground_web/live/inputs_live.ex:255
+#: lib/localize_playground_web/live/inputs/number_live.ex:261
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "Procentinmatning"
@@ -2551,17 +2558,18 @@ msgstr "Endast vetenskapliga format"
 msgid "Sign display"
 msgstr "Teckenvisning"
 
-#: lib/localize_playground_web/live/inputs_live.ex:297
+#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "Skickat"
 
-#: lib/localize_playground_web/live/inputs_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:267
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "Fältet innehåller talet, 45 för 45%, och parsern returnerar bråket, 0.45. Tecknet placeras enligt språkinställningens procentmönster. Om du klistrar in 45% hamnar 45 i fältet."
 
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "Fälten visas på en."
@@ -2571,17 +2579,64 @@ msgstr "Fälten visas på en."
 msgid "Trailing zero display"
 msgstr "Visning av avslutande nollor"
 
-#: lib/localize_playground_web/live/inputs_live.ex:304
+#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Validering"
 
-#: lib/localize_playground_web/live/inputs_live.ex:351
+#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "inget att tolka förrän fältet skickar text ({$function})"
 
-#: lib/localize_playground_web/live/inputs_live.ex:327
+#: lib/localize_playground_web/live/inputs/number_live.ex:328
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "inget ännu: fältet renderades från {$value}"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:257
+#, elixir-autogen, icu-format
+msgid "Amount and unit"
+msgstr "Mängd och enhet"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
+#, elixir-autogen, icu-format
+msgid "Drives the field, the picker, the parser and the unit data."
+msgstr "Styr fältet, enhetsväljaren, parsern och enhetsdata."
+
+#: lib/localize_playground_web/components/inputs_components.ex:37
+#, elixir-autogen, icu-format
+msgid "Input families"
+msgstr "Inmatningstyper"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:231
+#, elixir-autogen, icu-format
+msgid "Locale and category"
+msgstr "Språkinställning och kategori"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
+#, elixir-autogen, icu-format
+msgid "The field renders in en."
+msgstr "Fältet visas på en."
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:287
+#, elixir-autogen, icu-format
+msgid "Unit data"
+msgstr "Enhetsdata"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:252
+#, elixir-autogen, icu-format
+msgid "Unit input"
+msgstr "Enhetsinmatning"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:289
+#, elixir-autogen, icu-format
+msgid "What {$function} returns for the locale and category: the measurement system, the preferred units and every unit of the category, named in the locale."
+msgstr "Vad {$function} returnerar för språkinställningen och kategorin: måttsystemet, de föredragna enheterna och alla enheter i kategorin, namngivna i språkinställningen."
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:317
+#, elixir-autogen, icu-format
+msgid "no unit is built until the amount parses to a number and a unit is chosen"
+msgstr "ingen enhet skapas förrän mängden har lästs som ett tal och en enhet har valts"

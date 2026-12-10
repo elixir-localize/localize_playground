@@ -34,6 +34,16 @@ defmodule LocalizePlaygroundWeb.Endpoint do
   # else in the package's priv dir is accidentally exposed.
   #
   # Guide: https://hexdocs.pm/mf2_wasm_editor/wiring.html#1-serve-the-static-assets
+  # The stylesheet localize_number_inputs ships for its components:
+  # the unit picker's list and overlay need it. Only that one file is
+  # exposed.
+  plug(Plug.Static,
+    at: "/localize_number_inputs",
+    from: {:localize_number_inputs, "priv/static"},
+    gzip: false,
+    only: ~w(localize_number_inputs.css)
+  )
+
   plug(Plug.Static,
     at: "/mf2_editor",
     from: {:mf2_wasm_editor, "priv/static"},

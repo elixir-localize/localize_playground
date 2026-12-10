@@ -37,7 +37,7 @@
   <nav class="lp-tabs">
     <a class={"#{if @live_action == :locales, do: "active"}"} href={tab_href(@current_locale, "/locales")}>{~t"Locales"}</a>
     <a class={"#{if @live_action == :numbers, do: "active"}"} href={tab_href(@current_locale, "/numbers")}>{~t"Numbers"}</a>
-    <a class={"#{if @live_action == :inputs, do: "active"}"} href={tab_href(@current_locale, "/inputs")}>{~t"Inputs"}</a>
+    <a class={"#{if inputs_page?(@live_action), do: "active"}"} href={tab_href(@current_locale, "/inputs/number")}>{~t"Inputs"}</a>
     <a class={"#{if @live_action == :dates, do: "active"}"} href={tab_href(@current_locale, "/dates")}>{~t"Dates & Times"}</a>
     <a class={"#{if @live_action == :intervals, do: "active"}"} href={tab_href(@current_locale, "/intervals")}>{~t"Intervals"}</a>
     <a class={"#{if @live_action == :durations, do: "active"}"} href={tab_href(@current_locale, "/durations")}>{~t"Durations"}</a>

@@ -1,6 +1,6 @@
 # Playground consolidation
 
-**Status:** planning, 2026-12-10
+**Status:** in progress, 2026-12-10
 
 Three apps demo the Localize input components, and each carries its own lock, CI workflow and fly app. This plan folds `localize_inputs_playground` and `money_input_playground` into `localize_playground`, so the Localize family has one playground at [playground.elixir-localize.com](https://playground.elixir-localize.com).
 
@@ -66,7 +66,7 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [ ] **Add the date and money dependencies and hooks** — `localize_datetime_inputs`, `ex_money_input`, `ex_money` at their latest releases, and their hooks in the esbuild bundle. Blocked on the next `ex_money_input` release.
 
-* [ ] **Inputs section with four families** — sub-navigation and the Number, Date, Unit and Money input pages, ported from the two visualizers.
+* [ ] **Inputs section with four families** — sub-navigation and the Number, Date, Unit and Money input pages, ported from the two visualizers. Landed: `/inputs` redirects to `/inputs/number`, the sub-navigation, the Number page (`Inputs.NumberLive`) and the Unit page (`Inputs.UnitLive`, with the `UnitPicker` hook and the component stylesheet). The Date and Money pages wait on the second task's dependencies.
 
 * [ ] **Shared parse, format and locale tables** — one implementation with number and money modes, including the money currency table.
 

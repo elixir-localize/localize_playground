@@ -28,7 +28,10 @@ defmodule LocalizePlaygroundWeb.Router do
     live("/", LocalesLive, :locales)
     live("/locales", LocalesLive, :locales)
     live("/numbers", PageLive, :numbers)
-    live("/inputs", InputsLive, :inputs)
+    # The Inputs section has one page per input family.
+    get("/inputs", RedirectController, :show, assigns: %{to: "/inputs/number"})
+    live("/inputs/number", Inputs.NumberLive, :inputs_number)
+    live("/inputs/unit", Inputs.UnitLive, :inputs_unit)
     live("/dates", DatesLive, :dates)
     live("/intervals", IntervalsLive, :intervals)
     live("/durations", DurationsLive, :durations)

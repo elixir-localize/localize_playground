@@ -3,6 +3,10 @@ defmodule LocalizePlaygroundWeb.Layouts do
 
   embed_templates("layouts/*")
 
+  # The live actions of the pages in the Inputs section, which all
+  # light the one Inputs tab.
+  @inputs_actions [:inputs_number, :inputs_unit]
+
   def tab_href(nil, path), do: path
   def tab_href("", path), do: path
 
@@ -11,4 +15,23 @@ defmodule LocalizePlaygroundWeb.Layouts do
   end
 
   def tab_href(_, path), do: path
+
+  @doc """
+  Returns whether a live action belongs to the Inputs section.
+
+  ### Arguments
+
+  * `live_action` is the page's live action.
+
+  ### Returns
+
+  * `true` for a page of the Inputs section, or
+
+  * `false` otherwise.
+
+  """
+  @spec inputs_page?(atom()) :: boolean()
+  def inputs_page?(live_action) do
+    live_action in @inputs_actions
+  end
 end

@@ -287,7 +287,8 @@ msgstr "Date (AAAA-MM-JJ)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
 #: lib/localize_playground_web/live/messages_live.ex:522
@@ -379,8 +380,9 @@ msgstr "Mode de saisie"
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
-#: lib/localize_playground_web/live/inputs_live.ex:194
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:200
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
 #: lib/localize_playground_web/live/messages_live.ex:323
@@ -435,7 +437,8 @@ msgstr "Monter"
 msgid "Not a valid locale yet:"
 msgstr "Pas encore une locale valide :"
 
-#: lib/localize_playground_web/live/inputs_live.ex:233
+#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -929,7 +932,7 @@ msgstr "Remplace la région pour les données spécifiques à la région (p. ex.
 msgid "Per-mille sign"
 msgstr "Signe pour mille"
 
-#: lib/localize_playground_web/live/inputs_live.ex:264
+#: lib/localize_playground_web/live/inputs/number_live.ex:270
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -1474,6 +1477,7 @@ msgstr "Quelles classes de caractères sont traitées comme à poids variable lo
 msgid "(none)"
 msgstr "(aucun)"
 
+#: lib/localize_playground_web/live/inputs/unit_live.ex:240
 #: lib/localize_playground_web/live/units_live.ex:340
 #: lib/localize_playground_web/live/units_live.ex:370
 #: lib/localize_playground_web/live/units_live.ex:401
@@ -1523,6 +1527,8 @@ msgstr "Impérial (Royaume-Uni)"
 msgid "US customary"
 msgstr "Usuel (États-Unis)"
 
+#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
 #: lib/localize_playground_web/live/units_live.ex:346
@@ -2456,7 +2462,7 @@ msgstr "Quels champs de date apparaissent"
 msgid "Your locale is already canonical: {$locale}."
 msgstr "Votre locale est déjà canonique : {$locale}."
 
-#: lib/localize_playground_web/live/inputs_live.ex:196
+#: lib/localize_playground_web/live/inputs/number_live.ex:202
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "Pilote les deux champs, l'analyseur et le validateur."
@@ -2466,7 +2472,7 @@ msgstr "Pilote les deux champs, l'analyseur et le validateur."
 msgid "Exponent style"
 msgstr "Style d'exposant"
 
-#: lib/localize_playground_web/live/inputs_live.ex:219
+#: lib/localize_playground_web/live/inputs/number_live.ex:225
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "Mettre en forme pendant la saisie (le hook NumberInput avec AutoNumeric). Désactiver pour envoyer n'importe quel texte au serveur et voir les erreurs de l'analyseur et du validateur."
@@ -2521,17 +2527,18 @@ msgstr "Chiffres entiers min."
 msgid "Min significant digits"
 msgstr "Chiffres significatifs min."
 
-#: lib/localize_playground_web/live/inputs_live.ex:228
+#: lib/localize_playground_web/live/inputs/number_live.ex:234
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "Saisie de nombre"
 
-#: lib/localize_playground_web/live/inputs_live.ex:299
+#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "Analysé"
 
-#: lib/localize_playground_web/live/inputs_live.ex:255
+#: lib/localize_playground_web/live/inputs/number_live.ex:261
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "Saisie de pourcentage"
@@ -2551,17 +2558,18 @@ msgstr "Formats scientifiques uniquement"
 msgid "Sign display"
 msgstr "Affichage du signe"
 
-#: lib/localize_playground_web/live/inputs_live.ex:297
+#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "Soumis"
 
-#: lib/localize_playground_web/live/inputs_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:267
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "Le champ contient le nombre, 45 pour 45%, et l'analyseur renvoie la fraction, 0.45. Le signe est placé selon le modèle de pourcentage de la locale. Coller 45% place 45 dans le champ."
 
-#: lib/localize_playground_web/live/inputs_live.ex:224
+#: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "Les champs s'affichent en en."
@@ -2571,17 +2579,64 @@ msgstr "Les champs s'affichent en en."
 msgid "Trailing zero display"
 msgstr "Affichage des zéros de fin"
 
-#: lib/localize_playground_web/live/inputs_live.ex:304
+#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Validation"
 
-#: lib/localize_playground_web/live/inputs_live.ex:351
+#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "rien à analyser tant que le champ n'a pas soumis de texte ({$function})"
 
-#: lib/localize_playground_web/live/inputs_live.ex:327
+#: lib/localize_playground_web/live/inputs/number_live.ex:328
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "rien pour l'instant : le champ a été rendu à partir de {$value}"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:257
+#, elixir-autogen, icu-format
+msgid "Amount and unit"
+msgstr "Quantité et unité"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:233
+#, elixir-autogen, icu-format
+msgid "Drives the field, the picker, the parser and the unit data."
+msgstr "Pilote le champ, le sélecteur d'unité, l'analyseur et les données d'unité."
+
+#: lib/localize_playground_web/components/inputs_components.ex:37
+#, elixir-autogen, icu-format
+msgid "Input families"
+msgstr "Types de saisie"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:231
+#, elixir-autogen, icu-format
+msgid "Locale and category"
+msgstr "Locale et catégorie"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:248
+#, elixir-autogen, icu-format
+msgid "The field renders in en."
+msgstr "Le champ s'affiche en en."
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:287
+#, elixir-autogen, icu-format
+msgid "Unit data"
+msgstr "Données d'unité"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:252
+#, elixir-autogen, icu-format
+msgid "Unit input"
+msgstr "Saisie d'unité"
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:289
+#, elixir-autogen, icu-format
+msgid "What {$function} returns for the locale and category: the measurement system, the preferred units and every unit of the category, named in the locale."
+msgstr "Ce que renvoie {$function} pour la locale et la catégorie : le système de mesure, les unités préférées et toutes les unités de la catégorie, nommées dans la locale."
+
+#: lib/localize_playground_web/live/inputs/unit_live.ex:317
+#, elixir-autogen, icu-format
+msgid "no unit is built until the amount parses to a number and a unit is chosen"
+msgstr "aucune unité n'est construite tant que la quantité n'est pas lue comme un nombre et qu'aucune unité n'est choisie"

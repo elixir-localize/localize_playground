@@ -1,7 +1,8 @@
-defmodule LocalizePlaygroundWeb.InputsLive do
+defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
   @moduledoc """
-  Inputs tab — exercises the `localize_number_inputs` components:
-  `<.number_input>` and `<.percent_input>`.
+  Number page of the Inputs section — exercises the
+  `localize_number_inputs` components `<.number_input>` and
+  `<.percent_input>`.
 
   One locale drives both fields. Each field shows what the browser
   submits, the value `Localize.Inputs.Number.Parser` reads from it on
@@ -17,6 +18,9 @@ defmodule LocalizePlaygroundWeb.InputsLive do
   use LocalizePlaygroundWeb, :live_view
 
   import Localize.Inputs.Number.Components, only: [number_input: 1, percent_input: 1]
+
+  import LocalizePlaygroundWeb.InputsComponents,
+    only: [inputs_nav: 1, parse_result: 1, validation_result: 1]
 
   alias Localize.Inputs.Number.{Parser, Validator}
   alias LocalizePlaygroundWeb.NumberView
@@ -190,6 +194,8 @@ defmodule LocalizePlaygroundWeb.InputsLive do
   @impl true
   def render(assigns) do
     ~H"""
+    <.inputs_nav current={:number} locale={@current_locale} />
+
     <form phx-change="update" phx-submit="update" class="lp-form" autocomplete="off">
       <.section title={~t"Locale"}>
         <div class="lp-dt-top">
@@ -299,15 +305,10 @@ defmodule LocalizePlaygroundWeb.InputsLive do
       <dt>{~t"Parsed"}</dt>
       <dd>
         <code class="lp-input-call">{@call}</code>
-        <code class={["lp-input-parsed", parse_failed?(@result) && "lp-input-failed"]}>{parsed_text(@result)}</code>
+        <.parse_result result={@result} />
       </dd>
       <dt>{~t"Validation"}</dt>
-      <dd>
-        <ul :if={match?([_ | _], validation_errors(@validation))} class="lp-input-errors">
-          <li :for={{kind, message} <- validation_errors(@validation)}><code>{inspect(kind)}</code> {message}</li>
-        </ul>
-        <code :if={not match?([_ | _], validation_errors(@validation))}>{validation_text(@validation)}</code>
-      </dd>
+      <dd><.validation_result validation={@validation} /></dd>
     </dl>
     """
   end
@@ -353,41 +354,5 @@ defmodule LocalizePlaygroundWeb.InputsLive do
 
   defp parse_call(function, value, locale) do
     "Localize.Inputs.Number.Parser.#{function}(#{inspect(value)}, locale: #{inspect(locale)})"
-  end
-
-  defp parsed_text({:ok, value}) do
-    "{:ok, #{inspect(value)}}"
-  end
-
-  defp parsed_text({:error, exception}) do
-    "{:error, #{inspect(exception.__struct__)}} — #{Exception.message(exception)}"
-  end
-
-  defp parse_failed?({:error, _exception}) do
-    true
-  end
-
-  defp parse_failed?(_result) do
-    false
-  end
-
-  defp validation_errors({:error, %Localize.Inputs.ValidationError{errors: errors}}) do
-    errors
-  end
-
-  defp validation_errors(_validation) do
-    []
-  end
-
-  defp validation_text(:ok) do
-    ":ok"
-  end
-
-  defp validation_text(:not_parsed) do
-    "— (not validated: the text did not parse)"
-  end
-
-  defp validation_text({:error, exception}) do
-    Exception.message(exception)
   end
 end
