@@ -2,9 +2,7 @@ import "phoenix_html"
 import {Socket} from "phoenix"
 import {LiveSocket} from "phoenix_live_view"
 import NumberInputHooks from "localize_number_inputs"
-// localize_datetime_inputs ships no package.json, so its hooks are imported
-// from deps by path, as its README shows.
-import DateInputHooks from "../../deps/localize_datetime_inputs/priv/static/localize_datetime_inputs.js"
+import DateInputHooks from "localize_datetime_inputs"
 import MoneyInputHooks from "ex_money_input"
 
 const Hooks = {}

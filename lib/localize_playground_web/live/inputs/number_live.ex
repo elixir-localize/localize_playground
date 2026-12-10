@@ -1,23 +1,25 @@
 defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
   @moduledoc """
   Number page of the Inputs section — exercises the
-  `localize_number_inputs` components `<.number_input>` and
-  `<.percent_input>`.
+  `localize_number_inputs` components `<.number_input>`,
+  `<.percent_input>` and `<.permille_input>`.
 
-  One locale drives both fields. Each field shows what the browser
+  One locale drives every field. Each field shows what the browser
   submits, the value `Localize.Inputs.Number.Parser` reads from it on
   the server, and what `Localize.Inputs.Number.Validator` says about
   that value against the bounds the field is rendered with.
 
   The featured locales show how the percent sign moves: after the
   figure in `en`, after a space in `de` and `fr`, before it in `tr`,
-  and in the locale's own digits in `ar-EG` and `fa`.
+  and in the locale's own digits in `ar-EG` and `fa`. The per mille
+  sign takes the percent sign's place, and is `؉` in `ar-EG` and `fa`.
 
   """
 
   use LocalizePlaygroundWeb, :live_view
 
-  import Localize.Inputs.Number.Components, only: [number_input: 1, percent_input: 1]
+  import Localize.Inputs.Number.Components,
+    only: [number_input: 1, percent_input: 1, permille_input: 1]
 
   import LocalizePlaygroundWeb.InputsComponents,
     only: [inputs_nav: 1, parse_result: 1, validation_result: 1]
@@ -30,12 +32,15 @@ defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
   @default_locale "en"
 
   # The bounds each field is rendered and validated with. The percent
-  # bounds are percent figures: `max: 100` is 100%.
+  # and per mille bounds are figures: `max: 100` is 100%, and
+  # `max: 1000` is 1000‰.
   @number_bounds [min: 0, max: 1_000_000, decimals: 2]
   @percent_bounds [min: 0, max: 100, decimals: 1]
+  @permille_bounds [min: 0, max: 1000, decimals: 1]
 
   @initial_number Decimal.new("1234.5")
   @initial_percent Decimal.new("0.45")
+  @initial_permille Decimal.new("0.045")
 
   @impl true
   def mount(params, _session, socket) do
@@ -48,8 +53,10 @@ defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
       |> assign(:featured_locales, featured_samples())
       |> assign(:number_bounds, @number_bounds)
       |> assign(:percent_bounds, @percent_bounds)
+      |> assign(:permille_bounds, @permille_bounds)
       |> assign(:number_value, @initial_number)
       |> assign(:percent_value, @initial_percent)
+      |> assign(:permille_value, @initial_permille)
       |> assign(:js, true)
       |> put_locale(locale)
       |> compute()
@@ -63,6 +70,7 @@ defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
       socket
       |> put_submitted(params, "number", :number_value)
       |> put_submitted(params, "percent", :percent_value)
+      |> put_submitted(params, "permille", :permille_value)
       |> assign(:js, params["js"] == "true")
       |> compute()
       |> change_locale(params["locale"])
@@ -114,6 +122,7 @@ defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
       socket
       |> assign(:number_value, carried_value(socket.assigns.number_result))
       |> assign(:percent_value, carried_value(socket.assigns.percent_result))
+      |> assign(:permille_value, carried_value(socket.assigns.permille_result))
       |> put_locale(locale)
       |> compute()
     end
@@ -157,10 +166,12 @@ defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
 
     number_result = parse(socket.assigns.number_value, &Parser.parse_number/2, language_tag)
     percent_result = parse(socket.assigns.percent_value, &Parser.parse_percent/2, language_tag)
+    permille_result = parse(socket.assigns.permille_value, &Parser.parse_permille/2, language_tag)
 
     socket
     |> assign(:number_result, number_result)
     |> assign(:percent_result, percent_result)
+    |> assign(:permille_result, permille_result)
     |> assign(
       :number_validation,
       validate(number_result, &Validator.validate_number/2, @number_bounds)
@@ -168,6 +179,10 @@ defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
     |> assign(
       :percent_validation,
       validate(percent_result, &Validator.validate_percent/2, @percent_bounds)
+    )
+    |> assign(
+      :permille_validation,
+      validate(permille_result, &Validator.validate_permille/2, @permille_bounds)
     )
   end
 
@@ -286,6 +301,37 @@ defmodule LocalizePlaygroundWeb.Inputs.NumberLive do
           call={parse_call("parse_percent", @percent_value, @locale)}
           result={@percent_result}
           validation={@percent_validation}
+        />
+      </.section>
+
+      <.section title={~t"Per mille input"}>
+        <p class="lp-muted lp-help-text">
+          <code>&lt;.permille_input name="permille" locale=&#123;@locale&#125; min=&#123;0&#125; max=&#123;1000&#125; decimals=&#123;1&#125; /&gt;</code>
+        </p>
+
+        <p class="lp-muted lp-help-text">
+          {~t"The field holds the figure, 45 for 45‰, and the parser returns the fraction, 0.045. The sign takes the place the locale's percent pattern gives the percent sign. Pasting 45‰ puts 45 in the field."}
+        </p>
+
+        <.field label={~t"Per mille"} for={field_id("permille", @js)}>
+          <.permille_input
+            name="permille"
+            id={field_id("permille", @js)}
+            js={@js}
+            value={@permille_value}
+            locale={@language_tag}
+            min={@permille_bounds[:min]}
+            max={@permille_bounds[:max]}
+            decimals={@permille_bounds[:decimals]}
+            class="lp-number-input"
+          />
+        </.field>
+
+        <.outcome
+          submitted={@permille_value}
+          call={parse_call("parse_permille", @permille_value, @locale)}
+          result={@permille_result}
+          validation={@permille_validation}
         />
       </.section>
     </form>

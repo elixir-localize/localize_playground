@@ -27,6 +27,16 @@ defmodule LocalizePlaygroundWeb.Inputs.DateLiveTest do
   end
 
   describe "GET /inputs/date" do
+    test "the picker's labels are in the page's locale, not the UI locale" do
+      assert render_date("/inputs/date", %{"locale" => "de"}) =~ ~s(aria-label="Kalender öffnen")
+
+      assert render_date("/inputs/date/range-picker", %{"locale" => "ja"}) =~
+               ~s(aria-label="日付範囲を選択")
+
+      assert render_date("/inputs/date/live", %{"locale" => "fr"}) =~
+               ~s(aria-label="Ouvrir le calendrier")
+    end
+
     test "renders the sub-navigation with the Date family and Input page current" do
       html = render_date("/inputs/date", %{"locale" => "de"})
 

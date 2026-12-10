@@ -290,7 +290,7 @@ msgstr "วันที่ (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/money_live.ex:315
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
@@ -387,8 +387,8 @@ msgstr "โหมดการป้อน"
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/date_live.ex:284
 #: lib/localize_playground_web/live/inputs/money_live.ex:278
-#: lib/localize_playground_web/live/inputs/number_live.ex:200
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:215
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
@@ -446,7 +446,7 @@ msgid "Not a valid locale yet:"
 msgstr "ยังไม่ใช่การตั้งค่าภาษาที่ถูกต้อง:"
 
 #: lib/localize_playground_web/components/inputs_components.ex:122
-#: lib/localize_playground_web/live/inputs/number_live.ex:239
+#: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -945,7 +945,7 @@ msgstr "แทนที่ภูมิภาคสำหรับข้อมู
 msgid "Per-mille sign"
 msgstr "เครื่องหมายต่อพัน"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:270
+#: lib/localize_playground_web/live/inputs/number_live.ex:285
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -2478,7 +2478,7 @@ msgstr "ฟิลด์วันที่ใดที่แสดง"
 msgid "Your locale is already canonical: {$locale}."
 msgstr "โลแคลของคุณเป็นรูปแบบมาตรฐานอยู่แล้ว: {$locale}"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "ควบคุมทั้งสองช่อง ตัวแยกวิเคราะห์ และตัวตรวจสอบ"
@@ -2488,7 +2488,7 @@ msgstr "ควบคุมทั้งสองช่อง ตัวแยก�
 msgid "Exponent style"
 msgstr "รูปแบบเลขชี้กำลัง"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:225
+#: lib/localize_playground_web/live/inputs/number_live.ex:240
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "จัดรูปแบบขณะพิมพ์ (ฮุก NumberInput กับ AutoNumeric) ปิดเพื่อส่งข้อความใดก็ได้ไปยังเซิร์ฟเวอร์และดูข้อผิดพลาดของตัวแยกวิเคราะห์และตัวตรวจสอบ"
@@ -2543,21 +2543,21 @@ msgstr "จำนวนหลักจำนวนเต็มต่ำสุด
 msgid "Min significant digits"
 msgstr "จำนวนเลขนัยสำคัญต่ำสุด"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:234
+#: lib/localize_playground_web/live/inputs/number_live.ex:249
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "ช่องป้อนตัวเลข"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:403
 #: lib/localize_playground_web/live/inputs/date_live.ex:419
-#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/number_live.ex:351
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "ค่าที่แยกวิเคราะห์"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:276
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "ช่องป้อนเปอร์เซ็นต์"
@@ -2578,19 +2578,19 @@ msgid "Sign display"
 msgstr "การแสดงเครื่องหมาย"
 
 #: lib/localize_playground_web/live/inputs/money_live.ex:357
-#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/number_live.ex:349
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "ค่าที่ส่ง"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:267
+#: lib/localize_playground_web/live/inputs/number_live.ex:282
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "ช่องเก็บตัวเลข 45 สำหรับ 45% และตัวแยกวิเคราะห์คืนค่าเศษส่วน 0.45 เครื่องหมายถูกวางตามรูปแบบเปอร์เซ็นต์ของการตั้งค่าภาษา การวาง 45% จะใส่ 45 ในช่อง"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "ช่องแสดงผลเป็น en"
@@ -2603,19 +2603,19 @@ msgstr "การแสดงศูนย์ต่อท้าย"
 #: lib/localize_playground_web/live/inputs/date_live.ex:408
 #: lib/localize_playground_web/live/inputs/date_live.ex:424
 #: lib/localize_playground_web/live/inputs/money_live.ex:368
-#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/number_live.ex:356
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "การตรวจสอบ"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/number_live.ex:398
 #: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "ยังไม่มีอะไรให้แยกวิเคราะห์จนกว่าช่องจะส่งข้อความ ({$function})"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:328
+#: lib/localize_playground_web/live/inputs/number_live.ex:374
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "ยังไม่มี: ช่องถูกแสดงผลจาก {$value}"
@@ -2906,3 +2906,18 @@ msgstr "สิ่งที่ Money.Input.Currency.currency_for_locale/2 ส่�
 #, elixir-autogen, icu-format
 msgid "What the server reads"
 msgstr "สิ่งที่เซิร์ฟเวอร์อ่าน"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:316
+#, elixir-autogen, icu-format
+msgid "Per mille"
+msgstr "ต่อพัน"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:307
+#, elixir-autogen, icu-format
+msgid "Per mille input"
+msgstr "ช่องป้อนต่อพัน"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:313
+#, elixir-autogen, icu-format
+msgid "The field holds the figure, 45 for 45‰, and the parser returns the fraction, 0.045. The sign takes the place the locale's percent pattern gives the percent sign. Pasting 45‰ puts 45 in the field."
+msgstr "ช่องเก็บตัวเลข 45 สำหรับ 45‰ และตัวแยกวิเคราะห์คืนค่าเศษส่วน 0.045 เครื่องหมายอยู่ในตำแหน่งที่รูปแบบเปอร์เซ็นต์ของการตั้งค่าภาษาวางเครื่องหมายเปอร์เซ็นต์ การวาง 45‰ จะใส่ 45 ในช่อง"

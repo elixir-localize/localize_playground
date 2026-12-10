@@ -290,7 +290,7 @@ msgstr "التاريخ (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/money_live.ex:315
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
@@ -387,8 +387,8 @@ msgstr "وضع الإدخال"
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/date_live.ex:284
 #: lib/localize_playground_web/live/inputs/money_live.ex:278
-#: lib/localize_playground_web/live/inputs/number_live.ex:200
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:215
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
@@ -446,7 +446,7 @@ msgid "Not a valid locale yet:"
 msgstr "ليس إعداداً محلياً صالحاً بعد:"
 
 #: lib/localize_playground_web/components/inputs_components.ex:122
-#: lib/localize_playground_web/live/inputs/number_live.ex:239
+#: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -945,7 +945,7 @@ msgstr "تجاوز المنطقة للبيانات الخاصة بالمناطق
 msgid "Per-mille sign"
 msgstr "علامة في الألف"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:270
+#: lib/localize_playground_web/live/inputs/number_live.ex:285
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -2478,7 +2478,7 @@ msgstr "حقول التاريخ التي تظهر"
 msgid "Your locale is already canonical: {$locale}."
 msgstr "لغتك في صيغتها المعيارية بالفعل: {$locale}."
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "يتحكم في الحقلين والمحلل والمدقق."
@@ -2488,7 +2488,7 @@ msgstr "يتحكم في الحقلين والمحلل والمدقق."
 msgid "Exponent style"
 msgstr "نمط الأُس"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:225
+#: lib/localize_playground_web/live/inputs/number_live.ex:240
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "التنسيق أثناء الكتابة (خطاف NumberInput مع AutoNumeric). أوقفه لإرسال أي نص إلى الخادم ورؤية أخطاء المحلل والمدقق."
@@ -2543,21 +2543,21 @@ msgstr "الحد الأدنى للأرقام الصحيحة"
 msgid "Min significant digits"
 msgstr "الحد الأدنى للأرقام المعنوية"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:234
+#: lib/localize_playground_web/live/inputs/number_live.ex:249
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "حقل الأرقام"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:403
 #: lib/localize_playground_web/live/inputs/date_live.ex:419
-#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/number_live.ex:351
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "القيمة المحللة"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:276
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "حقل النسبة المئوية"
@@ -2578,19 +2578,19 @@ msgid "Sign display"
 msgstr "عرض الإشارة"
 
 #: lib/localize_playground_web/live/inputs/money_live.ex:357
-#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/number_live.ex:349
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "القيمة المرسلة"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:267
+#: lib/localize_playground_web/live/inputs/number_live.ex:282
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "يحتوي الحقل على العدد، 45 لـ 45%، ويُرجع المحلل الكسر، 0.45. توضع العلامة وفق نمط النسبة المئوية للإعداد المحلي. لصق 45% يضع 45 في الحقل."
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "تُعرض الحقول بـ en."
@@ -2603,19 +2603,19 @@ msgstr "عرض الأصفار اللاحقة"
 #: lib/localize_playground_web/live/inputs/date_live.ex:408
 #: lib/localize_playground_web/live/inputs/date_live.ex:424
 #: lib/localize_playground_web/live/inputs/money_live.ex:368
-#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/number_live.ex:356
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "التحقق"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/number_live.ex:398
 #: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "لا شيء للتحليل حتى يرسل الحقل نصًا ({$function})"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:328
+#: lib/localize_playground_web/live/inputs/number_live.ex:374
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "لا شيء بعد: عُرض الحقل من {$value}"
@@ -2906,3 +2906,18 @@ msgstr "ما تعيده Money.Input.Currency.currency_for_locale/2 لهذا ال
 #, elixir-autogen, icu-format
 msgid "What the server reads"
 msgstr "ما يقرؤه الخادم"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:316
+#, elixir-autogen, icu-format
+msgid "Per mille"
+msgstr "في الألف"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:307
+#, elixir-autogen, icu-format
+msgid "Per mille input"
+msgstr "حقل النسبة في الألف"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:313
+#, elixir-autogen, icu-format
+msgid "The field holds the figure, 45 for 45‰, and the parser returns the fraction, 0.045. The sign takes the place the locale's percent pattern gives the percent sign. Pasting 45‰ puts 45 in the field."
+msgstr "يحتوي الحقل على العدد، 45 لـ 45‰، ويُرجع المحلل الكسر، 0.045. تأخذ العلامة المكان الذي يضع فيه نمط النسبة المئوية للإعداد المحلي علامة النسبة المئوية. لصق 45‰ يضع 45 في الحقل."

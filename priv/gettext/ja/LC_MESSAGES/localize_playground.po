@@ -290,7 +290,7 @@ msgstr "日付 (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/money_live.ex:315
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
@@ -387,8 +387,8 @@ msgstr "入力モード"
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/date_live.ex:284
 #: lib/localize_playground_web/live/inputs/money_live.ex:278
-#: lib/localize_playground_web/live/inputs/number_live.ex:200
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:215
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
@@ -446,7 +446,7 @@ msgid "Not a valid locale yet:"
 msgstr "まだ有効なロケールではありません:"
 
 #: lib/localize_playground_web/components/inputs_components.ex:122
-#: lib/localize_playground_web/live/inputs/number_live.ex:239
+#: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -945,7 +945,7 @@ msgstr "地域固有のデータの地域を上書き (例: en-u-rg-gbzzzz)。"
 msgid "Per-mille sign"
 msgstr "パーミル記号"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:270
+#: lib/localize_playground_web/live/inputs/number_live.ex:285
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -2478,7 +2478,7 @@ msgstr "表示する日付フィールド"
 msgid "Your locale is already canonical: {$locale}."
 msgstr "ロケールはすでに正規形です: {$locale}。"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "両方のフィールド、パーサー、バリデーターを制御します。"
@@ -2488,7 +2488,7 @@ msgstr "両方のフィールド、パーサー、バリデーターを制御し
 msgid "Exponent style"
 msgstr "指数のスタイル"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:225
+#: lib/localize_playground_web/live/inputs/number_live.ex:240
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "入力中に書式設定します (AutoNumeric を使った NumberInput フック)。オフにすると任意のテキストをサーバーに送信し、パーサーとバリデーターのエラーを確認できます。"
@@ -2543,21 +2543,21 @@ msgstr "整数部の最小桁数"
 msgid "Min significant digits"
 msgstr "有効数字の最小桁数"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:234
+#: lib/localize_playground_web/live/inputs/number_live.ex:249
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "数値入力"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:403
 #: lib/localize_playground_web/live/inputs/date_live.ex:419
-#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/number_live.ex:351
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "解析結果"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:276
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "パーセント入力"
@@ -2578,19 +2578,19 @@ msgid "Sign display"
 msgstr "符号の表示"
 
 #: lib/localize_playground_web/live/inputs/money_live.ex:357
-#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/number_live.ex:349
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "送信値"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:267
+#: lib/localize_playground_web/live/inputs/number_live.ex:282
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "フィールドには数値 (45% なら 45) が入り、パーサーは割合 0.45 を返します。記号はロケールのパーセントパターンに従って配置されます。45% を貼り付けるとフィールドには 45 が入ります。"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "フィールドは en で表示されます。"
@@ -2603,19 +2603,19 @@ msgstr "末尾のゼロの表示"
 #: lib/localize_playground_web/live/inputs/date_live.ex:408
 #: lib/localize_playground_web/live/inputs/date_live.ex:424
 #: lib/localize_playground_web/live/inputs/money_live.ex:368
-#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/number_live.ex:356
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "検証"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/number_live.ex:398
 #: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "フィールドがテキストを送信するまで解析するものはありません ({$function})"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:328
+#: lib/localize_playground_web/live/inputs/number_live.ex:374
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "まだありません: フィールドは {$value} から描画されました"
@@ -2906,3 +2906,18 @@ msgstr "このロケールと通貨に対して Money.Input.Currency.currency_fo
 #, elixir-autogen, icu-format
 msgid "What the server reads"
 msgstr "サーバーが読み取る内容"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:316
+#, elixir-autogen, icu-format
+msgid "Per mille"
+msgstr "パーミル"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:307
+#, elixir-autogen, icu-format
+msgid "Per mille input"
+msgstr "パーミル入力"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:313
+#, elixir-autogen, icu-format
+msgid "The field holds the figure, 45 for 45‰, and the parser returns the fraction, 0.045. The sign takes the place the locale's percent pattern gives the percent sign. Pasting 45‰ puts 45 in the field."
+msgstr "フィールドには数値 (45‰ なら 45) が入り、パーサーは割合 0.045 を返します。記号はロケールのパーセントパターンがパーセント記号を置く位置に配置されます。45‰ を貼り付けるとフィールドには 45 が入ります。"

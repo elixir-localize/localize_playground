@@ -290,7 +290,7 @@ msgstr "Ngày (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/money_live.ex:315
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
 #: lib/localize_playground_web/live/lists_live.ex:276
@@ -387,8 +387,8 @@ msgstr "Chế độ nhập"
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/date_live.ex:284
 #: lib/localize_playground_web/live/inputs/money_live.ex:278
-#: lib/localize_playground_web/live/inputs/number_live.ex:200
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:215
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
@@ -446,7 +446,7 @@ msgid "Not a valid locale yet:"
 msgstr "Chưa là ngôn ngữ vùng hợp lệ:"
 
 #: lib/localize_playground_web/components/inputs_components.ex:122
-#: lib/localize_playground_web/live/inputs/number_live.ex:239
+#: lib/localize_playground_web/live/inputs/number_live.ex:254
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
 #, elixir-autogen, icu-format
@@ -945,7 +945,7 @@ msgstr "Ghi đè vùng cho dữ liệu đặc thù theo vùng (ví dụ en-u-rg-
 msgid "Per-mille sign"
 msgstr "Dấu phần nghìn"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:270
+#: lib/localize_playground_web/live/inputs/number_live.ex:285
 #: lib/localize_playground_web/live/page_live.ex:27
 #, elixir-autogen, icu-format
 msgid "Percent"
@@ -2478,7 +2478,7 @@ msgstr "Những trường ngày nào xuất hiện"
 msgid "Your locale is already canonical: {$locale}."
 msgstr "Bản địa của bạn đã ở dạng chuẩn: {$locale}."
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/number_live.ex:217
 #, elixir-autogen, icu-format
 msgid "Drives both fields, the parser and the validator."
 msgstr "Điều khiển cả hai trường, trình phân tích và trình xác thực."
@@ -2488,7 +2488,7 @@ msgstr "Điều khiển cả hai trường, trình phân tích và trình xác t
 msgid "Exponent style"
 msgstr "Kiểu số mũ"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:225
+#: lib/localize_playground_web/live/inputs/number_live.ex:240
 #, elixir-autogen, icu-format
 msgid "Format as the user types (the NumberInput hook with AutoNumeric). Turn it off to send any text to the server and see the parser and validator errors."
 msgstr "Định dạng khi người dùng gõ (hook NumberInput với AutoNumeric). Tắt đi để gửi bất kỳ văn bản nào lên máy chủ và xem lỗi của trình phân tích và trình xác thực."
@@ -2543,21 +2543,21 @@ msgstr "Số chữ số nguyên tối thiểu"
 msgid "Min significant digits"
 msgstr "Số chữ số có nghĩa tối thiểu"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:234
+#: lib/localize_playground_web/live/inputs/number_live.ex:249
 #, elixir-autogen, icu-format
 msgid "Number input"
 msgstr "Ô nhập số"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:403
 #: lib/localize_playground_web/live/inputs/date_live.ex:419
-#: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/number_live.ex:351
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
 msgstr "Đã phân tích"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:261
+#: lib/localize_playground_web/live/inputs/number_live.ex:276
 #, elixir-autogen, icu-format
 msgid "Percent input"
 msgstr "Ô nhập phần trăm"
@@ -2578,19 +2578,19 @@ msgid "Sign display"
 msgstr "Hiển thị dấu"
 
 #: lib/localize_playground_web/live/inputs/money_live.ex:357
-#: lib/localize_playground_web/live/inputs/number_live.ex:303
+#: lib/localize_playground_web/live/inputs/number_live.ex:349
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Submitted"
 msgstr "Đã gửi"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:267
+#: lib/localize_playground_web/live/inputs/number_live.ex:282
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "Trường chứa con số, 45 cho 45%, và trình phân tích trả về phân số, 0.45. Ký hiệu được đặt theo mẫu phần trăm của ngôn ngữ vùng. Dán 45% sẽ đặt 45 vào trường."
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
-#: lib/localize_playground_web/live/inputs/number_live.ex:230
+#: lib/localize_playground_web/live/inputs/number_live.ex:245
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
 msgstr "Các trường hiển thị bằng en."
@@ -2603,19 +2603,19 @@ msgstr "Hiển thị số 0 ở cuối"
 #: lib/localize_playground_web/live/inputs/date_live.ex:408
 #: lib/localize_playground_web/live/inputs/date_live.ex:424
 #: lib/localize_playground_web/live/inputs/money_live.ex:368
-#: lib/localize_playground_web/live/inputs/number_live.ex:310
+#: lib/localize_playground_web/live/inputs/number_live.ex:356
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
 msgid "Validation"
 msgstr "Xác thực"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:352
+#: lib/localize_playground_web/live/inputs/number_live.ex:398
 #: lib/localize_playground_web/live/inputs/unit_live.ex:305
 #, elixir-autogen, icu-format
 msgid "nothing to parse until the field submits text ({$function})"
 msgstr "chưa có gì để phân tích cho đến khi trường gửi văn bản ({$function})"
 
-#: lib/localize_playground_web/live/inputs/number_live.ex:328
+#: lib/localize_playground_web/live/inputs/number_live.ex:374
 #, elixir-autogen, icu-format
 msgid "nothing yet: the field was rendered from {$value}"
 msgstr "chưa có gì: trường được hiển thị từ {$value}"
@@ -2906,3 +2906,18 @@ msgstr "Những gì Money.Input.Currency.currency_for_locale/2 trả về cho ng
 #, elixir-autogen, icu-format
 msgid "What the server reads"
 msgstr "Máy chủ đọc được gì"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:316
+#, elixir-autogen, icu-format
+msgid "Per mille"
+msgstr "Phần nghìn"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:307
+#, elixir-autogen, icu-format
+msgid "Per mille input"
+msgstr "Ô nhập phần nghìn"
+
+#: lib/localize_playground_web/live/inputs/number_live.ex:313
+#, elixir-autogen, icu-format
+msgid "The field holds the figure, 45 for 45‰, and the parser returns the fraction, 0.045. The sign takes the place the locale's percent pattern gives the percent sign. Pasting 45‰ puts 45 in the field."
+msgstr "Trường chứa con số, 45 cho 45‰, và trình phân tích trả về phân số, 0.045. Ký hiệu nằm ở vị trí mà mẫu phần trăm của ngôn ngữ vùng đặt ký hiệu phần trăm. Dán 45‰ sẽ đặt 45 vào trường."

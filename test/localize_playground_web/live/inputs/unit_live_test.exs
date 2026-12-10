@@ -32,6 +32,14 @@ defmodule LocalizePlaygroundWeb.Inputs.UnitLiveTest do
       assert html =~ ~s(aria-current="page" href="/inputs/unit?locale=de")
     end
 
+    test "the unit picker's labels are in the page's locale" do
+      html = render_unit(%{"locale" => "de"})
+
+      assert html =~ ~s(aria-label="Einheit auswählen")
+      assert html =~ "Alle Einheiten"
+      assert render_unit(%{"locale" => "en"}) =~ ~s(aria-label="Choose unit")
+    end
+
     test "selects the locale's first preferred unit" do
       assert render_unit(%{"locale" => "de"}) =~
                "Localize.Unit.new(Decimal.new(&quot;1.75&quot;), &quot;millimeter&quot;)"
