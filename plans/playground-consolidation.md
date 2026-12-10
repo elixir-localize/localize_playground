@@ -79,6 +79,6 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [ ] **Port the adversarial tests** — from both visualizers' test suites. Landed: `InputsRoutesTest` (every Inputs page and old path with hostile locales, text, amounts, categories and parameter shapes) and `AtomSafetyTest` (no atom-making calls in `lib/`). The date and money pages joined the matrix with their parameter names, the formatter options with hostile steps, paddings, characters and wrong-case choices, and the plain form with hostile text and forged shapes in every posted field.
 
-* [ ] **Point the libraries' docs at the new pages** — `ex_money_input` README and integration guide, done in that repository.
+* [x] **Point the libraries' docs at the new pages** — `ex_money_input` README and integration guide, done in that repository. Landed 2026-12-10 in `money_input` (uncommitted there, `CHANGELOG` v0.4.1 Unreleased): the README, the guide's section 8 (now a list of the five pages) and the `Money.Input` moduledoc link `playground.elixir-localize.com/inputs/money`; the local-mount instructions for the retired app are gone. The links resolve once the playground is deployed.
 
 * [ ] **Retire the two apps** — for Kip: point inputs.elixir-localize.com and elixir-money-input.fly.dev at `localize-playground`, destroy the two fly apps, set both repositories' `STATUS.md` to `archived` and archive them on GitHub.
