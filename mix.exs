@@ -26,14 +26,9 @@ defmodule LocalizePlayground.MixProject do
 
   defp deps do
     [
-      # Unreleased: Localize 1.13.0 (percent and per-mille parsing, the
-      # `:permille` format) and localize_number_inputs 0.4.0 (the percent
-      # input) are local checkouts until they are published. Switch both back
-      # to hex requirements, `{:localize, "~> 1.13"}` and
-      # `{:localize_number_inputs, "~> 0.4"}`, once they are, and remove the
-      # sibling-directory NODE_PATH entry in config/config.exs.
-      {:localize, path: "../localize", override: true},
-      {:localize_number_inputs, path: "../localize_number_inputs"},
+      {:localize, "~> 1.14"},
+      # The percent input and the unit picker arrive in 0.4.
+      {:localize_number_inputs, "~> 0.4"},
       # `Localize.Inputs.ValidationError` is matched on the Inputs page.
       {:localize_inputs_core, "~> 0.3"},
       {:localize_web, "~> 1.7"},

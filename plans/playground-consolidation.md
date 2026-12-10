@@ -62,9 +62,9 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 ## Tasks
 
-* [ ] **Move to hex releases** — `localize ~> 1.14` and `localize_number_inputs ~> 0.4`, no `NODE_PATH` sibling entry. Blocked on `localize_number_inputs 0.4.0`.
+* [x] **Move to hex releases** — `localize ~> 1.14` and `localize_number_inputs ~> 0.4`, no `NODE_PATH` sibling entry. Landed 2026-12-10, with the Docker image moved to Elixir 1.20.5 on OTP 29.2 to match `mix.exs`.
 
-* [ ] **Add the date and money dependencies and hooks** — `localize_datetime_inputs`, `ex_money_input`, `ex_money` at their latest releases, and their hooks in the esbuild bundle. Blocked on the next `ex_money_input` release.
+* [ ] **Add the date and money dependencies and hooks** — `localize_datetime_inputs`, `ex_money_input`, `ex_money` at their latest releases, and their hooks in the esbuild bundle. `ex_money_input` 0.4.0 and `localize_datetime_inputs` 0.4.0 are on hex.
 
 * [ ] **Inputs section with four families** — sub-navigation and the Number, Date, Unit and Money input pages, ported from the two visualizers. Landed: `/inputs` redirects to `/inputs/number`, the sub-navigation, the Number page (`Inputs.NumberLive`) and the Unit page (`Inputs.UnitLive`, with the `UnitPicker` hook and the component stylesheet). The Date and Money pages wait on the second task's dependencies.
 
