@@ -198,6 +198,7 @@ msgstr "Mẫu CLDR; bao các chữ viết bằng dấu nháy đơn."
 
 #: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
+#: lib/localize_playground_web/live/inputs/date_live.ex:291
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
 msgid "Calendar"
@@ -287,6 +288,8 @@ msgstr "Ngày (YYYY-MM-DD)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
@@ -303,7 +306,7 @@ msgstr "Lỗi:"
 msgid "Family"
 msgstr "Họ"
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:133
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -377,11 +380,13 @@ msgstr "Mã ISO 4217"
 msgid "Input mode"
 msgstr "Chế độ nhập"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
+#: lib/localize_playground_web/components/inputs_components.ex:134
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
+#: lib/localize_playground_web/live/inputs/date_live.ex:284
+#: lib/localize_playground_web/live/inputs/money_live.ex:278
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
@@ -717,7 +722,10 @@ msgstr "Định dạng tiền tệ"
 msgid "Custom script-reordering list."
 msgstr "Danh sách sắp xếp lại hệ chữ viết tùy chỉnh."
 
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/dates_live.ex:19
+#: lib/localize_playground_web/live/inputs/date_live.ex:333
+#: lib/localize_playground_web/live/inputs/date_live.ex:375
 #, elixir-autogen, icu-format
 msgid "Date"
 msgstr "Ngày"
@@ -963,6 +971,9 @@ msgstr "Dấu cộng"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "Đặt chữ hoa hay chữ thường lên trước — upper / lower / false."
 
+#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/live/inputs/date_live.ex:347
+#: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
 #, elixir-autogen, icu-format
 msgid "Range"
@@ -1532,7 +1543,7 @@ msgstr "Imperial Anh"
 msgid "US customary"
 msgstr "Thông dụng Mỹ"
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2537,6 +2548,8 @@ msgstr "Số chữ số có nghĩa tối thiểu"
 msgid "Number input"
 msgstr "Ô nhập số"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:403
+#: lib/localize_playground_web/live/inputs/date_live.ex:419
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
@@ -2564,6 +2577,7 @@ msgstr "Chỉ định dạng khoa học"
 msgid "Sign display"
 msgstr "Hiển thị dấu"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:357
 #: lib/localize_playground_web/live/inputs/number_live.ex:303
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
@@ -2575,6 +2589,7 @@ msgstr "Đã gửi"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "Trường chứa con số, 45 cho 45%, và trình phân tích trả về phân số, 0.45. Ký hiệu được đặt theo mẫu phần trăm của ngôn ngữ vùng. Dán 45% sẽ đặt 45 vào trường."
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
@@ -2585,6 +2600,9 @@ msgstr "Các trường hiển thị bằng en."
 msgid "Trailing zero display"
 msgstr "Hiển thị số 0 ở cuối"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:408
+#: lib/localize_playground_web/live/inputs/date_live.ex:424
+#: lib/localize_playground_web/live/inputs/money_live.ex:368
 #: lib/localize_playground_web/live/inputs/number_live.ex:310
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
@@ -2622,6 +2640,7 @@ msgstr "Các loại ô nhập"
 msgid "Locale and category"
 msgstr "Ngôn ngữ vùng và danh mục"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #, elixir-autogen, icu-format
 msgid "The field renders in en."
@@ -2652,6 +2671,7 @@ msgstr "không có đơn vị nào được tạo cho đến khi số lượng �
 msgid "(empty)"
 msgstr "(trống)"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:322
 #: lib/localize_playground_web/live/inputs/tables_live.ex:226
 #, elixir-autogen, icu-format
 msgid "Amount"
@@ -2672,6 +2692,7 @@ msgstr "Định dạng theo mọi ngôn ngữ vùng"
 msgid "Cross-locale parsing"
 msgstr "Phân tích theo mọi ngôn ngữ vùng"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:364
 #: lib/localize_playground_web/live/inputs/tables_live.ex:251
 #, elixir-autogen, icu-format
 msgid "Formatted"
@@ -2692,7 +2713,8 @@ msgstr "Nhóm"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "Ở dạng chuẩn: dấu chấm làm dấu thập phân và không nhóm chữ số, ví dụ 1234567.89."
 
-#: lib/localize_playground_web/components/inputs_components.ex:129
+#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:140
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "Ô nhập"
@@ -2712,7 +2734,7 @@ msgstr "Dấu trừ"
 msgid "Pages"
 msgstr "Trang"
 
-#: lib/localize_playground_web/components/inputs_components.ex:130
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "Phân tích"
@@ -2751,3 +2773,136 @@ msgstr "Những gì {$function} cung cấp cho hook của ô nhập ở mỗi ng
 #, elixir-autogen, icu-format
 msgid "The amount has more digits than Decimal reads, so nothing is formatted."
 msgstr "Số tiền có nhiều chữ số hơn mức Decimal đọc được nên không định dạng gì cả."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:459
+#, elixir-autogen, icu-format
+msgid "A LiveComponent that draws its grid on the server in the calendar's own months, so Hebrew leap months, Islamic month ends and Persian Esfand come out right. Pick a day, then read the selection."
+msgstr "Một LiveComponent vẽ lưới trên máy chủ theo các tháng của chính lịch đó, nên tháng nhuận Do Thái, ngày cuối tháng Hồi giáo và tháng Esfand của lịch Ba Tư đều hiển thị đúng. Chọn một ngày rồi đọc lựa chọn."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:447
+#, elixir-autogen, icu-format
+msgid "A text field in the locale's date format with a popup grid. The grid follows the Gregorian months and takes its labels from the browser's Intl.DateTimeFormat in the chosen calendar. The field submits the text and an ISO 8601 carrier."
+msgstr "Một trường văn bản theo định dạng ngày của ngôn ngữ vùng, kèm lưới bật lên. Lưới theo các tháng Gregory và lấy nhãn từ Intl.DateTimeFormat của trình duyệt trong lịch đã chọn. Trường gửi văn bản và một giá trị ISO 8601 đi kèm."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:274
+#, elixir-autogen, icu-format
+msgid "An amount field formatted as you type in the locale's number format, with the currency's symbol beside it. With the picker on, the symbol opens a searchable list of currencies. The field submits the amount and the currency code."
+msgstr "Một trường số tiền được định dạng khi gõ theo định dạng số của ngôn ngữ vùng, có ký hiệu tiền tệ bên cạnh. Khi bật bộ chọn, ký hiệu mở danh sách tiền tệ có thể tìm kiếm. Trường gửi số tiền và mã tiền tệ."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:359
+#, elixir-autogen, icu-format
+msgid "Cast"
+msgstr "Chuyển đổi"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:309
+#: lib/localize_playground_web/live/inputs/money_live.ex:319
+#, elixir-autogen, icu-format
+msgid "Component"
+msgstr "Thành phần"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:431
+#, elixir-autogen, icu-format
+msgid "Date input"
+msgstr "Trường ngày"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:435
+#, elixir-autogen, icu-format
+msgid "Date range input"
+msgstr "Trường khoảng ngày"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:439
+#, elixir-autogen, icu-format
+msgid "Date range picker"
+msgstr "Bộ chọn khoảng ngày"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:285
+#, elixir-autogen, icu-format
+msgid "Default currency"
+msgstr "Tiền tệ mặc định"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:311
+#, elixir-autogen, icu-format
+msgid "Embed the currency picker in the field"
+msgstr "Nhúng bộ chọn tiền tệ vào trường"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:398
+#, elixir-autogen, icu-format
+msgid "ISO carrier"
+msgstr "Giá trị ISO đi kèm"
+
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#, elixir-autogen, icu-format
+msgid "Money"
+msgstr "Tiền"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:272
+#, elixir-autogen, icu-format
+msgid "Money input"
+msgstr "Trường tiền"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:366
+#, elixir-autogen, icu-format
+msgid "Number only"
+msgstr "Chỉ phần số"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:455
+#, elixir-autogen, icu-format
+msgid "One popup for the whole range: the first click sets the start, the second the end, and a third starts again."
+msgstr "Một cửa sổ bật lên cho cả khoảng: lần nhấp đầu đặt ngày bắt đầu, lần thứ hai đặt ngày kết thúc, và lần thứ ba bắt đầu lại."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:297
+#, elixir-autogen, icu-format
+msgid "Preferred currencies"
+msgstr "Tiền tệ ưu tiên"
+
+#: lib/localize_playground_web/components/inputs_components.ex:142
+#, elixir-autogen, icu-format
+msgid "Range picker"
+msgstr "Bộ chọn khoảng"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:315
+#, elixir-autogen, icu-format
+msgid "Read the selection"
+msgstr "Đọc lựa chọn"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:340
+#, elixir-autogen, icu-format
+msgid "Resolved locale data"
+msgstr "Dữ liệu ngôn ngữ vùng đã xác định"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:443
+#, elixir-autogen, icu-format
+msgid "Server-rendered date grid"
+msgstr "Lưới ngày vẽ trên máy chủ"
+
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#, elixir-autogen, icu-format
+msgid "Server-rendered grid"
+msgstr "Lưới từ máy chủ"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:396
+#: lib/localize_playground_web/live/inputs/date_live.ex:417
+#, elixir-autogen, icu-format
+msgid "Submitted text"
+msgstr "Văn bản đã gửi"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:451
+#, elixir-autogen, icu-format
+msgid "Two date fields, each with its own popup, submitted as the name suffixed _from and _to with an ISO 8601 carrier for each."
+msgstr "Hai trường ngày, mỗi trường có cửa sổ bật lên riêng, được gửi bằng tên kèm hậu tố _from và _to cùng một giá trị ISO 8601 đi kèm cho mỗi trường."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:336
+#, elixir-autogen, icu-format
+msgid "Type an amount to see what the server reads."
+msgstr "Gõ một số tiền để xem máy chủ đọc được gì."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:342
+#, elixir-autogen, icu-format
+msgid "What Money.Input.Currency.currency_for_locale/2 returns for this locale and currency: the data the hook reads from the field's data attributes."
+msgstr "Những gì Money.Input.Currency.currency_for_locale/2 trả về cho ngôn ngữ vùng và tiền tệ này: dữ liệu mà hook đọc từ các thuộc tính data của trường."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:319
+#: lib/localize_playground_web/live/inputs/money_live.ex:335
+#, elixir-autogen, icu-format
+msgid "What the server reads"
+msgstr "Máy chủ đọc được gì"

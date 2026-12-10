@@ -198,6 +198,7 @@ msgstr "CLDR 模式;用单引号包围文字字面。"
 
 #: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
+#: lib/localize_playground_web/live/inputs/date_live.ex:291
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
 msgid "Calendar"
@@ -287,6 +288,8 @@ msgstr "日期 (YYYY-MM-DD)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
@@ -303,7 +306,7 @@ msgstr "错误:"
 msgid "Family"
 msgstr "系列"
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:133
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -377,11 +380,13 @@ msgstr "ISO 4217 代码"
 msgid "Input mode"
 msgstr "输入模式"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
+#: lib/localize_playground_web/components/inputs_components.ex:134
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
+#: lib/localize_playground_web/live/inputs/date_live.ex:284
+#: lib/localize_playground_web/live/inputs/money_live.ex:278
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
@@ -717,7 +722,10 @@ msgstr "货币格式"
 msgid "Custom script-reordering list."
 msgstr "自定义文字重排列表。"
 
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/dates_live.ex:19
+#: lib/localize_playground_web/live/inputs/date_live.ex:333
+#: lib/localize_playground_web/live/inputs/date_live.ex:375
 #, elixir-autogen, icu-format
 msgid "Date"
 msgstr "日期"
@@ -963,6 +971,9 @@ msgstr "加号"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "将大写还是小写排在前面 —— upper / lower / false。"
 
+#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/live/inputs/date_live.ex:347
+#: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
 #, elixir-autogen, icu-format
 msgid "Range"
@@ -1532,7 +1543,7 @@ msgstr "英制"
 msgid "US customary"
 msgstr "美制"
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2537,6 +2548,8 @@ msgstr "最小有效位数"
 msgid "Number input"
 msgstr "数字输入"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:403
+#: lib/localize_playground_web/live/inputs/date_live.ex:419
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
@@ -2564,6 +2577,7 @@ msgstr "仅科学计数格式"
 msgid "Sign display"
 msgstr "符号显示"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:357
 #: lib/localize_playground_web/live/inputs/number_live.ex:303
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
@@ -2575,6 +2589,7 @@ msgstr "提交值"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "字段中保存数值（45% 对应 45），解析器返回分数 0.45。符号按区域设置的百分比模式放置。粘贴 45% 会在字段中填入 45。"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
@@ -2585,6 +2600,9 @@ msgstr "字段以 en 呈现。"
 msgid "Trailing zero display"
 msgstr "尾随零显示"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:408
+#: lib/localize_playground_web/live/inputs/date_live.ex:424
+#: lib/localize_playground_web/live/inputs/money_live.ex:368
 #: lib/localize_playground_web/live/inputs/number_live.ex:310
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
@@ -2622,6 +2640,7 @@ msgstr "输入类型"
 msgid "Locale and category"
 msgstr "区域设置和类别"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #, elixir-autogen, icu-format
 msgid "The field renders in en."
@@ -2652,6 +2671,7 @@ msgstr "在数量解析为数字并选择单位之前,不会构建单位"
 msgid "(empty)"
 msgstr "(空)"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:322
 #: lib/localize_playground_web/live/inputs/tables_live.ex:226
 #, elixir-autogen, icu-format
 msgid "Amount"
@@ -2672,6 +2692,7 @@ msgstr "跨区域设置格式化"
 msgid "Cross-locale parsing"
 msgstr "跨区域设置解析"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:364
 #: lib/localize_playground_web/live/inputs/tables_live.ex:251
 #, elixir-autogen, icu-format
 msgid "Formatted"
@@ -2692,7 +2713,8 @@ msgstr "分组符"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "采用规范形式:以句点作小数分隔符,不分组,例如 1234567.89。"
 
-#: lib/localize_playground_web/components/inputs_components.ex:129
+#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:140
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "输入"
@@ -2712,7 +2734,7 @@ msgstr "负号"
 msgid "Pages"
 msgstr "页面"
 
-#: lib/localize_playground_web/components/inputs_components.ex:130
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "解析"
@@ -2751,3 +2773,136 @@ msgstr "{$function} 为每个区域设置提供给输入钩子的内容。"
 #, elixir-autogen, icu-format
 msgid "The amount has more digits than Decimal reads, so nothing is formatted."
 msgstr "金额的位数超过 Decimal 能读取的位数,因此不进行格式化。"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:459
+#, elixir-autogen, icu-format
+msgid "A LiveComponent that draws its grid on the server in the calendar's own months, so Hebrew leap months, Islamic month ends and Persian Esfand come out right. Pick a day, then read the selection."
+msgstr "一个在服务器上按日历自身的月份绘制网格的 LiveComponent，因此希伯来历闰月、伊斯兰历月末和波斯历的埃斯凡德月都能正确显示。选择一天，然后读取所选内容。"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:447
+#, elixir-autogen, icu-format
+msgid "A text field in the locale's date format with a popup grid. The grid follows the Gregorian months and takes its labels from the browser's Intl.DateTimeFormat in the chosen calendar. The field submits the text and an ISO 8601 carrier."
+msgstr "采用区域设置日期格式的文本字段，带弹出网格。网格按公历月份排列，并在所选日历中从浏览器的 Intl.DateTimeFormat 获取标签。该字段提交文本和一个 ISO 8601 附带值。"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:274
+#, elixir-autogen, icu-format
+msgid "An amount field formatted as you type in the locale's number format, with the currency's symbol beside it. With the picker on, the symbol opens a searchable list of currencies. The field submits the amount and the currency code."
+msgstr "在输入时按区域设置数字格式进行格式化的金额字段，旁边显示货币符号。启用选择器后，点击符号会打开可搜索的货币列表。该字段提交金额和货币代码。"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:359
+#, elixir-autogen, icu-format
+msgid "Cast"
+msgstr "转换"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:309
+#: lib/localize_playground_web/live/inputs/money_live.ex:319
+#, elixir-autogen, icu-format
+msgid "Component"
+msgstr "组件"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:431
+#, elixir-autogen, icu-format
+msgid "Date input"
+msgstr "日期输入"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:435
+#, elixir-autogen, icu-format
+msgid "Date range input"
+msgstr "日期范围输入"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:439
+#, elixir-autogen, icu-format
+msgid "Date range picker"
+msgstr "日期范围选择器"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:285
+#, elixir-autogen, icu-format
+msgid "Default currency"
+msgstr "默认货币"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:311
+#, elixir-autogen, icu-format
+msgid "Embed the currency picker in the field"
+msgstr "在字段中嵌入货币选择器"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:398
+#, elixir-autogen, icu-format
+msgid "ISO carrier"
+msgstr "ISO 附带值"
+
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#, elixir-autogen, icu-format
+msgid "Money"
+msgstr "货币金额"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:272
+#, elixir-autogen, icu-format
+msgid "Money input"
+msgstr "金额输入"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:366
+#, elixir-autogen, icu-format
+msgid "Number only"
+msgstr "仅数字"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:455
+#, elixir-autogen, icu-format
+msgid "One popup for the whole range: the first click sets the start, the second the end, and a third starts again."
+msgstr "整个范围只用一个弹出窗口：第一次点击设定开始，第二次设定结束，第三次重新开始。"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:297
+#, elixir-autogen, icu-format
+msgid "Preferred currencies"
+msgstr "首选货币"
+
+#: lib/localize_playground_web/components/inputs_components.ex:142
+#, elixir-autogen, icu-format
+msgid "Range picker"
+msgstr "范围选择器"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:315
+#, elixir-autogen, icu-format
+msgid "Read the selection"
+msgstr "读取所选内容"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:340
+#, elixir-autogen, icu-format
+msgid "Resolved locale data"
+msgstr "解析后的区域设置数据"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:443
+#, elixir-autogen, icu-format
+msgid "Server-rendered date grid"
+msgstr "服务器绘制的日期网格"
+
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#, elixir-autogen, icu-format
+msgid "Server-rendered grid"
+msgstr "服务器网格"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:396
+#: lib/localize_playground_web/live/inputs/date_live.ex:417
+#, elixir-autogen, icu-format
+msgid "Submitted text"
+msgstr "提交的文本"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:451
+#, elixir-autogen, icu-format
+msgid "Two date fields, each with its own popup, submitted as the name suffixed _from and _to with an ISO 8601 carrier for each."
+msgstr "两个日期字段，各有自己的弹出窗口，以名称加 _from 和 _to 后缀提交，每个都带一个 ISO 8601 附带值。"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:336
+#, elixir-autogen, icu-format
+msgid "Type an amount to see what the server reads."
+msgstr "输入金额即可查看服务器读取的内容。"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:342
+#, elixir-autogen, icu-format
+msgid "What Money.Input.Currency.currency_for_locale/2 returns for this locale and currency: the data the hook reads from the field's data attributes."
+msgstr "Money.Input.Currency.currency_for_locale/2 针对此区域设置和货币返回的内容：钩子从字段的 data 属性中读取的数据。"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:319
+#: lib/localize_playground_web/live/inputs/money_live.ex:335
+#, elixir-autogen, icu-format
+msgid "What the server reads"
+msgstr "服务器读取的内容"

@@ -66,7 +66,7 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [x] **Add the date and money dependencies and hooks** — `localize_datetime_inputs`, `ex_money_input`, `ex_money` at their latest releases, and their hooks in the esbuild bundle. Landed 2026-12-10: 0.4.0, 0.4.0 and 6.4.0, all six hooks registered, the two stylesheets served and the `--mi-*` tokens mapped to the palette, and ex_money's exchange-rate service off. The date hooks are imported from `deps/` by path until a `localize_datetime_inputs` release ships its `package.json`.
 
-* [ ] **Inputs section with four families** — sub-navigation and the Number, Date, Unit and Money input pages, ported from the two visualizers. Landed: `/inputs` redirects to `/inputs/number`, the sub-navigation, the Number page (`Inputs.NumberLive`) and the Unit page (`Inputs.UnitLive`, with the `UnitPicker` hook and the component stylesheet). The Date and Money pages wait on the second task's dependencies.
+* [x] **Inputs section with four families** — sub-navigation and the Number, Date, Unit and Money input pages, ported from the two visualizers. Landed 2026-12-10: `Inputs.NumberLive`, `Inputs.UnitLive`, `Inputs.DateLive` (input, range, range picker and the server-rendered `DatePickerLive` grid, with a calendar picker) and `Inputs.MoneyLive` (locale, default currency, embedded picker and preferred currencies). The range picker loses its popup after the first click in a `phx-change` form, a `localize_datetime_inputs` defect.
 
 * [ ] **Shared parse, format and locale tables** — one implementation with number and money modes, including the money currency table. Landed: `Inputs.TablesLive` at `/inputs/number/parse`, `/format` and `/locale`, keyed by live action so the money mode adds routes, with the text kept in the URL. The money mode waits on the second task.
 
@@ -74,9 +74,9 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [ ] **Plain-form page** — `/inputs/form`, controller-rendered, one input of each family.
 
-* [ ] **Redirects for the old paths** — every row of the URL map, with a test each. Landed: `/number`, `/number/input`, `/number/parse`, `/number/format`, `/number/locale`, `/unit` and `/unit/input`, each tested with and without a query string. The date and money rows wait on their pages.
+* [ ] **Redirects for the old paths** — every row of the URL map, with a test each. Landed: `/number`, `/number/input`, `/number/parse`, `/number/format`, `/number/locale`, `/unit` and `/unit/input`, each tested with and without a query string. Then `/date`, `/date/input`, `/date/range`, `/date/range-picker`, `/date/live`, `/money` and `/money/input`. `money_input_playground`'s own `/input`, `/parse`, `/format` and `/locale` move with the money tables.
 
-* [ ] **Port the adversarial tests** — from both visualizers' test suites. Landed: `InputsRoutesTest` (every Inputs page and old path with hostile locales, text, amounts, categories and parameter shapes) and `AtomSafetyTest` (no atom-making calls in `lib/`). The money and date routes and the formatter-option cases join with their pages.
+* [ ] **Port the adversarial tests** — from both visualizers' test suites. Landed: `InputsRoutesTest` (every Inputs page and old path with hostile locales, text, amounts, categories and parameter shapes) and `AtomSafetyTest` (no atom-making calls in `lib/`). The date and money pages joined the matrix with their parameter names; the formatter-option cases join with that form.
 
 * [ ] **Point the libraries' docs at the new pages** — `ex_money_input` README and integration guide, done in that repository.
 

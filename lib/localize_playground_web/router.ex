@@ -34,6 +34,11 @@ defmodule LocalizePlaygroundWeb.Router do
     live("/inputs/number/parse", Inputs.TablesLive, :inputs_number_parse)
     live("/inputs/number/format", Inputs.TablesLive, :inputs_number_format)
     live("/inputs/number/locale", Inputs.TablesLive, :inputs_number_locale)
+    live("/inputs/date", Inputs.DateLive, :inputs_date)
+    live("/inputs/date/range", Inputs.DateLive, :inputs_date_range)
+    live("/inputs/date/range-picker", Inputs.DateLive, :inputs_date_range_picker)
+    live("/inputs/date/live", Inputs.DateLive, :inputs_date_live)
+    live("/inputs/money", Inputs.MoneyLive, :inputs_money)
     live("/inputs/unit", Inputs.UnitLive, :inputs_unit)
 
     # The pages of the retired localize_inputs_playground, so its links
@@ -44,6 +49,17 @@ defmodule LocalizePlaygroundWeb.Router do
     get("/number/parse", RedirectController, :show, assigns: %{to: "/inputs/number/parse"})
     get("/number/format", RedirectController, :show, assigns: %{to: "/inputs/number/format"})
     get("/number/locale", RedirectController, :show, assigns: %{to: "/inputs/number/locale"})
+    get("/date", RedirectController, :show, assigns: %{to: "/inputs/date"})
+    get("/date/input", RedirectController, :show, assigns: %{to: "/inputs/date"})
+    get("/date/range", RedirectController, :show, assigns: %{to: "/inputs/date/range"})
+
+    get("/date/range-picker", RedirectController, :show,
+      assigns: %{to: "/inputs/date/range-picker"}
+    )
+
+    get("/date/live", RedirectController, :show, assigns: %{to: "/inputs/date/live"})
+    get("/money", RedirectController, :show, assigns: %{to: "/inputs/money"})
+    get("/money/input", RedirectController, :show, assigns: %{to: "/inputs/money"})
     get("/unit", RedirectController, :show, assigns: %{to: "/inputs/unit"})
     get("/unit/input", RedirectController, :show, assigns: %{to: "/inputs/unit"})
     live("/dates", DatesLive, :dates)

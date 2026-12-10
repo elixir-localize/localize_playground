@@ -13,6 +13,13 @@ defmodule LocalizePlaygroundWeb.RedirectControllerTest do
     {"/number/parse", "/inputs/number/parse"},
     {"/number/format", "/inputs/number/format"},
     {"/number/locale", "/inputs/number/locale"},
+    {"/date", "/inputs/date"},
+    {"/date/input", "/inputs/date"},
+    {"/date/range", "/inputs/date/range"},
+    {"/date/range-picker", "/inputs/date/range-picker"},
+    {"/date/live", "/inputs/date/live"},
+    {"/money", "/inputs/money"},
+    {"/money/input", "/inputs/money"},
     {"/unit", "/inputs/unit"},
     {"/unit/input", "/inputs/unit"}
   ]

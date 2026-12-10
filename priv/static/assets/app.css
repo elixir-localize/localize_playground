@@ -1694,3 +1694,4 @@ nav.lp-subtabs-pages { margin-block-start: calc(-1 * var(--lp-space-sm)); }
 .lp-input-table td:first-child code { color: var(--lp-text-dim); }
 .lp-input-symbol { padding-inline: 4px; border: 1px solid var(--lp-border); border-radius: var(--lp-radius-sm); white-space: pre; }
 .lp-input-table td.lp-input-failed { color: var(--lp-fail); }
+.lp-input-actions { margin-block-start: var(--lp-space-md); }

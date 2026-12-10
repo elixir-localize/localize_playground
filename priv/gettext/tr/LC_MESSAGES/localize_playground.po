@@ -198,6 +198,7 @@ msgstr "CLDR deseni; değişmezleri tek tırnak ile alıntılayın."
 
 #: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
+#: lib/localize_playground_web/live/inputs/date_live.ex:291
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
 msgid "Calendar"
@@ -287,6 +288,8 @@ msgstr "Tarih (YYYY-AA-GG)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
@@ -303,7 +306,7 @@ msgstr "Hata:"
 msgid "Family"
 msgstr "Aile"
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:133
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -377,11 +380,13 @@ msgstr "ISO 4217 kodu"
 msgid "Input mode"
 msgstr "Giriş modu"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
+#: lib/localize_playground_web/components/inputs_components.ex:134
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
+#: lib/localize_playground_web/live/inputs/date_live.ex:284
+#: lib/localize_playground_web/live/inputs/money_live.ex:278
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
@@ -717,7 +722,10 @@ msgstr "Para birimi biçimi"
 msgid "Custom script-reordering list."
 msgstr "Özel yazı sistemi yeniden sıralama listesi."
 
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/dates_live.ex:19
+#: lib/localize_playground_web/live/inputs/date_live.ex:333
+#: lib/localize_playground_web/live/inputs/date_live.ex:375
 #, elixir-autogen, icu-format
 msgid "Date"
 msgstr "Tarih"
@@ -963,6 +971,9 @@ msgstr "Artı işareti"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "Önce büyük ya da küçük harfleri yerleştir — upper / lower / false."
 
+#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/live/inputs/date_live.ex:347
+#: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
 #, elixir-autogen, icu-format
 msgid "Range"
@@ -1532,7 +1543,7 @@ msgstr "İngiliz emperyal"
 msgid "US customary"
 msgstr "ABD geleneksel"
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2537,6 +2548,8 @@ msgstr "Min. anlamlı basamak"
 msgid "Number input"
 msgstr "Sayı girişi"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:403
+#: lib/localize_playground_web/live/inputs/date_live.ex:419
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
@@ -2564,6 +2577,7 @@ msgstr "Yalnızca bilimsel biçimler"
 msgid "Sign display"
 msgstr "İşaret gösterimi"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:357
 #: lib/localize_playground_web/live/inputs/number_live.ex:303
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
@@ -2575,6 +2589,7 @@ msgstr "Gönderilen"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "Alan rakamı tutar, %45 için 45, ve ayrıştırıcı kesri döndürür, 0.45. İşaret, yerel ayarın yüzde kalıbına göre yerleştirilir. %45 yapıştırmak alana 45 koyar."
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
@@ -2585,6 +2600,9 @@ msgstr "Alanlar en dilinde gösterilir."
 msgid "Trailing zero display"
 msgstr "Sondaki sıfırların gösterimi"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:408
+#: lib/localize_playground_web/live/inputs/date_live.ex:424
+#: lib/localize_playground_web/live/inputs/money_live.ex:368
 #: lib/localize_playground_web/live/inputs/number_live.ex:310
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
@@ -2622,6 +2640,7 @@ msgstr "Giriş türleri"
 msgid "Locale and category"
 msgstr "Yerel ayar ve kategori"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #, elixir-autogen, icu-format
 msgid "The field renders in en."
@@ -2652,6 +2671,7 @@ msgstr "miktar bir sayı olarak ayrıştırılıp bir birim seçilene kadar biri
 msgid "(empty)"
 msgstr "(boş)"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:322
 #: lib/localize_playground_web/live/inputs/tables_live.ex:226
 #, elixir-autogen, icu-format
 msgid "Amount"
@@ -2672,6 +2692,7 @@ msgstr "Yerel ayarlar arasında biçimlendirme"
 msgid "Cross-locale parsing"
 msgstr "Yerel ayarlar arasında ayrıştırma"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:364
 #: lib/localize_playground_web/live/inputs/tables_live.ex:251
 #, elixir-autogen, icu-format
 msgid "Formatted"
@@ -2692,7 +2713,8 @@ msgstr "Gruplama"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "Kanonik biçimde: ondalık ayırıcı olarak nokta ve gruplama olmadan, örneğin 1234567.89."
 
-#: lib/localize_playground_web/components/inputs_components.ex:129
+#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:140
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "Giriş"
@@ -2712,7 +2734,7 @@ msgstr "Eksi işareti"
 msgid "Pages"
 msgstr "Sayfalar"
 
-#: lib/localize_playground_web/components/inputs_components.ex:130
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "Ayrıştır"
@@ -2751,3 +2773,136 @@ msgstr "{$function} işlevinin her yerel ayar için giriş kancasına verdiği."
 #, elixir-autogen, icu-format
 msgid "The amount has more digits than Decimal reads, so nothing is formatted."
 msgstr "Tutarda Decimal'in okuyabildiğinden fazla basamak var, bu yüzden hiçbir şey biçimlendirilmez."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:459
+#, elixir-autogen, icu-format
+msgid "A LiveComponent that draws its grid on the server in the calendar's own months, so Hebrew leap months, Islamic month ends and Persian Esfand come out right. Pick a day, then read the selection."
+msgstr "Izgarasını sunucuda takvimin kendi aylarıyla çizen bir LiveComponent; böylece İbrani artık ayları, Hicri ay sonları ve Fars takvimindeki Esfend doğru çıkar. Bir gün seçin, ardından seçimi okuyun."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:447
+#, elixir-autogen, icu-format
+msgid "A text field in the locale's date format with a popup grid. The grid follows the Gregorian months and takes its labels from the browser's Intl.DateTimeFormat in the chosen calendar. The field submits the text and an ISO 8601 carrier."
+msgstr "Yerel ayarın tarih biçiminde, açılır ızgaralı bir metin alanı. Izgara Miladi ayları izler ve etiketlerini seçilen takvimde tarayıcının Intl.DateTimeFormat'ından alır. Alan metni ve bir ISO 8601 eşlik değerini gönderir."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:274
+#, elixir-autogen, icu-format
+msgid "An amount field formatted as you type in the locale's number format, with the currency's symbol beside it. With the picker on, the symbol opens a searchable list of currencies. The field submits the amount and the currency code."
+msgstr "Yazarken yerel ayarın sayı biçiminde biçimlenen, yanında para birimi simgesi olan bir tutar alanı. Seçici açıkken simge, aranabilir bir para birimi listesi açar. Alan tutarı ve para birimi kodunu gönderir."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:359
+#, elixir-autogen, icu-format
+msgid "Cast"
+msgstr "Dönüştürme"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:309
+#: lib/localize_playground_web/live/inputs/money_live.ex:319
+#, elixir-autogen, icu-format
+msgid "Component"
+msgstr "Bileşen"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:431
+#, elixir-autogen, icu-format
+msgid "Date input"
+msgstr "Tarih girişi"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:435
+#, elixir-autogen, icu-format
+msgid "Date range input"
+msgstr "Tarih aralığı girişi"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:439
+#, elixir-autogen, icu-format
+msgid "Date range picker"
+msgstr "Tarih aralığı seçici"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:285
+#, elixir-autogen, icu-format
+msgid "Default currency"
+msgstr "Varsayılan para birimi"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:311
+#, elixir-autogen, icu-format
+msgid "Embed the currency picker in the field"
+msgstr "Para birimi seçiciyi alana yerleştir"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:398
+#, elixir-autogen, icu-format
+msgid "ISO carrier"
+msgstr "ISO eşlik değeri"
+
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#, elixir-autogen, icu-format
+msgid "Money"
+msgstr "Para"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:272
+#, elixir-autogen, icu-format
+msgid "Money input"
+msgstr "Para girişi"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:366
+#, elixir-autogen, icu-format
+msgid "Number only"
+msgstr "Yalnızca sayı"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:455
+#, elixir-autogen, icu-format
+msgid "One popup for the whole range: the first click sets the start, the second the end, and a third starts again."
+msgstr "Tüm aralık için tek bir açılır pencere: ilk tıklama başlangıcı, ikincisi bitişi belirler, üçüncüsü yeniden başlar."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:297
+#, elixir-autogen, icu-format
+msgid "Preferred currencies"
+msgstr "Tercih edilen para birimleri"
+
+#: lib/localize_playground_web/components/inputs_components.ex:142
+#, elixir-autogen, icu-format
+msgid "Range picker"
+msgstr "Aralık seçici"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:315
+#, elixir-autogen, icu-format
+msgid "Read the selection"
+msgstr "Seçimi oku"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:340
+#, elixir-autogen, icu-format
+msgid "Resolved locale data"
+msgstr "Çözümlenen yerel ayar verileri"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:443
+#, elixir-autogen, icu-format
+msgid "Server-rendered date grid"
+msgstr "Sunucuda çizilen tarih ızgarası"
+
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#, elixir-autogen, icu-format
+msgid "Server-rendered grid"
+msgstr "Sunucu ızgarası"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:396
+#: lib/localize_playground_web/live/inputs/date_live.ex:417
+#, elixir-autogen, icu-format
+msgid "Submitted text"
+msgstr "Gönderilen metin"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:451
+#, elixir-autogen, icu-format
+msgid "Two date fields, each with its own popup, submitted as the name suffixed _from and _to with an ISO 8601 carrier for each."
+msgstr "Her birinin kendi açılır penceresi olan iki tarih alanı; adın sonuna _from ve _to eklenerek, her biri bir ISO 8601 eşlik değeriyle gönderilir."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:336
+#, elixir-autogen, icu-format
+msgid "Type an amount to see what the server reads."
+msgstr "Sunucunun ne okuduğunu görmek için bir tutar yazın."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:342
+#, elixir-autogen, icu-format
+msgid "What Money.Input.Currency.currency_for_locale/2 returns for this locale and currency: the data the hook reads from the field's data attributes."
+msgstr "Money.Input.Currency.currency_for_locale/2 işlevinin bu yerel ayar ve para birimi için döndürdüğü: kancanın alanın data özniteliklerinden okuduğu veriler."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:319
+#: lib/localize_playground_web/live/inputs/money_live.ex:335
+#, elixir-autogen, icu-format
+msgid "What the server reads"
+msgstr "Sunucunun okuduğu"

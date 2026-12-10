@@ -25,9 +25,9 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
   ### Arguments
 
   * `assigns` holds `:current`, the family of the page being shown
-    (`:number` or `:unit`), `:page`, the page of that family
-    (`:input`, `:parse`, `:format` or `:locale`; `:input` by
-    default), and `:locale`, the locale each link carries as its
+    (`:number`, `:date`, `:money` or `:unit`), `:page`, the page of that
+    family (`:input` by default; `:parse`, `:format` and `:locale`
+    for numbers, `:range`, `:range_picker` and `:live` for dates), and `:locale`, the locale each link carries as its
     `locale` parameter.
 
   ### Returns
@@ -120,6 +120,8 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
   defp families do
     [
       {:number, ~t"Number", "/inputs/number"},
+      {:date, ~t"Date", "/inputs/date"},
+      {:money, ~t"Money", "/inputs/money"},
       {:unit, ~t"Unit", "/inputs/unit"}
     ]
   end
@@ -130,6 +132,15 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
       {:parse, ~t"Parse", "/inputs/number/parse"},
       {:format, ~t"Format", "/inputs/number/format"},
       {:locale, ~t"Locale", "/inputs/number/locale"}
+    ]
+  end
+
+  defp family_pages(:date) do
+    [
+      {:input, ~t"Input", "/inputs/date"},
+      {:range, ~t"Range", "/inputs/date/range"},
+      {:range_picker, ~t"Range picker", "/inputs/date/range-picker"},
+      {:live, ~t"Server-rendered grid", "/inputs/date/live"}
     ]
   end
 

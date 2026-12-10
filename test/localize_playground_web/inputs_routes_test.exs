@@ -16,9 +16,11 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
 
   @endpoint LocalizePlaygroundWeb.Endpoint
 
-  @pages ~w(/inputs/number /inputs/unit /inputs/number/parse /inputs/number/format /inputs/number/locale)
+  @pages ~w(/inputs/number /inputs/unit /inputs/number/parse /inputs/number/format /inputs/number/locale
+             /inputs/date /inputs/date/range /inputs/date/range-picker /inputs/date/live /inputs/money)
 
-  @redirects ~w(/inputs /number /number/input /number/parse /number/format /number/locale /unit /unit/input)
+  @redirects ~w(/inputs /number /number/input /number/parse /number/format /number/locale /unit /unit/input
+                 /date /date/input /date/range /date/range-picker /date/live /money /money/input)
 
   @bad_locales [
     "",
@@ -85,7 +87,8 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
 
     test "renders with a parameter of the wrong shape" do
       for page <- @pages,
-          name <- ~w(locale ui_locale category input amount),
+          name <-
+            ~w(locale ui_locale category input amount calendar date trip trip_from event default_currency picker preferred money_input),
           shape <- @bad_shapes do
         conn = get(build_conn(), page <> "?ui_locale=en&" <> name <> shape)
 

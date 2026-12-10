@@ -198,6 +198,7 @@ msgstr "Padrão CLDR; delimite literais com apóstrofos."
 
 #: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
+#: lib/localize_playground_web/live/inputs/date_live.ex:291
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
 msgid "Calendar"
@@ -287,6 +288,8 @@ msgstr "Data (AAAA-MM-DD)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
@@ -303,7 +306,7 @@ msgstr "Erro:"
 msgid "Family"
 msgstr "Família"
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:133
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -377,11 +380,13 @@ msgstr "Código ISO 4217"
 msgid "Input mode"
 msgstr "Modo de entrada"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
+#: lib/localize_playground_web/components/inputs_components.ex:134
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
+#: lib/localize_playground_web/live/inputs/date_live.ex:284
+#: lib/localize_playground_web/live/inputs/money_live.ex:278
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
@@ -717,7 +722,10 @@ msgstr "Formato de moeda"
 msgid "Custom script-reordering list."
 msgstr "Lista personalizada de reordenação de escritas."
 
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/dates_live.ex:19
+#: lib/localize_playground_web/live/inputs/date_live.ex:333
+#: lib/localize_playground_web/live/inputs/date_live.ex:375
 #, elixir-autogen, icu-format
 msgid "Date"
 msgstr "Data"
@@ -963,6 +971,9 @@ msgstr "Sinal de mais"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "Colocar maiúsculas ou minúsculas primeiro — upper / lower / false."
 
+#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/live/inputs/date_live.ex:347
+#: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
 #, elixir-autogen, icu-format
 msgid "Range"
@@ -1532,7 +1543,7 @@ msgstr "Imperial britânico"
 msgid "US customary"
 msgstr "Consuetudinário (EUA)"
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2537,6 +2548,8 @@ msgstr "Dígitos significativos mín."
 msgid "Number input"
 msgstr "Entrada numérica"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:403
+#: lib/localize_playground_web/live/inputs/date_live.ex:419
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
@@ -2564,6 +2577,7 @@ msgstr "Somente formatos científicos"
 msgid "Sign display"
 msgstr "Exibição do sinal"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:357
 #: lib/localize_playground_web/live/inputs/number_live.ex:303
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
@@ -2575,6 +2589,7 @@ msgstr "Enviado"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "O campo contém o número, 45 para 45%, e o analisador retorna a fração, 0.45. O sinal é posicionado conforme o padrão de porcentagem da localidade. Colar 45% coloca 45 no campo."
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
@@ -2585,6 +2600,9 @@ msgstr "Os campos são exibidos em en."
 msgid "Trailing zero display"
 msgstr "Exibição de zeros à direita"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:408
+#: lib/localize_playground_web/live/inputs/date_live.ex:424
+#: lib/localize_playground_web/live/inputs/money_live.ex:368
 #: lib/localize_playground_web/live/inputs/number_live.ex:310
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
@@ -2622,6 +2640,7 @@ msgstr "Tipos de entrada"
 msgid "Locale and category"
 msgstr "Localidade e categoria"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #, elixir-autogen, icu-format
 msgid "The field renders in en."
@@ -2652,6 +2671,7 @@ msgstr "nenhuma unidade é construída até que a quantidade seja lida como núm
 msgid "(empty)"
 msgstr "(vazio)"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:322
 #: lib/localize_playground_web/live/inputs/tables_live.ex:226
 #, elixir-autogen, icu-format
 msgid "Amount"
@@ -2672,6 +2692,7 @@ msgstr "Formatação em todas as localidades"
 msgid "Cross-locale parsing"
 msgstr "Análise em todas as localidades"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:364
 #: lib/localize_playground_web/live/inputs/tables_live.ex:251
 #, elixir-autogen, icu-format
 msgid "Formatted"
@@ -2692,7 +2713,8 @@ msgstr "Agrupamento"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "Na forma canônica: um ponto como separador decimal e sem agrupamento, como 1234567.89."
 
-#: lib/localize_playground_web/components/inputs_components.ex:129
+#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:140
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "Entrada"
@@ -2712,7 +2734,7 @@ msgstr "Sinal de menos"
 msgid "Pages"
 msgstr "Páginas"
 
-#: lib/localize_playground_web/components/inputs_components.ex:130
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "Análise"
@@ -2751,3 +2773,136 @@ msgstr "O que {$function} fornece ao hook de entrada para cada localidade."
 #, elixir-autogen, icu-format
 msgid "The amount has more digits than Decimal reads, so nothing is formatted."
 msgstr "O valor tem mais dígitos do que o Decimal lê, então nada é formatado."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:459
+#, elixir-autogen, icu-format
+msgid "A LiveComponent that draws its grid on the server in the calendar's own months, so Hebrew leap months, Islamic month ends and Persian Esfand come out right. Pick a day, then read the selection."
+msgstr "Um LiveComponent que desenha a grade no servidor com os meses do próprio calendário, para que os meses embolísmicos hebraicos, os fins de mês islâmicos e o Esfand persa saiam certos. Escolha um dia e depois leia a seleção."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:447
+#, elixir-autogen, icu-format
+msgid "A text field in the locale's date format with a popup grid. The grid follows the Gregorian months and takes its labels from the browser's Intl.DateTimeFormat in the chosen calendar. The field submits the text and an ISO 8601 carrier."
+msgstr "Um campo de texto no formato de data da localidade, com uma grade pop-up. A grade segue os meses gregorianos e obtém os rótulos do Intl.DateTimeFormat do navegador no calendário escolhido. O campo envia o texto e um valor ISO 8601 associado."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:274
+#, elixir-autogen, icu-format
+msgid "An amount field formatted as you type in the locale's number format, with the currency's symbol beside it. With the picker on, the symbol opens a searchable list of currencies. The field submits the amount and the currency code."
+msgstr "Um campo de valor formatado durante a digitação no formato numérico da localidade, com o símbolo da moeda ao lado. Com o seletor ativado, o símbolo abre uma lista de moedas pesquisável. O campo envia o valor e o código da moeda."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:359
+#, elixir-autogen, icu-format
+msgid "Cast"
+msgstr "Conversão"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:309
+#: lib/localize_playground_web/live/inputs/money_live.ex:319
+#, elixir-autogen, icu-format
+msgid "Component"
+msgstr "Componente"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:431
+#, elixir-autogen, icu-format
+msgid "Date input"
+msgstr "Campo de data"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:435
+#, elixir-autogen, icu-format
+msgid "Date range input"
+msgstr "Campo de intervalo de datas"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:439
+#, elixir-autogen, icu-format
+msgid "Date range picker"
+msgstr "Seletor de intervalo de datas"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:285
+#, elixir-autogen, icu-format
+msgid "Default currency"
+msgstr "Moeda padrão"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:311
+#, elixir-autogen, icu-format
+msgid "Embed the currency picker in the field"
+msgstr "Incorporar o seletor de moeda no campo"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:398
+#, elixir-autogen, icu-format
+msgid "ISO carrier"
+msgstr "Valor ISO associado"
+
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#, elixir-autogen, icu-format
+msgid "Money"
+msgstr "Dinheiro"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:272
+#, elixir-autogen, icu-format
+msgid "Money input"
+msgstr "Campo de dinheiro"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:366
+#, elixir-autogen, icu-format
+msgid "Number only"
+msgstr "Só o número"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:455
+#, elixir-autogen, icu-format
+msgid "One popup for the whole range: the first click sets the start, the second the end, and a third starts again."
+msgstr "Um único pop-up para todo o intervalo: o primeiro clique define o início, o segundo o fim, e um terceiro recomeça."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:297
+#, elixir-autogen, icu-format
+msgid "Preferred currencies"
+msgstr "Moedas preferidas"
+
+#: lib/localize_playground_web/components/inputs_components.ex:142
+#, elixir-autogen, icu-format
+msgid "Range picker"
+msgstr "Seletor de intervalo"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:315
+#, elixir-autogen, icu-format
+msgid "Read the selection"
+msgstr "Ler a seleção"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:340
+#, elixir-autogen, icu-format
+msgid "Resolved locale data"
+msgstr "Dados da localidade resolvidos"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:443
+#, elixir-autogen, icu-format
+msgid "Server-rendered date grid"
+msgstr "Grade de datas gerada no servidor"
+
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#, elixir-autogen, icu-format
+msgid "Server-rendered grid"
+msgstr "Grade do servidor"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:396
+#: lib/localize_playground_web/live/inputs/date_live.ex:417
+#, elixir-autogen, icu-format
+msgid "Submitted text"
+msgstr "Texto enviado"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:451
+#, elixir-autogen, icu-format
+msgid "Two date fields, each with its own popup, submitted as the name suffixed _from and _to with an ISO 8601 carrier for each."
+msgstr "Dois campos de data, cada um com seu pop-up, enviados com o nome seguido dos sufixos _from e _to e com um valor ISO 8601 associado para cada um."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:336
+#, elixir-autogen, icu-format
+msgid "Type an amount to see what the server reads."
+msgstr "Digite um valor para ver o que o servidor lê."
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:342
+#, elixir-autogen, icu-format
+msgid "What Money.Input.Currency.currency_for_locale/2 returns for this locale and currency: the data the hook reads from the field's data attributes."
+msgstr "O que Money.Input.Currency.currency_for_locale/2 retorna para esta localidade e moeda: os dados que o hook lê dos atributos data do campo."
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:319
+#: lib/localize_playground_web/live/inputs/money_live.ex:335
+#, elixir-autogen, icu-format
+msgid "What the server reads"
+msgstr "O que o servidor lê"

@@ -10,6 +10,11 @@ defmodule LocalizePlaygroundWeb.Layouts do
     :inputs_number_parse,
     :inputs_number_format,
     :inputs_number_locale,
+    :inputs_date,
+    :inputs_date_range,
+    :inputs_date_range_picker,
+    :inputs_date_live,
+    :inputs_money,
     :inputs_unit
   ]
 

@@ -198,6 +198,7 @@ msgstr "รูปแบบ CLDR; ใส่เครื่องหมายค�
 
 #: lib/localize_playground_web/live/calendars_live.ex:265
 #: lib/localize_playground_web/live/dates_live.ex:429
+#: lib/localize_playground_web/live/inputs/date_live.ex:291
 #: lib/localize_playground_web/views/locale_view.ex:17
 #, elixir-autogen, icu-format
 msgid "Calendar"
@@ -287,6 +288,8 @@ msgstr "วันที่ (YYYY-MM-DD)"
 
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
@@ -303,7 +306,7 @@ msgstr "ข้อผิดพลาด:"
 msgid "Family"
 msgstr "ตระกูล"
 
-#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:133
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -377,11 +380,13 @@ msgstr "รหัส ISO 4217"
 msgid "Input mode"
 msgstr "โหมดการป้อน"
 
-#: lib/localize_playground_web/components/inputs_components.ex:132
+#: lib/localize_playground_web/components/inputs_components.ex:134
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
+#: lib/localize_playground_web/live/inputs/date_live.ex:284
+#: lib/localize_playground_web/live/inputs/money_live.ex:278
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
 #: lib/localize_playground_web/live/inputs/tables_live.ex:247
@@ -717,7 +722,10 @@ msgstr "รูปแบบสกุลเงิน"
 msgid "Custom script-reordering list."
 msgstr "รายการจัดลำดับอักษรใหม่แบบกำหนดเอง"
 
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/dates_live.ex:19
+#: lib/localize_playground_web/live/inputs/date_live.ex:333
+#: lib/localize_playground_web/live/inputs/date_live.ex:375
 #, elixir-autogen, icu-format
 msgid "Date"
 msgstr "วันที่"
@@ -963,6 +971,9 @@ msgstr "เครื่องหมายบวก"
 msgid "Put uppercase or lowercase first — upper / lower / false."
 msgstr "ให้ตัวพิมพ์ใหญ่หรือตัวพิมพ์เล็กมาก่อน — upper / lower / false"
 
+#: lib/localize_playground_web/components/inputs_components.ex:141
+#: lib/localize_playground_web/live/inputs/date_live.ex:347
+#: lib/localize_playground_web/live/inputs/date_live.ex:361
 #: lib/localize_playground_web/live/page_live.ex:36
 #, elixir-autogen, icu-format
 msgid "Range"
@@ -1532,7 +1543,7 @@ msgstr "อิมพีเรียลสหราชอาณาจักร"
 msgid "US customary"
 msgstr "จารีตสหรัฐฯ"
 
-#: lib/localize_playground_web/components/inputs_components.ex:123
+#: lib/localize_playground_web/components/inputs_components.ex:125
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2537,6 +2548,8 @@ msgstr "จำนวนเลขนัยสำคัญต่ำสุด"
 msgid "Number input"
 msgstr "ช่องป้อนตัวเลข"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:403
+#: lib/localize_playground_web/live/inputs/date_live.ex:419
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
 #: lib/localize_playground_web/live/inputs/tables_live.ex:248
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
@@ -2564,6 +2577,7 @@ msgstr "เฉพาะรูปแบบทางวิทยาศาสตร
 msgid "Sign display"
 msgstr "การแสดงเครื่องหมาย"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:357
 #: lib/localize_playground_web/live/inputs/number_live.ex:303
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
@@ -2575,6 +2589,7 @@ msgstr "ค่าที่ส่ง"
 msgid "The field holds the figure, 45 for 45%, and the parser returns the fraction, 0.45. The sign is placed from the locale's percent pattern. Pasting 45% puts 45 in the field."
 msgstr "ช่องเก็บตัวเลข 45 สำหรับ 45% และตัวแยกวิเคราะห์คืนค่าเศษส่วน 0.45 เครื่องหมายถูกวางตามรูปแบบเปอร์เซ็นต์ของการตั้งค่าภาษา การวาง 45% จะใส่ 45 ในช่อง"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:305
 #: lib/localize_playground_web/live/inputs/number_live.ex:230
 #, elixir-autogen, icu-format
 msgid "The fields render in en."
@@ -2585,6 +2600,9 @@ msgstr "ช่องแสดงผลเป็น en"
 msgid "Trailing zero display"
 msgstr "การแสดงศูนย์ต่อท้าย"
 
+#: lib/localize_playground_web/live/inputs/date_live.ex:408
+#: lib/localize_playground_web/live/inputs/date_live.ex:424
+#: lib/localize_playground_web/live/inputs/money_live.ex:368
 #: lib/localize_playground_web/live/inputs/number_live.ex:310
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
@@ -2622,6 +2640,7 @@ msgstr "ประเภทช่องป้อน"
 msgid "Locale and category"
 msgstr "การตั้งค่าภาษาและหมวดหมู่"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:315
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #, elixir-autogen, icu-format
 msgid "The field renders in en."
@@ -2652,6 +2671,7 @@ msgstr "ยังไม่มีการสร้างหน่วยจนก
 msgid "(empty)"
 msgstr "(ว่าง)"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:322
 #: lib/localize_playground_web/live/inputs/tables_live.ex:226
 #, elixir-autogen, icu-format
 msgid "Amount"
@@ -2672,6 +2692,7 @@ msgstr "การจัดรูปแบบในทุกการตั้ง
 msgid "Cross-locale parsing"
 msgstr "การแยกวิเคราะห์ในทุกการตั้งค่าภาษา"
 
+#: lib/localize_playground_web/live/inputs/money_live.ex:364
 #: lib/localize_playground_web/live/inputs/tables_live.ex:251
 #, elixir-autogen, icu-format
 msgid "Formatted"
@@ -2692,7 +2713,8 @@ msgstr "ตัวคั่นกลุ่ม"
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "ในรูปแบบมาตรฐาน: ใช้จุดเป็นตัวคั่นทศนิยมและไม่มีการจัดกลุ่ม เช่น 1234567.89"
 
-#: lib/localize_playground_web/components/inputs_components.ex:129
+#: lib/localize_playground_web/components/inputs_components.ex:131
+#: lib/localize_playground_web/components/inputs_components.ex:140
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "ช่องป้อน"
@@ -2712,7 +2734,7 @@ msgstr "เครื่องหมายลบ"
 msgid "Pages"
 msgstr "หน้า"
 
-#: lib/localize_playground_web/components/inputs_components.ex:130
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "แยกวิเคราะห์"
@@ -2751,3 +2773,136 @@ msgstr "สิ่งที่ {$function} ส่งให้ฮุกของ�
 #, elixir-autogen, icu-format
 msgid "The amount has more digits than Decimal reads, so nothing is formatted."
 msgstr "จำนวนเงินมีหลักมากกว่าที่ Decimal อ่านได้ จึงไม่มีการจัดรูปแบบ"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:459
+#, elixir-autogen, icu-format
+msgid "A LiveComponent that draws its grid on the server in the calendar's own months, so Hebrew leap months, Islamic month ends and Persian Esfand come out right. Pick a day, then read the selection."
+msgstr "LiveComponent ที่วาดตารางบนเซิร์ฟเวอร์ตามเดือนของปฏิทินนั้นเอง เดือนอธิกมาสของปฏิทินฮีบรู วันสิ้นเดือนของปฏิทินอิสลาม และเดือนเอสฟันด์ของปฏิทินเปอร์เซียจึงออกมาถูกต้อง เลือกวันแล้วอ่านค่าที่เลือก"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:447
+#, elixir-autogen, icu-format
+msgid "A text field in the locale's date format with a popup grid. The grid follows the Gregorian months and takes its labels from the browser's Intl.DateTimeFormat in the chosen calendar. The field submits the text and an ISO 8601 carrier."
+msgstr "ช่องข้อความในรูปแบบวันที่ของการตั้งค่าภาษาพร้อมตารางป๊อปอัป ตารางเป็นไปตามเดือนแบบเกรกอเรียนและใช้ป้ายกำกับจาก Intl.DateTimeFormat ของเบราว์เซอร์ในปฏิทินที่เลือก ช่องจะส่งข้อความและค่า ISO 8601 ประกอบ"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:274
+#, elixir-autogen, icu-format
+msgid "An amount field formatted as you type in the locale's number format, with the currency's symbol beside it. With the picker on, the symbol opens a searchable list of currencies. The field submits the amount and the currency code."
+msgstr "ช่องจำนวนเงินที่จัดรูปแบบขณะพิมพ์ตามรูปแบบตัวเลขของการตั้งค่าภาษา โดยมีสัญลักษณ์สกุลเงินอยู่ข้าง ๆ เมื่อเปิดตัวเลือก สัญลักษณ์จะเปิดรายการสกุลเงินที่ค้นหาได้ ช่องจะส่งจำนวนเงินและรหัสสกุลเงิน"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:359
+#, elixir-autogen, icu-format
+msgid "Cast"
+msgstr "การแปลงค่า"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:309
+#: lib/localize_playground_web/live/inputs/money_live.ex:319
+#, elixir-autogen, icu-format
+msgid "Component"
+msgstr "คอมโพเนนต์"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:431
+#, elixir-autogen, icu-format
+msgid "Date input"
+msgstr "ช่องวันที่"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:435
+#, elixir-autogen, icu-format
+msgid "Date range input"
+msgstr "ช่องช่วงวันที่"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:439
+#, elixir-autogen, icu-format
+msgid "Date range picker"
+msgstr "ตัวเลือกช่วงวันที่"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:285
+#, elixir-autogen, icu-format
+msgid "Default currency"
+msgstr "สกุลเงินเริ่มต้น"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:311
+#, elixir-autogen, icu-format
+msgid "Embed the currency picker in the field"
+msgstr "ฝังตัวเลือกสกุลเงินไว้ในช่อง"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:398
+#, elixir-autogen, icu-format
+msgid "ISO carrier"
+msgstr "ค่า ISO ประกอบ"
+
+#: lib/localize_playground_web/components/inputs_components.ex:124
+#, elixir-autogen, icu-format
+msgid "Money"
+msgstr "เงิน"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:272
+#, elixir-autogen, icu-format
+msgid "Money input"
+msgstr "ช่องจำนวนเงิน"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:366
+#, elixir-autogen, icu-format
+msgid "Number only"
+msgstr "เฉพาะตัวเลข"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:455
+#, elixir-autogen, icu-format
+msgid "One popup for the whole range: the first click sets the start, the second the end, and a third starts again."
+msgstr "ป๊อปอัปเดียวสำหรับทั้งช่วง: คลิกแรกกำหนดวันเริ่ม คลิกที่สองกำหนดวันสิ้นสุด และคลิกที่สามเริ่มใหม่"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:297
+#, elixir-autogen, icu-format
+msgid "Preferred currencies"
+msgstr "สกุลเงินที่ต้องการ"
+
+#: lib/localize_playground_web/components/inputs_components.ex:142
+#, elixir-autogen, icu-format
+msgid "Range picker"
+msgstr "ตัวเลือกช่วง"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:315
+#, elixir-autogen, icu-format
+msgid "Read the selection"
+msgstr "อ่านค่าที่เลือก"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:340
+#, elixir-autogen, icu-format
+msgid "Resolved locale data"
+msgstr "ข้อมูลการตั้งค่าภาษาที่ระบุได้"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:443
+#, elixir-autogen, icu-format
+msgid "Server-rendered date grid"
+msgstr "ตารางวันที่ที่วาดบนเซิร์ฟเวอร์"
+
+#: lib/localize_playground_web/components/inputs_components.ex:143
+#, elixir-autogen, icu-format
+msgid "Server-rendered grid"
+msgstr "ตารางจากเซิร์ฟเวอร์"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:396
+#: lib/localize_playground_web/live/inputs/date_live.ex:417
+#, elixir-autogen, icu-format
+msgid "Submitted text"
+msgstr "ข้อความที่ส่ง"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:451
+#, elixir-autogen, icu-format
+msgid "Two date fields, each with its own popup, submitted as the name suffixed _from and _to with an ISO 8601 carrier for each."
+msgstr "ช่องวันที่สองช่อง แต่ละช่องมีป๊อปอัปของตนเอง ส่งในชื่อที่ต่อท้ายด้วย _from และ _to พร้อมค่า ISO 8601 ประกอบของแต่ละช่อง"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:336
+#, elixir-autogen, icu-format
+msgid "Type an amount to see what the server reads."
+msgstr "พิมพ์จำนวนเงินเพื่อดูว่าเซิร์ฟเวอร์อ่านค่าอะไร"
+
+#: lib/localize_playground_web/live/inputs/money_live.ex:342
+#, elixir-autogen, icu-format
+msgid "What Money.Input.Currency.currency_for_locale/2 returns for this locale and currency: the data the hook reads from the field's data attributes."
+msgstr "สิ่งที่ Money.Input.Currency.currency_for_locale/2 ส่งคืนสำหรับการตั้งค่าภาษาและสกุลเงินนี้: ข้อมูลที่ hook อ่านจากแอตทริบิวต์ data ของช่อง"
+
+#: lib/localize_playground_web/live/inputs/date_live.ex:319
+#: lib/localize_playground_web/live/inputs/money_live.ex:335
+#, elixir-autogen, icu-format
+msgid "What the server reads"
+msgstr "สิ่งที่เซิร์ฟเวอร์อ่าน"
