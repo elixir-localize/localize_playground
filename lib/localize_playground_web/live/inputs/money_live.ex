@@ -10,11 +10,17 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
   the locale, what `Money.Input.Validator.validate_money/2` says, and
   the locale data the hook reads from the field's `data-` attributes.
 
+  A form sets the component's `:formatter_options`, one control per
+  option of `Money.Input.FormatterOptions` (read by
+  `LocalizePlaygroundWeb.FormatterOptionsView`), and the page shows
+  what `Money.Input.FormatterOptions.validate/1` and `encode/1` make of
+  them.
+
   The page state lives in the URL under the parameter names the
   retired money playgrounds used (`locale`, `default_currency`,
-  `picker`, `preferred`, `money_input[amount]` and
-  `money_input[currency]`), so their links keep their values when they
-  redirect here.
+  `picker`, `preferred`, `money_input[amount]`,
+  `money_input[currency]` and the `fo_` formatter options), so their
+  links keep their values when they redirect here.
 
   """
 
@@ -25,8 +31,8 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
   import LocalizePlaygroundWeb.InputsComponents,
     only: [inputs_nav: 1, parse_result: 1, validation_result: 1]
 
-  alias LocalizePlaygroundWeb.NumberView
-  alias Money.Input.{Cast, Currency, Validator}
+  alias LocalizePlaygroundWeb.{FormatterOptionsView, NumberView}
+  alias Money.Input.{Cast, Currency, FormatterOptions, Validator}
 
   @default_locale "en"
 
@@ -37,6 +43,10 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
   # Enough preferred currencies to pin a handful to the top of the
   # picker; a longer list is cut.
   @max_preferred 10
+
+  # The `:allow_decimal_padding` choices: the three named settings and
+  # the decimals a caller most often pads to.
+  @padding_choices ["true", "false", "floats", "1", "2", "3", "4"]
 
   @impl true
   def mount(_params, _session, socket) do
@@ -58,6 +68,8 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
       |> assign(:preferred, preferred_currencies(text_param(params, "preferred")))
       |> assign(:preferred_text, text_param(params, "preferred") || "")
       |> assign(:submitted, submitted_money(params))
+      |> assign(:formatter_query, FormatterOptionsView.query(params))
+      |> assign(:formatter_options, FormatterOptionsView.from_params(params))
       |> compute()
 
     {:noreply, socket}
@@ -82,6 +94,7 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
       }
       |> Enum.reject(fn {_key, value} -> is_nil(value) end)
       |> Map.new()
+      |> Map.merge(FormatterOptionsView.query(params))
 
     {:noreply, push_patch(socket, to: "/inputs/money?" <> Plug.Conn.Query.encode(query))}
   end
@@ -214,7 +227,8 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
 
     assign(socket,
       locale_data: locale_data(language_tag, currency),
-      outcome: outcome(socket.assigns.submitted, language_tag, currency)
+      outcome: outcome(socket.assigns.submitted, language_tag, currency),
+      formatter_result: formatter_result(socket.assigns.formatter_options)
     )
   end
 
@@ -223,6 +237,17 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
       {:ok, data} -> data
       {:error, exception} -> exception
     end
+  end
+
+  # What the library makes of the options: `validate/1` names the
+  # first one it refuses, and `encode/1` is the `data-formatter-options`
+  # JSON the hook reads, without the entries it left out.
+  defp formatter_result([]) do
+    nil
+  end
+
+  defp formatter_result(options) do
+    %{validation: FormatterOptions.validate(options), encoded: FormatterOptions.encode(options)}
   end
 
   defp outcome(nil, _language_tag, _currency) do
@@ -314,8 +339,32 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
         </div>
       </.section>
 
+      <.section title={~t"Formatter options"}>
+        <p class="lp-muted lp-help-text">
+          {raw(~t"Each control sets one entry of the component's #{attribute = "<code>:formatter_options</code>"}, which change how the field behaves while you type, not what it submits. Leave a control blank for the hook's default.")}
+        </p>
+
+        <div class="lp-dt-top lp-formatter-options">
+          <.formatter_control
+            :for={{option, kind} <- FormatterOptionsView.controls()}
+            option={option}
+            kind={kind}
+            value={Map.get(@formatter_query, "fo_#{option}", "")}
+          />
+        </div>
+
+        <dl :if={@formatter_result} class="lp-meta-table">
+          <dt>{~t"Given"}</dt>
+          <dd><code>{inspect(@formatter_options)}</code></dd>
+          <dt><code>FormatterOptions.validate/1</code></dt>
+          <dd><.parse_result result={@formatter_result.validation} /></dd>
+          <dt><code>data-formatter-options</code></dt>
+          <dd><code>{@formatter_result.encoded}</code></dd>
+        </dl>
+      </.section>
+
       <.section title={~t"Component"}>
-        <pre class="lp-export"><code>{component_code(@locale, @default_currency, @picker, @preferred)}</code></pre>
+        <pre class="lp-export"><code>{component_code(@locale, @default_currency, @picker, @preferred, @formatter_options)}</code></pre>
 
         <.field label={~t"Amount"} for="money_input_amount">
           <.money_input
@@ -326,6 +375,7 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
             default_currency={@default_currency}
             currency_picker={@picker}
             preferred_currencies={@preferred}
+            formatter_options={@formatter_options}
           />
         </.field>
       </.section>
@@ -343,6 +393,56 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
       </.section>
     </form>
     """
+  end
+
+  attr(:option, :atom, required: true)
+  attr(:kind, :any, required: true)
+  attr(:value, :string, required: true)
+
+  # Choices are sent as the text `FormatterOptionsView.from_params/1`
+  # reads; a character or a step is typed.
+  defp formatter_control(%{kind: kind} = assigns) when kind in [:character, :step] do
+    assigns = assign(assigns, name: "fo_#{assigns.option}", hint: formatter_hint(kind))
+
+    ~H"""
+    <.field label={Atom.to_string(@option)} for={@name} hint={@hint}>
+      <input id={@name} name={@name} type="text" value={@value} phx-debounce="300" />
+    </.field>
+    """
+  end
+
+  defp formatter_control(assigns) do
+    assigns =
+      assign(assigns, name: "fo_#{assigns.option}", choices: formatter_choices(assigns.kind))
+
+    ~H"""
+    <.field label={Atom.to_string(@option)} for={@name}>
+      <select id={@name} name={@name}>
+        <option value="" selected={@value == ""}>{~t"Default"}</option>
+        <option :for={choice <- @choices} value={choice} selected={@value == choice}>{choice}</option>
+      </select>
+    </.field>
+    """
+  end
+
+  defp formatter_choices(:boolean) do
+    ["true", "false"]
+  end
+
+  defp formatter_choices(:padding) do
+    @padding_choices
+  end
+
+  defp formatter_choices({:enum, values}) do
+    Enum.map(values, &Atom.to_string/1)
+  end
+
+  defp formatter_hint(:character) do
+    ~t"One punctuation mark or symbol; none turns it off."
+  end
+
+  defp formatter_hint(:step) do
+    ~t"A positive number, or progressive."
   end
 
   attr(:outcome, :map, required: true)
@@ -373,7 +473,7 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
     "Money.Input.Cast.cast(#{inspect(submitted)}, locale: #{inspect(locale)}, currency: #{inspect(currency)})"
   end
 
-  defp component_code(locale, currency, picker, preferred) do
+  defp component_code(locale, currency, picker, preferred, formatter_options) do
     attributes =
       [
         "  form={@form}",
@@ -381,7 +481,8 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
         "  locale=#{inspect(locale)}",
         "  default_currency={#{inspect(currency)}}",
         picker_attribute(picker),
-        preferred_attribute(picker, preferred)
+        preferred_attribute(picker, preferred),
+        FormatterOptionsView.heex_attribute(formatter_options)
       ]
       |> Enum.reject(&is_nil/1)
 

@@ -1292,6 +1292,15 @@ input[type="text"],
 
 /* Cap the locale field to a consistent width across all tabs. */
 .lp-dt-top > .lp-field:has(#locale) { max-width: 220px; }
+
+/* Inputs › Money formatter options: each label is an option name, so it
+   keeps its case and reads as code. */
+.lp-formatter-options .lp-field-label {
+  font-family: ui-monospace, monospace;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.lp-formatter-options + .lp-meta-table { margin-block-start: var(--lp-space-md); }
 .lp-dt-format-controls {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));

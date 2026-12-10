@@ -71,13 +71,13 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [x] **Shared parse, format and locale tables** — one implementation with number and money modes, including the money currency table. Landed 2026-12-10: `Inputs.TablesLive` serves `/inputs/number/*` and `/inputs/money/parse`, `/format` and `/locale` (cast with `Money.Input.Cast`, `Money.to_string/2`, `Money.Input.Currency.currency_for_locale/2`), the text and currency kept in the URL, the currency defaulting to the locale's.
 
-* [ ] **Formatter options form on the Money page** — ported from `MoneyInputPlayground.Visualizer.FormatterOptionsForm`, reading the same `fo_` parameters.
+* [x] **Formatter options form on the Money page** — ported from `MoneyInputPlayground.Visualizer.FormatterOptionsForm`, reading the same `fo_` parameters. Landed 2026-12-10: `FormatterOptionsView` reads the parameters (no atoms made, refused values passed on as typed), and the page shows `validate/1`, `encode/1` and the `formatter_options={...}` attribute; the hook applies a changed option on the next patch.
 
 * [ ] **Plain-form page** — `/inputs/form`, controller-rendered, one input of each family.
 
 * [x] **Redirects for the old paths** — every row of the URL map, with a test each. Landed 2026-12-10: all of `localize_inputs_playground`'s number, date, unit and money paths, and `money_input_playground`'s `/input`, `/parse`, `/format` and `/locale`, `/parse` and `/format` following its `mode` parameter; its `/` stays the Locales page. Each is tested with and without a query string.
 
-* [ ] **Port the adversarial tests** — from both visualizers' test suites. Landed: `InputsRoutesTest` (every Inputs page and old path with hostile locales, text, amounts, categories and parameter shapes) and `AtomSafetyTest` (no atom-making calls in `lib/`). The date and money pages joined the matrix with their parameter names; the formatter-option cases join with that form.
+* [ ] **Port the adversarial tests** — from both visualizers' test suites. Landed: `InputsRoutesTest` (every Inputs page and old path with hostile locales, text, amounts, categories and parameter shapes) and `AtomSafetyTest` (no atom-making calls in `lib/`). The date and money pages joined the matrix with their parameter names, and the formatter options with hostile steps, paddings, characters and wrong-case choices.
 
 * [ ] **Point the libraries' docs at the new pages** — `ex_money_input` README and integration guide, done in that repository.
 

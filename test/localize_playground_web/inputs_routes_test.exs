@@ -60,6 +60,25 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
     String.duplicate("1,", 5_000)
   ]
 
+  # Values aimed at the formatter options: steps and paddings out of
+  # range, characters the library refuses, and every choice in the
+  # wrong case.
+  @bad_formatter_values [
+    "0",
+    "-1",
+    "1e50",
+    "1e-50",
+    "1e6200",
+    "19",
+    "99999999999999999999999",
+    "progressive ",
+    "TRUE",
+    "none ",
+    "-",
+    "\u200B",
+    "Start"
+  ]
+
   @bad_categories [
     "",
     "bogus",
@@ -90,11 +109,23 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
     test "renders with a parameter of the wrong shape" do
       for page <- @pages,
           name <-
-            ~w(locale ui_locale category input amount currency calendar date trip trip_from event default_currency picker preferred money_input),
+            ~w(locale ui_locale category input amount currency calendar date trip trip_from event default_currency picker preferred money_input fo_wheel_step fo_select_on_focus fo_allow_decimal_padding),
           shape <- @bad_shapes do
         conn = get(build_conn(), page <> "?ui_locale=en&" <> name <> shape)
 
         assert conn.status == 200, "#{page}?#{name}#{shape} answered #{conn.status}"
+      end
+    end
+  end
+
+  describe "the Money page" do
+    test "renders with hostile formatter options" do
+      names =
+        for {option, _kind} <- LocalizePlaygroundWeb.FormatterOptionsView.controls(),
+            do: "fo_#{option}"
+
+      for value <- @bad_text ++ @bad_formatter_values do
+        assert_renders("/inputs/money", Enum.map(names, &{&1, value}))
       end
     end
   end

@@ -108,4 +108,57 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLiveTest do
       assert query["money_input[amount]"] == "12"
     end
   end
+
+  describe "the formatter options" do
+    test "set the component's options and show what the library makes of them" do
+      html =
+        render_money(%{
+          "locale" => "de",
+          "fo_allow_decimal_padding" => "true",
+          "fo_on_invalid_paste" => "truncate"
+        })
+
+      assert html =~
+               ~s(data-formatter-options="{&quot;allowDecimalPadding&quot;:true,&quot;onInvalidPaste&quot;:&quot;truncate&quot;}")
+
+      assert html =~
+               "formatter_options={[allow_decimal_padding: true, on_invalid_paste: :truncate]}"
+
+      assert html =~ ~s(<option value="truncate" selected)
+      assert html =~ "{:ok, %{"
+    end
+
+    test "show the option the library refuses and leave it out of the field" do
+      html =
+        render_money(%{"fo_decimal_character_alternative" => "x", "fo_select_on_focus" => "true"})
+
+      assert html =~ "Money.Input.FormatterOptionsError"
+      assert html =~ ~s(data-formatter-options="{&quot;selectOnFocus&quot;:true}")
+
+      assert html =~
+               ~s(id="fo_decimal_character_alternative" name="fo_decimal_character_alternative" type="text" value="x")
+    end
+
+    test "render no result and no attribute when none is set" do
+      html = render_money(%{"fo_leading_zero" => "bogus", "fo_wheel_step" => ""})
+
+      refute html =~ "FormatterOptions.validate/1"
+      refute html =~ "formatter_options={"
+      refute html =~ "data-formatter-options="
+    end
+
+    test "stay in the URL when the locale changes, without the blank ones" do
+      query =
+        submit(%{"locale" => "en"}, %{
+          "locale" => "fr",
+          "fo_select_on_focus" => "true",
+          "fo_wheel_step" => "",
+          "fo_up_down_step" => "a lot"
+        })
+
+      assert query["fo_select_on_focus"] == "true"
+      assert query["fo_up_down_step"] == "a lot"
+      refute Map.has_key?(query, "fo_wheel_step")
+    end
+  end
 end
