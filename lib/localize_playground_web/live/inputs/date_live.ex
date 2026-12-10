@@ -18,7 +18,7 @@ defmodule LocalizePlaygroundWeb.Inputs.DateLive do
   A locale and a calendar module drive each page. Each field shows
   what the browser submits, beside the ISO 8601 carrier the component
   submits with it, what `Localize.Inputs.Date.Parser` or
-  `Calendrical.Date.parse_range/2` reads from the text, and what
+  `Localize.Interval.parse/2` reads from the text, and what
   `Localize.Inputs.Date.Validator` says about the result.
 
   The page state lives in the URL under the parameter names the
@@ -235,7 +235,7 @@ defmodule LocalizePlaygroundWeb.Inputs.DateLive do
   end
 
   defp parse_range(from, to, options) do
-    Calendrical.Date.parse_range({from || "", to || ""}, options)
+    Localize.Interval.parse({from || "", to || ""}, options)
   end
 
   defp iso_date(nil) do
@@ -510,6 +510,6 @@ defmodule LocalizePlaygroundWeb.Inputs.DateLive do
   end
 
   defp parse_range_call(from, to, locale, calendar) do
-    "Calendrical.Date.parse_range(#{inspect({from || "", to || ""})}, locale: #{inspect(locale)}, calendar: #{inspect(calendar)})"
+    "Localize.Interval.parse(#{inspect({from || "", to || ""})}, locale: #{inspect(locale)}, calendar: #{inspect(calendar)})"
   end
 end
