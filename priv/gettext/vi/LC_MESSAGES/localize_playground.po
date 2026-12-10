@@ -303,6 +303,7 @@ msgstr "Lỗi:"
 msgid "Family"
 msgstr "Họ"
 
+#: lib/localize_playground_web/components/inputs_components.ex:131
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -376,12 +377,14 @@ msgstr "Mã ISO 4217"
 msgid "Input mode"
 msgstr "Chế độ nhập"
 
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/tables_live.ex:236
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
@@ -437,7 +440,7 @@ msgstr "Di chuyển lên"
 msgid "Not a valid locale yet:"
 msgstr "Chưa là ngôn ngữ vùng hợp lệ:"
 
-#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/components/inputs_components.ex:122
 #: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -445,6 +448,7 @@ msgstr "Chưa là ngôn ngữ vùng hợp lệ:"
 msgid "Number"
 msgstr "Số"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:244
 #: lib/localize_playground_web/live/numbers_live.ex:231
 #: lib/localize_playground_web/live/numbers_live.ex:581
 #: lib/localize_playground_web/views/locale_view.ex:39
@@ -733,6 +737,7 @@ msgstr "Khoảng ngày giờ"
 msgid "Date interval"
 msgstr "Khoảng ngày"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:241
 #: lib/localize_playground_web/live/page_live.ex:17
 #, elixir-autogen, icu-format
 msgid "Decimal"
@@ -1527,7 +1532,7 @@ msgstr "Imperial Anh"
 msgid "US customary"
 msgstr "Thông dụng Mỹ"
 
-#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2533,6 +2538,7 @@ msgid "Number input"
 msgstr "Ô nhập số"
 
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/tables_live.ex:237
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
@@ -2606,7 +2612,7 @@ msgstr "Số lượng và đơn vị"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "Điều khiển trường, bộ chọn đơn vị, trình phân tích và dữ liệu đơn vị."
 
-#: lib/localize_playground_web/components/inputs_components.ex:37
+#: lib/localize_playground_web/components/inputs_components.ex:45
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "Các loại ô nhập"
@@ -2640,3 +2646,103 @@ msgstr "Những gì {$function} trả về cho ngôn ngữ vùng và danh mục:
 #, elixir-autogen, icu-format
 msgid "no unit is built until the amount parses to a number and a unit is chosen"
 msgstr "không có đơn vị nào được tạo cho đến khi số lượng được phân tích thành số và một đơn vị được chọn"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:279
+#, elixir-autogen, icu-format
+msgid "(empty)"
+msgstr "(trống)"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "Amount"
+msgstr "Số tiền"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:238
+#, elixir-autogen, icu-format
+msgid "Canonical"
+msgstr "Dạng chuẩn"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:213
+#, elixir-autogen, icu-format
+msgid "Cross-locale formatting"
+msgstr "Định dạng theo mọi ngôn ngữ vùng"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:202
+#, elixir-autogen, icu-format
+msgid "Cross-locale parsing"
+msgstr "Phân tích theo mọi ngôn ngữ vùng"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:240
+#, elixir-autogen, icu-format
+msgid "Formatted"
+msgstr "Đã định dạng"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:239
+#, elixir-autogen, icu-format
+msgid "Formatted back"
+msgstr "Định dạng lại"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:242
+#, elixir-autogen, icu-format
+msgid "Group"
+msgstr "Nhóm"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
+msgstr "Ở dạng chuẩn: dấu chấm làm dấu thập phân và không nhóm chữ số, ví dụ 1234567.89."
+
+#: lib/localize_playground_web/components/inputs_components.ex:129
+#, elixir-autogen, icu-format
+msgid "Input"
+msgstr "Ô nhập"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:227
+#, elixir-autogen, icu-format
+msgid "Locale number data"
+msgstr "Dữ liệu số của ngôn ngữ vùng"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:243
+#, elixir-autogen, icu-format
+msgid "Minus"
+msgstr "Dấu trừ"
+
+#: lib/localize_playground_web/components/inputs_components.ex:55
+#, elixir-autogen, icu-format
+msgid "Pages"
+msgstr "Trang"
+
+#: lib/localize_playground_web/components/inputs_components.ex:130
+#, elixir-autogen, icu-format
+msgid "Parse"
+msgstr "Phân tích"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Text to parse"
+msgstr "Văn bản cần phân tích"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:223
+#, elixir-autogen, icu-format
+msgid "The amount is not in canonical form, so nothing is formatted."
+msgstr "Số tiền không ở dạng chuẩn nên không định dạng gì cả."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#, elixir-autogen, icu-format
+msgid "The same amount formatted in every locale with {$function}."
+msgstr "Cùng một số tiền được định dạng ở mọi ngôn ngữ vùng bằng {$function}."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:204
+#, elixir-autogen, icu-format
+msgid "The same text parsed under every locale with {$function}: the decimal and grouping separators mean different things in each."
+msgstr "Cùng một văn bản được phân tích ở mọi ngôn ngữ vùng bằng {$function}: dấu thập phân và dấu nhóm mang nghĩa khác nhau ở mỗi ngôn ngữ vùng."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Try 1,234.56, 1.234,56, 1 234,56 or (1234.56)."
+msgstr "Hãy thử 1,234.56, 1.234,56, 1 234,56 hoặc (1234.56)."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:229
+#, elixir-autogen, icu-format
+msgid "What {$function} gives the input hook for each locale."
+msgstr "Những gì {$function} cung cấp cho hook của ô nhập ở mỗi ngôn ngữ vùng."

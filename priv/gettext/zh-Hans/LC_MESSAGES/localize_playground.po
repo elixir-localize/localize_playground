@@ -303,6 +303,7 @@ msgstr "错误:"
 msgid "Family"
 msgstr "系列"
 
+#: lib/localize_playground_web/components/inputs_components.ex:131
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -376,12 +377,14 @@ msgstr "ISO 4217 代码"
 msgid "Input mode"
 msgstr "输入模式"
 
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/tables_live.ex:236
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
@@ -437,7 +440,7 @@ msgstr "上移"
 msgid "Not a valid locale yet:"
 msgstr "还不是有效的区域设置:"
 
-#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/components/inputs_components.ex:122
 #: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -445,6 +448,7 @@ msgstr "还不是有效的区域设置:"
 msgid "Number"
 msgstr "数字"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:244
 #: lib/localize_playground_web/live/numbers_live.ex:231
 #: lib/localize_playground_web/live/numbers_live.ex:581
 #: lib/localize_playground_web/views/locale_view.ex:39
@@ -733,6 +737,7 @@ msgstr "日期时间区间"
 msgid "Date interval"
 msgstr "日期区间"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:241
 #: lib/localize_playground_web/live/page_live.ex:17
 #, elixir-autogen, icu-format
 msgid "Decimal"
@@ -1527,7 +1532,7 @@ msgstr "英制"
 msgid "US customary"
 msgstr "美制"
 
-#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2533,6 +2538,7 @@ msgid "Number input"
 msgstr "数字输入"
 
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/tables_live.ex:237
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
@@ -2606,7 +2612,7 @@ msgstr "数量和单位"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "控制字段、单位选择器、解析器和单位数据。"
 
-#: lib/localize_playground_web/components/inputs_components.ex:37
+#: lib/localize_playground_web/components/inputs_components.ex:45
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "输入类型"
@@ -2640,3 +2646,103 @@ msgstr "{$function} 为该区域设置和类别返回的内容:计量体系、�
 #, elixir-autogen, icu-format
 msgid "no unit is built until the amount parses to a number and a unit is chosen"
 msgstr "在数量解析为数字并选择单位之前,不会构建单位"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:279
+#, elixir-autogen, icu-format
+msgid "(empty)"
+msgstr "(空)"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "Amount"
+msgstr "金额"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:238
+#, elixir-autogen, icu-format
+msgid "Canonical"
+msgstr "规范形式"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:213
+#, elixir-autogen, icu-format
+msgid "Cross-locale formatting"
+msgstr "跨区域设置格式化"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:202
+#, elixir-autogen, icu-format
+msgid "Cross-locale parsing"
+msgstr "跨区域设置解析"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:240
+#, elixir-autogen, icu-format
+msgid "Formatted"
+msgstr "格式化结果"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:239
+#, elixir-autogen, icu-format
+msgid "Formatted back"
+msgstr "重新格式化"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:242
+#, elixir-autogen, icu-format
+msgid "Group"
+msgstr "分组符"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
+msgstr "采用规范形式:以句点作小数分隔符,不分组,例如 1234567.89。"
+
+#: lib/localize_playground_web/components/inputs_components.ex:129
+#, elixir-autogen, icu-format
+msgid "Input"
+msgstr "输入"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:227
+#, elixir-autogen, icu-format
+msgid "Locale number data"
+msgstr "区域设置的数字数据"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:243
+#, elixir-autogen, icu-format
+msgid "Minus"
+msgstr "负号"
+
+#: lib/localize_playground_web/components/inputs_components.ex:55
+#, elixir-autogen, icu-format
+msgid "Pages"
+msgstr "页面"
+
+#: lib/localize_playground_web/components/inputs_components.ex:130
+#, elixir-autogen, icu-format
+msgid "Parse"
+msgstr "解析"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Text to parse"
+msgstr "要解析的文本"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:223
+#, elixir-autogen, icu-format
+msgid "The amount is not in canonical form, so nothing is formatted."
+msgstr "金额不是规范形式,因此不进行格式化。"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#, elixir-autogen, icu-format
+msgid "The same amount formatted in every locale with {$function}."
+msgstr "用 {$function} 在每个区域设置中格式化同一金额。"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:204
+#, elixir-autogen, icu-format
+msgid "The same text parsed under every locale with {$function}: the decimal and grouping separators mean different things in each."
+msgstr "用 {$function} 在每个区域设置中解析同一文本:小数分隔符和分组符在各区域设置中含义不同。"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Try 1,234.56, 1.234,56, 1 234,56 or (1234.56)."
+msgstr "试试 1,234.56、1.234,56、1 234,56 或 (1234.56)。"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:229
+#, elixir-autogen, icu-format
+msgid "What {$function} gives the input hook for each locale."
+msgstr "{$function} 为每个区域设置提供给输入钩子的内容。"

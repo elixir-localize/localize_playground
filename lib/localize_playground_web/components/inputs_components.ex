@@ -14,16 +14,21 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
   import LocalizePlaygroundWeb.Layouts, only: [tab_href: 2]
 
   attr(:current, :atom, required: true, doc: "The family of the page being shown.")
+  attr(:page, :atom, default: :input, doc: "The page of the family being shown.")
   attr(:locale, :string, default: nil, doc: "The locale each link carries.")
 
   @doc """
-  Renders the sub-navigation between the Inputs section's families.
+  Renders the sub-navigation between the Inputs section's families,
+  and between the pages of the current family when it has more than
+  one.
 
   ### Arguments
 
   * `assigns` holds `:current`, the family of the page being shown
-    (`:number` or `:unit`), and `:locale`, the locale each link
-    carries as its `locale` parameter.
+    (`:number` or `:unit`), `:page`, the page of that family
+    (`:input`, `:parse`, `:format` or `:locale`; `:input` by
+    default), and `:locale`, the locale each link carries as its
+    `locale` parameter.
 
   ### Returns
 
@@ -31,7 +36,10 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
 
   """
   def inputs_nav(assigns) do
-    assigns = assign(assigns, :families, families())
+    assigns =
+      assigns
+      |> assign(:families, families())
+      |> assign(:pages, family_pages(assigns.current))
 
     ~H"""
     <nav class="lp-subtabs" aria-label={~t"Input families"}>
@@ -39,6 +47,16 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
         :for={{family, label, path} <- @families}
         class={[@current == family && "active"]}
         aria-current={@current == family && "page"}
+        href={tab_href(@locale, path)}
+      >
+        {label}
+      </a>
+    </nav>
+    <nav :if={match?([_, _ | _], @pages)} class="lp-subtabs lp-subtabs-pages" aria-label={~t"Pages"}>
+      <a
+        :for={{page, label, path} <- @pages}
+        class={[@page == page && "active"]}
+        aria-current={@page == page && "page"}
         href={tab_href(@locale, path)}
       >
         {label}
@@ -104,6 +122,19 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
       {:number, ~t"Number", "/inputs/number"},
       {:unit, ~t"Unit", "/inputs/unit"}
     ]
+  end
+
+  defp family_pages(:number) do
+    [
+      {:input, ~t"Input", "/inputs/number"},
+      {:parse, ~t"Parse", "/inputs/number/parse"},
+      {:format, ~t"Format", "/inputs/number/format"},
+      {:locale, ~t"Locale", "/inputs/number/locale"}
+    ]
+  end
+
+  defp family_pages(_family) do
+    []
   end
 
   defp parsed_text({:ok, value}) do

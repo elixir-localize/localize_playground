@@ -303,6 +303,7 @@ msgstr "Erreur :"
 msgid "Family"
 msgstr "Famille"
 
+#: lib/localize_playground_web/components/inputs_components.ex:131
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -376,12 +377,14 @@ msgstr "Code ISO 4217"
 msgid "Input mode"
 msgstr "Mode de saisie"
 
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/tables_live.ex:236
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
@@ -437,7 +440,7 @@ msgstr "Monter"
 msgid "Not a valid locale yet:"
 msgstr "Pas encore une locale valide :"
 
-#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/components/inputs_components.ex:122
 #: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -445,6 +448,7 @@ msgstr "Pas encore une locale valide :"
 msgid "Number"
 msgstr "Nombre"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:244
 #: lib/localize_playground_web/live/numbers_live.ex:231
 #: lib/localize_playground_web/live/numbers_live.ex:581
 #: lib/localize_playground_web/views/locale_view.ex:39
@@ -733,6 +737,7 @@ msgstr "Intervalle date-heure"
 msgid "Date interval"
 msgstr "Intervalle de date"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:241
 #: lib/localize_playground_web/live/page_live.ex:17
 #, elixir-autogen, icu-format
 msgid "Decimal"
@@ -1527,7 +1532,7 @@ msgstr "Impérial (Royaume-Uni)"
 msgid "US customary"
 msgstr "Usuel (États-Unis)"
 
-#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2533,6 +2538,7 @@ msgid "Number input"
 msgstr "Saisie de nombre"
 
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/tables_live.ex:237
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
@@ -2606,7 +2612,7 @@ msgstr "Quantité et unité"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "Pilote le champ, le sélecteur d'unité, l'analyseur et les données d'unité."
 
-#: lib/localize_playground_web/components/inputs_components.ex:37
+#: lib/localize_playground_web/components/inputs_components.ex:45
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "Types de saisie"
@@ -2640,3 +2646,103 @@ msgstr "Ce que renvoie {$function} pour la locale et la catégorie : le système
 #, elixir-autogen, icu-format
 msgid "no unit is built until the amount parses to a number and a unit is chosen"
 msgstr "aucune unité n'est construite tant que la quantité n'est pas lue comme un nombre et qu'aucune unité n'est choisie"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:279
+#, elixir-autogen, icu-format
+msgid "(empty)"
+msgstr "(vide)"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "Amount"
+msgstr "Montant"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:238
+#, elixir-autogen, icu-format
+msgid "Canonical"
+msgstr "Canonique"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:213
+#, elixir-autogen, icu-format
+msgid "Cross-locale formatting"
+msgstr "Mise en forme dans toutes les locales"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:202
+#, elixir-autogen, icu-format
+msgid "Cross-locale parsing"
+msgstr "Analyse dans toutes les locales"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:240
+#, elixir-autogen, icu-format
+msgid "Formatted"
+msgstr "Mis en forme"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:239
+#, elixir-autogen, icu-format
+msgid "Formatted back"
+msgstr "Remis en forme"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:242
+#, elixir-autogen, icu-format
+msgid "Group"
+msgstr "Groupement"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
+msgstr "En forme canonique : un point comme séparateur décimal et sans groupement, par exemple 1234567.89."
+
+#: lib/localize_playground_web/components/inputs_components.ex:129
+#, elixir-autogen, icu-format
+msgid "Input"
+msgstr "Saisie"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:227
+#, elixir-autogen, icu-format
+msgid "Locale number data"
+msgstr "Données numériques de la locale"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:243
+#, elixir-autogen, icu-format
+msgid "Minus"
+msgstr "Signe moins"
+
+#: lib/localize_playground_web/components/inputs_components.ex:55
+#, elixir-autogen, icu-format
+msgid "Pages"
+msgstr "Pages"
+
+#: lib/localize_playground_web/components/inputs_components.ex:130
+#, elixir-autogen, icu-format
+msgid "Parse"
+msgstr "Analyse"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Text to parse"
+msgstr "Texte à analyser"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:223
+#, elixir-autogen, icu-format
+msgid "The amount is not in canonical form, so nothing is formatted."
+msgstr "Le montant n'est pas en forme canonique : rien n'est mis en forme."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#, elixir-autogen, icu-format
+msgid "The same amount formatted in every locale with {$function}."
+msgstr "Le même montant mis en forme dans chaque locale avec {$function}."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:204
+#, elixir-autogen, icu-format
+msgid "The same text parsed under every locale with {$function}: the decimal and grouping separators mean different things in each."
+msgstr "Le même texte analysé dans chaque locale avec {$function} : les séparateurs décimaux et de groupe n'y ont pas le même sens."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Try 1,234.56, 1.234,56, 1 234,56 or (1234.56)."
+msgstr "Essayez 1,234.56, 1.234,56, 1 234,56 ou (1234.56)."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:229
+#, elixir-autogen, icu-format
+msgid "What {$function} gives the input hook for each locale."
+msgstr "Ce que {$function} fournit au hook de saisie pour chaque locale."

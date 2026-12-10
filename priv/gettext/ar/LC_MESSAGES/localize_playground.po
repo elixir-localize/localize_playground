@@ -303,6 +303,7 @@ msgstr "خطأ:"
 msgid "Family"
 msgstr "العائلة"
 
+#: lib/localize_playground_web/components/inputs_components.ex:131
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -376,12 +377,14 @@ msgstr "رمز ISO 4217"
 msgid "Input mode"
 msgstr "وضع الإدخال"
 
+#: lib/localize_playground_web/components/inputs_components.ex:132
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/number_live.ex:200
 #: lib/localize_playground_web/live/inputs/number_live.ex:202
+#: lib/localize_playground_web/live/inputs/tables_live.ex:236
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
@@ -437,7 +440,7 @@ msgstr "تحريك لأعلى"
 msgid "Not a valid locale yet:"
 msgstr "ليس إعداداً محلياً صالحاً بعد:"
 
-#: lib/localize_playground_web/components/inputs_components.ex:104
+#: lib/localize_playground_web/components/inputs_components.ex:122
 #: lib/localize_playground_web/live/inputs/number_live.ex:239
 #: lib/localize_playground_web/live/numbers_live.ex:30
 #: lib/localize_playground_web/live/units_live.ex:310
@@ -445,6 +448,7 @@ msgstr "ليس إعداداً محلياً صالحاً بعد:"
 msgid "Number"
 msgstr "العدد"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:244
 #: lib/localize_playground_web/live/numbers_live.ex:231
 #: lib/localize_playground_web/live/numbers_live.ex:581
 #: lib/localize_playground_web/views/locale_view.ex:39
@@ -733,6 +737,7 @@ msgstr "فاصل زمني للتاريخ والوقت"
 msgid "Date interval"
 msgstr "فاصل زمني للتاريخ"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:241
 #: lib/localize_playground_web/live/page_live.ex:17
 #, elixir-autogen, icu-format
 msgid "Decimal"
@@ -1527,7 +1532,7 @@ msgstr "إمبراطوري بريطاني"
 msgid "US customary"
 msgstr "النظام الأمريكي"
 
-#: lib/localize_playground_web/components/inputs_components.ex:105
+#: lib/localize_playground_web/components/inputs_components.ex:123
 #: lib/localize_playground_web/live/inputs/unit_live.ex:277
 #: lib/localize_playground_web/live/units_live.ex:297
 #: lib/localize_playground_web/live/units_live.ex:308
@@ -2533,6 +2538,7 @@ msgid "Number input"
 msgstr "حقل الأرقام"
 
 #: lib/localize_playground_web/live/inputs/number_live.ex:305
+#: lib/localize_playground_web/live/inputs/tables_live.ex:237
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
@@ -2606,7 +2612,7 @@ msgstr "الكمية والوحدة"
 msgid "Drives the field, the picker, the parser and the unit data."
 msgstr "يتحكم في الحقل ومنتقي الوحدات والمحلل وبيانات الوحدات."
 
-#: lib/localize_playground_web/components/inputs_components.ex:37
+#: lib/localize_playground_web/components/inputs_components.ex:45
 #, elixir-autogen, icu-format
 msgid "Input families"
 msgstr "فئات الحقول"
@@ -2640,3 +2646,103 @@ msgstr "ما تُرجعه {$function} للإعداد المحلي والفئة: 
 #, elixir-autogen, icu-format
 msgid "no unit is built until the amount parses to a number and a unit is chosen"
 msgstr "لا تُنشأ وحدة حتى تُحلَّل الكمية إلى رقم وتُختار وحدة"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:279
+#, elixir-autogen, icu-format
+msgid "(empty)"
+msgstr "(فارغ)"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "Amount"
+msgstr "المبلغ"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:238
+#, elixir-autogen, icu-format
+msgid "Canonical"
+msgstr "الصيغة القياسية"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:213
+#, elixir-autogen, icu-format
+msgid "Cross-locale formatting"
+msgstr "التنسيق عبر الإعدادات المحلية"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:202
+#, elixir-autogen, icu-format
+msgid "Cross-locale parsing"
+msgstr "التحليل عبر الإعدادات المحلية"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:240
+#, elixir-autogen, icu-format
+msgid "Formatted"
+msgstr "المنسَّق"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:239
+#, elixir-autogen, icu-format
+msgid "Formatted back"
+msgstr "المنسَّق مجددًا"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:242
+#, elixir-autogen, icu-format
+msgid "Group"
+msgstr "فاصل المجموعات"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:218
+#, elixir-autogen, icu-format
+msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
+msgstr "بالصيغة القياسية: نقطة فاصلًا عشريًا ودون تجميع، مثل 1234567.89."
+
+#: lib/localize_playground_web/components/inputs_components.ex:129
+#, elixir-autogen, icu-format
+msgid "Input"
+msgstr "الحقل"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:227
+#, elixir-autogen, icu-format
+msgid "Locale number data"
+msgstr "بيانات الأرقام للإعداد المحلي"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:243
+#, elixir-autogen, icu-format
+msgid "Minus"
+msgstr "علامة السالب"
+
+#: lib/localize_playground_web/components/inputs_components.ex:55
+#, elixir-autogen, icu-format
+msgid "Pages"
+msgstr "الصفحات"
+
+#: lib/localize_playground_web/components/inputs_components.ex:130
+#, elixir-autogen, icu-format
+msgid "Parse"
+msgstr "التحليل"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Text to parse"
+msgstr "النص المراد تحليله"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:223
+#, elixir-autogen, icu-format
+msgid "The amount is not in canonical form, so nothing is formatted."
+msgstr "المبلغ ليس بالصيغة القياسية، لذا لا يُنسَّق شيء."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#, elixir-autogen, icu-format
+msgid "The same amount formatted in every locale with {$function}."
+msgstr "المبلغ نفسه منسقًا في كل إعداد محلي باستخدام {$function}."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:204
+#, elixir-autogen, icu-format
+msgid "The same text parsed under every locale with {$function}: the decimal and grouping separators mean different things in each."
+msgstr "النص نفسه محللًا في كل إعداد محلي باستخدام {$function}: للفواصل العشرية وفواصل المجموعات معانٍ مختلفة في كل منها."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:207
+#, elixir-autogen, icu-format
+msgid "Try 1,234.56, 1.234,56, 1 234,56 or (1234.56)."
+msgstr "جرّب 1,234.56 أو 1.234,56 أو 1 234,56 أو (1234.56)."
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:229
+#, elixir-autogen, icu-format
+msgid "What {$function} gives the input hook for each locale."
+msgstr "ما تعطيه {$function} لخطاف الحقل في كل إعداد محلي."

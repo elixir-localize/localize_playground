@@ -5,7 +5,13 @@ defmodule LocalizePlaygroundWeb.Layouts do
 
   # The live actions of the pages in the Inputs section, which all
   # light the one Inputs tab.
-  @inputs_actions [:inputs_number, :inputs_unit]
+  @inputs_actions [
+    :inputs_number,
+    :inputs_number_parse,
+    :inputs_number_format,
+    :inputs_number_locale,
+    :inputs_unit
+  ]
 
   def tab_href(nil, path), do: path
   def tab_href("", path), do: path

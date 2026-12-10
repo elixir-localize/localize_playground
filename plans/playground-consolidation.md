@@ -68,13 +68,13 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [ ] **Inputs section with four families** — sub-navigation and the Number, Date, Unit and Money input pages, ported from the two visualizers. Landed: `/inputs` redirects to `/inputs/number`, the sub-navigation, the Number page (`Inputs.NumberLive`) and the Unit page (`Inputs.UnitLive`, with the `UnitPicker` hook and the component stylesheet). The Date and Money pages wait on the second task's dependencies.
 
-* [ ] **Shared parse, format and locale tables** — one implementation with number and money modes, including the money currency table.
+* [ ] **Shared parse, format and locale tables** — one implementation with number and money modes, including the money currency table. Landed: `Inputs.TablesLive` at `/inputs/number/parse`, `/format` and `/locale`, keyed by live action so the money mode adds routes, with the text kept in the URL. The money mode waits on the second task.
 
 * [ ] **Formatter options form on the Money page** — ported from `MoneyInputPlayground.Visualizer.FormatterOptionsForm`, reading the same `fo_` parameters.
 
 * [ ] **Plain-form page** — `/inputs/form`, controller-rendered, one input of each family.
 
-* [ ] **Redirects for the old paths** — every row of the URL map, with a test each.
+* [ ] **Redirects for the old paths** — every row of the URL map, with a test each. Landed: `/number`, `/number/input`, `/number/parse`, `/number/format`, `/number/locale`, `/unit` and `/unit/input`, each tested with and without a query string. The date and money rows wait on their pages.
 
 * [ ] **Port the adversarial tests** — from both visualizers' test suites.
 

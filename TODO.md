@@ -10,7 +10,7 @@
 
 ## In progress
 
-* [ ] **Fold the two input playgrounds into this app** — `localize_inputs_playground` and `money_input_playground` become this app's Inputs section, and the two apps are retired. The section, its Number and Unit pages and the `/inputs` redirect have landed. Plan and tasks in [plans/playground-consolidation.md](plans/playground-consolidation.md).
+* [ ] **Fold the two input playgrounds into this app** — `localize_inputs_playground` and `money_input_playground` become this app's Inputs section, and the two apps are retired. The section, its Number and Unit pages, the number parse, format and locale tables, and the redirects for the old number and unit paths have landed. Plan and tasks in [plans/playground-consolidation.md](plans/playground-consolidation.md).
 
 ## Done
 
