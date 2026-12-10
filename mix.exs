@@ -29,6 +29,11 @@ defmodule LocalizePlayground.MixProject do
       {:localize, "~> 1.14"},
       # The percent input and the unit picker arrive in 0.4.
       {:localize_number_inputs, "~> 0.4"},
+      {:localize_datetime_inputs, "~> 0.4"},
+      # `:formatter_options` arrives in 0.4.
+      {:ex_money_input, "~> 0.4"},
+      # `Money` is built and formatted directly on the Money page.
+      {:ex_money, "~> 6.4"},
       # `Localize.Inputs.ValidationError` is matched on the Inputs page.
       {:localize_inputs_core, "~> 0.3"},
       {:localize_web, "~> 1.7"},

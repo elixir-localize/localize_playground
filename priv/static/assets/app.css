@@ -1647,6 +1647,24 @@ input[type="text"],
   --li-radius: var(--lp-radius-sm);
 }
 
+/* ex_money_input reads the matching `--mi-*` set. Its stylesheet sets
+   dark-mode values on `:root:not([data-theme="light"])`, so the mapping
+   names that selector too to win the cascade. */
+:root,
+:root:not([data-theme="light"]) {
+  --mi-border: var(--lp-border);
+  --mi-border-focus: var(--lp-accent);
+  --mi-bg: var(--lp-surface);
+  --mi-bg-muted: var(--lp-surface-2);
+  --mi-fg: var(--lp-text);
+  --mi-fg-muted: var(--lp-text-dim);
+  --mi-accent: var(--lp-accent-strong);
+  --mi-accent-fg: var(--lp-text);
+  --mi-row-hover: var(--lp-surface-2);
+  --mi-radius: var(--lp-radius-sm);
+  --mi-font: inherit;
+}
+
 /* Inputs section — the sub-navigation between the input families sits
    below the app's tabs, in the same style one size down. */
 nav.lp-subtabs { display: flex; flex-wrap: wrap; gap: var(--lp-space-xs); margin-block-end: var(--lp-space-md); }

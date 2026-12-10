@@ -2,6 +2,10 @@ import "phoenix_html"
 import {Socket} from "phoenix"
 import {LiveSocket} from "phoenix_live_view"
 import NumberInputHooks from "localize_number_inputs"
+// localize_datetime_inputs ships no package.json, so its hooks are imported
+// from deps by path, as its README shows.
+import DateInputHooks from "../../deps/localize_datetime_inputs/priv/static/localize_datetime_inputs.js"
+import MoneyInputHooks from "ex_money_input"
 
 const Hooks = {}
 
@@ -249,10 +253,18 @@ const csrfToken = document
 // input.
 NumberInputHooks.configure({AutoNumeric: window.AutoNumeric})
 
+// localize_datetime_inputs: DatePicker and RangePicker drive the calendar
+// grids of <.date_input> and <.date_range_input>, with no peer dependency.
+// ex_money_input: MoneyInput formats <.money_input> with the same AutoNumeric,
+// and CurrencyPicker drives its searchable currency list.
+MoneyInputHooks.configure({AutoNumeric: window.AutoNumeric})
+
 const AllHooks = Object.assign(
   {},
   Hooks,
   {NumberInput: NumberInputHooks.NumberInput, UnitPicker: NumberInputHooks.UnitPicker},
+  {DatePicker: DateInputHooks.DatePicker, RangePicker: DateInputHooks.RangePicker},
+  {MoneyInput: MoneyInputHooks.MoneyInput, CurrencyPicker: MoneyInputHooks.CurrencyPicker},
   window.Mf2WasmEditor?.Hooks || {}
 )
 

@@ -2,6 +2,8 @@
 
 ## Open
 
+* [ ] **Import the date hooks by package name** — `assets/js/app.js` imports `localize_datetime_inputs` from `deps/` by path because 0.4.0 ships no `package.json`. Switch to `import ... from "localize_datetime_inputs"` once the release that adds it (0.4.1, unreleased) is on hex.
+
 * [ ] **Forged locale parameters crash nine pages** — `?locale[a]=1` answers 500 on Calendars, Collation, Dates, Durations, Intervals, Lists, Messages, Numbers and Units (and `locale[]` on Collation and Numbers), because each mount reads `params["locale"]` without checking it is a string. Fix the mounts and extend `InputsRoutesTest`'s hostile-parameter matrix to every page.
 
 * [ ] **Per-mille input on the Inputs tab** — add it beside `<.percent_input>` once `localize_number_inputs` has one.
@@ -14,7 +16,7 @@
 
 ## In progress
 
-* [ ] **Fold the two input playgrounds into this app** — `localize_inputs_playground` and `money_input_playground` become this app's Inputs section, and the two apps are retired. The section, its Number and Unit pages, the number parse, format and locale tables, the redirects for the old number and unit paths, and the adversarial and atom-safety tests for those pages have landed. Plan and tasks in [plans/playground-consolidation.md](plans/playground-consolidation.md).
+* [ ] **Fold the two input playgrounds into this app** — `localize_inputs_playground` and `money_input_playground` become this app's Inputs section, and the two apps are retired. The section, its Number and Unit pages, the number parse, format and locale tables, the redirects for the old number and unit paths, the adversarial and atom-safety tests for those pages, hex dependencies, and the date and money dependencies and hooks have landed. Plan and tasks in [plans/playground-consolidation.md](plans/playground-consolidation.md).
 
 ## Done
 

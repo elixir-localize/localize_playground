@@ -10,9 +10,11 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <%!-- The localize_number_inputs component stylesheet, before the app's
-          own so the app's rules win the cascade. --%>
+    <%!-- The input components' stylesheets, before the app's own so the
+          app's rules win the cascade. --%>
     <link rel="stylesheet" href="/localize_number_inputs/localize_number_inputs.css" />
+    <link rel="stylesheet" href="/localize_datetime_inputs/localize_datetime_inputs.css" />
+    <link rel="stylesheet" href="/ex_money_input/money_input.css" />
     <link phx-track-static rel="stylesheet" href="/assets/app.css" />
     <%!-- MF2_EDITOR_INTEGRATION: token theme stylesheet
 
@@ -48,7 +50,7 @@
 
           Guide: https://hexdocs.pm/mf2_wasm_editor/wiring.html#2-emit-the-script-tags-in-the-root-layout --%>
     {raw(Mf2WasmEditor.script_tags())}
-    <%!-- AutoNumeric formats the localize_number_inputs fields as the user
+    <%!-- AutoNumeric formats the number and money input fields as the user
           types (Inputs tab). It is a peer dependency of that library; loaded
           from a CDN because the playground has no npm toolchain. A classic
           deferred script runs before app.js, which hands it to the hooks. --%>

@@ -16,6 +16,11 @@ config :phoenix, :json_library, JSON
 # shifted between IANA zones (e.g., DateTime.shift_zone(dt, "Asia/Tokyo")).
 config :elixir, :time_zone_database, Tz.TimeZoneDatabase
 
+# The Money pages format and parse amounts; they never convert between
+# currencies, so ex_money's exchange-rate service, which polls a remote
+# API, is not started.
+config :ex_money, auto_start_exchange_rate_service: false
+
 config :esbuild,
   version: "0.23.0",
   default: [

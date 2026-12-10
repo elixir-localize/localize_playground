@@ -44,6 +44,22 @@ defmodule LocalizePlaygroundWeb.Endpoint do
     only: ~w(localize_number_inputs.css)
   )
 
+  # The stylesheets localize_datetime_inputs and ex_money_input ship for
+  # their pickers, one file each.
+  plug(Plug.Static,
+    at: "/localize_datetime_inputs",
+    from: {:localize_datetime_inputs, "priv/static"},
+    gzip: false,
+    only: ~w(localize_datetime_inputs.css)
+  )
+
+  plug(Plug.Static,
+    at: "/ex_money_input",
+    from: {:ex_money_input, "priv/static"},
+    gzip: false,
+    only: ~w(money_input.css)
+  )
+
   plug(Plug.Static,
     at: "/mf2_editor",
     from: {:mf2_wasm_editor, "priv/static"},
