@@ -76,7 +76,7 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [ ] **Redirects for the old paths** — every row of the URL map, with a test each. Landed: `/number`, `/number/input`, `/number/parse`, `/number/format`, `/number/locale`, `/unit` and `/unit/input`, each tested with and without a query string. The date and money rows wait on their pages.
 
-* [ ] **Port the adversarial tests** — from both visualizers' test suites.
+* [ ] **Port the adversarial tests** — from both visualizers' test suites. Landed: `InputsRoutesTest` (every Inputs page and old path with hostile locales, text, amounts, categories and parameter shapes) and `AtomSafetyTest` (no atom-making calls in `lib/`). The money and date routes and the formatter-option cases join with their pages.
 
 * [ ] **Point the libraries' docs at the new pages** — `ex_money_input` README and integration guide, done in that repository.
 

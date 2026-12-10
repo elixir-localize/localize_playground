@@ -53,13 +53,13 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
     socket =
       socket
       |> apply_strings(params, [
-        "locale",
-        "from_date",
-        "to_date",
-        "from_time",
-        "to_time",
-        "from_datetime",
-        "to_datetime"
+        :locale,
+        :from_date,
+        :to_date,
+        :from_time,
+        :to_time,
+        :from_datetime,
+        :to_datetime
       ])
       |> Params.assign_known_atoms(params,
         family: Enum.map(@families, & &1.id),
@@ -80,9 +80,9 @@ defmodule LocalizePlaygroundWeb.IntervalsLive do
 
   defp apply_strings(socket, params, keys) do
     Enum.reduce(keys, socket, fn key, acc ->
-      case Map.get(params, key) do
-        nil -> acc
-        value -> assign(acc, String.to_atom(key), value)
+      case Map.fetch(params, Atom.to_string(key)) do
+        {:ok, value} when is_binary(value) -> assign(acc, key, value)
+        _absent_or_not_a_string -> acc
       end
     end)
   end

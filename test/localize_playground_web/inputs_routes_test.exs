@@ -1,0 +1,138 @@
+defmodule LocalizePlaygroundWeb.InputsRoutesTest do
+  @moduledoc """
+  Every route of the Inputs section, and every old path that redirects
+  into it, requested with hostile query parameters: unknown, empty,
+  over-long and control-character locales, garbage categories, amounts
+  and text, and parameters of the wrong shape. Each request must render
+  or redirect; none may raise or answer with an error.
+
+  Ported from `localize_inputs_playground`'s smoke test. The money and
+  date routes join when their pages land.
+  """
+
+  use ExUnit.Case, async: true
+
+  import Phoenix.ConnTest
+
+  @endpoint LocalizePlaygroundWeb.Endpoint
+
+  @pages ~w(/inputs/number /inputs/unit /inputs/number/parse /inputs/number/format /inputs/number/locale)
+
+  @redirects ~w(/inputs /number /number/input /number/parse /number/format /number/locale /unit /unit/input)
+
+  @bad_locales [
+    "",
+    "xx-XX",
+    "garbage",
+    "🙂",
+    "en-u-ca-zzzz",
+    "und",
+    "root",
+    "en\u0000",
+    "\u202Een",
+    "../../etc/passwd",
+    ":\"\"",
+    String.duplicate("a", 200),
+    String.duplicate("en-", 500)
+  ]
+
+  @bad_text [
+    "",
+    "garbage",
+    "1.2.3.4",
+    "🙂",
+    "1e999999999",
+    "-1e-999999999",
+    "NaN",
+    "Infinity",
+    "∞",
+    "(45)",
+    "--1",
+    "%",
+    "١٢٣٤٫٥",
+    "\u202E1,234",
+    "<script>alert(1)</script>",
+    String.duplicate("9", 100),
+    String.duplicate("1,", 5_000)
+  ]
+
+  @bad_categories [
+    "",
+    "bogus",
+    "🙂",
+    "Length",
+    "length ",
+    "year-duration-x",
+    String.duplicate("z", 300)
+  ]
+
+  # Parameters of a shape no form sends: lists and maps where a
+  # string is expected.
+  @bad_shapes ["[]=1", "[a]=1", "[][]=1"]
+
+  describe "every page" do
+    test "renders with a hostile locale" do
+      for page <- @pages, locale <- @bad_locales do
+        assert_renders(page, [{"locale", locale}])
+      end
+    end
+
+    test "renders with a hostile interface locale" do
+      for page <- @pages, ui_locale <- @bad_locales do
+        assert_renders(page, [{"ui_locale", ui_locale}])
+      end
+    end
+
+    test "renders with a parameter of the wrong shape" do
+      for page <- @pages,
+          name <- ~w(locale ui_locale category input amount),
+          shape <- @bad_shapes do
+        conn = get(build_conn(), page <> "?ui_locale=en&" <> name <> shape)
+
+        assert conn.status == 200, "#{page}?#{name}#{shape} answered #{conn.status}"
+      end
+    end
+  end
+
+  describe "the Unit page" do
+    test "renders with a hostile locale and category" do
+      for locale <- ["", "xx-XX", "🙂"], category <- @bad_categories do
+        assert_renders("/inputs/unit", [{"locale", locale}, {"category", category}])
+      end
+    end
+  end
+
+  describe "the tables" do
+    test "render with hostile text to parse" do
+      for input <- @bad_text do
+        assert_renders("/inputs/number/parse", [{"input", input}])
+      end
+    end
+
+    test "render with a hostile amount to format" do
+      for amount <- @bad_text do
+        assert_renders("/inputs/number/format", [{"amount", amount}])
+      end
+    end
+  end
+
+  describe "every old path" do
+    test "redirects with hostile parameters" do
+      for path <- @redirects, locale <- @bad_locales do
+        conn = get(build_conn(), path <> "?" <> URI.encode_query([{"locale", locale}]))
+
+        assert conn.status == 302
+        assert [location] = Plug.Conn.get_resp_header(conn, "location")
+        assert String.starts_with?(location, "/inputs/")
+      end
+    end
+  end
+
+  defp assert_renders(path, params) do
+    conn = get(build_conn(), path, Map.new([{"ui_locale", "en"} | params]))
+
+    if conn.status != 200 do
+      flunk("#{path} with #{inspect(params)} answered #{conn.status}")
+    end
+  end
+end

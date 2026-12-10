@@ -246,26 +246,26 @@ defmodule LocalizePlaygroundWeb.PageLive do
 
   defp apply_params(socket, params) do
     string_keys = [
-      "locale",
-      "number",
-      "range_end",
-      "currency",
-      "rbnf_rule",
-      "custom_pattern",
-      "min_fractional_digits",
-      "max_fractional_digits",
-      "round_nearest",
-      "minimum_integer_digits",
-      "maximum_integer_digits",
-      "minimum_significant_digits",
-      "maximum_significant_digits"
+      :locale,
+      :number,
+      :range_end,
+      :currency,
+      :rbnf_rule,
+      :custom_pattern,
+      :min_fractional_digits,
+      :max_fractional_digits,
+      :round_nearest,
+      :minimum_integer_digits,
+      :maximum_integer_digits,
+      :minimum_significant_digits,
+      :maximum_significant_digits
     ]
 
     socket =
       Enum.reduce(string_keys, socket, fn key, acc ->
-        case Map.fetch(params, key) do
-          {:ok, value} -> assign(acc, String.to_atom(key), value)
-          :error -> acc
+        case Map.fetch(params, Atom.to_string(key)) do
+          {:ok, value} when is_binary(value) -> assign(acc, key, value)
+          _absent_or_not_a_string -> acc
         end
       end)
 

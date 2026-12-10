@@ -134,13 +134,13 @@ defmodule LocalizePlaygroundWeb.DatesLive do
     socket =
       socket
       |> apply_string_params(params, [
-        "locale",
-        "skeleton",
-        "pattern",
-        "date_text",
-        "time_text",
-        "datetime_text",
-        "timezone"
+        :locale,
+        :skeleton,
+        :pattern,
+        :date_text,
+        :time_text,
+        :datetime_text,
+        :timezone
       ])
       |> Params.assign_known_atoms(params,
         family: Enum.map(@families, & &1.id),
@@ -178,9 +178,9 @@ defmodule LocalizePlaygroundWeb.DatesLive do
 
   defp apply_string_params(socket, params, keys) do
     Enum.reduce(keys, socket, fn key, acc ->
-      case Map.fetch(params, key) do
-        {:ok, value} when is_binary(value) -> assign(acc, String.to_atom(key), value)
-        _ -> acc
+      case Map.fetch(params, Atom.to_string(key)) do
+        {:ok, value} when is_binary(value) -> assign(acc, key, value)
+        _absent_or_not_a_string -> acc
       end
     end)
   end

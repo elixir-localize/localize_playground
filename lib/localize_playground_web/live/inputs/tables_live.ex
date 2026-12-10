@@ -133,7 +133,7 @@ defmodule LocalizePlaygroundWeb.Inputs.TablesLive do
   end
 
   defp compute(%{assigns: %{table: :format}} = socket) do
-    decimal = canonical_decimal(socket.assigns.amount)
+    {amount_error, decimal} = canonical_decimal(socket.assigns.amount)
 
     rows =
       for {locale, language_tag, name} <- socket.assigns.locales do
@@ -141,7 +141,7 @@ defmodule LocalizePlaygroundWeb.Inputs.TablesLive do
       end
 
     socket
-    |> assign(:amount_valid?, not is_nil(decimal))
+    |> assign(:amount_error, amount_error)
     |> assign(:rows, rows)
   end
 
@@ -184,13 +184,21 @@ defmodule LocalizePlaygroundWeb.Inputs.TablesLive do
 
   # The format table takes the amount in canonical form: digits, an
   # optional sign and a period as the decimal separator, with no
-  # grouping and no exponent. Anything else, including an exponent
-  # that would write out an enormous number, is not formatted.
+  # grouping and no exponent, so an exponent cannot ask for an enormous
+  # number. Decimal reads at most a few dozen digits; a longer amount
+  # is reported rather than formatted.
   defp canonical_decimal(amount) do
     if Regex.match?(@canonical_amount, amount) do
-      Decimal.new(amount)
+      read_decimal(amount)
     else
-      nil
+      {:not_canonical, nil}
+    end
+  end
+
+  defp read_decimal(amount) do
+    case Decimal.parse(amount) do
+      {%Decimal{} = decimal, ""} -> {nil, decimal}
+      _too_long -> {:too_long, nil}
     end
   end
 
@@ -219,8 +227,11 @@ defmodule LocalizePlaygroundWeb.Inputs.TablesLive do
           <input id="table-amount" name="amount" type="text" value={@amount} phx-debounce="300" />
         </.field>
       </form>
-      <div :if={not @amount_valid?} class="lp-error">
+      <div :if={@amount_error == :not_canonical} class="lp-error">
         {~t"The amount is not in canonical form, so nothing is formatted."}
+      </div>
+      <div :if={@amount_error == :too_long} class="lp-error">
+        {~t"The amount has more digits than Decimal reads, so nothing is formatted."}
       </div>
     </.section>
 
