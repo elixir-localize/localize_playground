@@ -39,6 +39,9 @@ defmodule LocalizePlaygroundWeb.Router do
     live("/inputs/date/range-picker", Inputs.DateLive, :inputs_date_range_picker)
     live("/inputs/date/live", Inputs.DateLive, :inputs_date_live)
     live("/inputs/money", Inputs.MoneyLive, :inputs_money)
+    live("/inputs/money/parse", Inputs.TablesLive, :inputs_money_parse)
+    live("/inputs/money/format", Inputs.TablesLive, :inputs_money_format)
+    live("/inputs/money/locale", Inputs.TablesLive, :inputs_money_locale)
     live("/inputs/unit", Inputs.UnitLive, :inputs_unit)
 
     # The pages of the retired localize_inputs_playground, so its links
@@ -62,6 +65,24 @@ defmodule LocalizePlaygroundWeb.Router do
     get("/money/input", RedirectController, :show, assigns: %{to: "/inputs/money"})
     get("/unit", RedirectController, :show, assigns: %{to: "/inputs/unit"})
     get("/unit/input", RedirectController, :show, assigns: %{to: "/inputs/unit"})
+
+    # The pages of the retired money_input_playground, so its links keep
+    # working once elixir-money-input.fly.dev points here. Its "/" was
+    # the input page; here "/" is the Locales page, so only these move.
+    # Its parse table defaulted to number mode and its format table to
+    # money mode, and `mode` picked the other.
+    get("/input", RedirectController, :show, assigns: %{to: "/inputs/money"})
+
+    get("/parse", RedirectController, :show,
+      assigns: %{to: "/inputs/number/parse", modes: %{"money" => "/inputs/money/parse"}}
+    )
+
+    get("/format", RedirectController, :show,
+      assigns: %{to: "/inputs/money/format", modes: %{"number" => "/inputs/number/format"}}
+    )
+
+    get("/locale", RedirectController, :show, assigns: %{to: "/inputs/money/locale"})
+
     live("/dates", DatesLive, :dates)
     live("/intervals", IntervalsLive, :intervals)
     live("/durations", DurationsLive, :durations)

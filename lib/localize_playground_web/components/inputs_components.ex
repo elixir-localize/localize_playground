@@ -27,7 +27,7 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
   * `assigns` holds `:current`, the family of the page being shown
     (`:number`, `:date`, `:money` or `:unit`), `:page`, the page of that
     family (`:input` by default; `:parse`, `:format` and `:locale`
-    for numbers, `:range`, `:range_picker` and `:live` for dates), and `:locale`, the locale each link carries as its
+    for numbers and money, `:range`, `:range_picker` and `:live` for dates), and `:locale`, the locale each link carries as its
     `locale` parameter.
 
   ### Returns
@@ -141,6 +141,15 @@ defmodule LocalizePlaygroundWeb.InputsComponents do
       {:range, ~t"Range", "/inputs/date/range"},
       {:range_picker, ~t"Range picker", "/inputs/date/range-picker"},
       {:live, ~t"Server-rendered grid", "/inputs/date/live"}
+    ]
+  end
+
+  defp family_pages(:money) do
+    [
+      {:input, ~t"Input", "/inputs/money"},
+      {:parse, ~t"Parse", "/inputs/money/parse"},
+      {:format, ~t"Format", "/inputs/money/format"},
+      {:locale, ~t"Locale", "/inputs/money/locale"}
     ]
   end
 

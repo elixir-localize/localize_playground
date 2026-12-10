@@ -152,13 +152,11 @@ defmodule LocalizePlaygroundWeb.Inputs.MoneyLive do
 
   # A currency code is matched against the codes Localize knows, so no
   # atom is made from the parameter.
-  defp known_currency(nil) do
-    nil
-  end
-
   defp known_currency(text) do
-    code = String.upcase(String.trim(text))
-    Enum.find(Localize.Currency.known_currency_codes(), &(Atom.to_string(&1) == code))
+    case LocalizePlaygroundWeb.Params.known_currency(text) do
+      {:ok, currency} -> currency
+      :error -> nil
+    end
   end
 
   defp preferred_currencies(nil) do

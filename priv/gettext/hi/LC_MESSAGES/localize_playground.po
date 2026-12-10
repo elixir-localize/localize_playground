@@ -255,6 +255,7 @@ msgstr "क्रमबद्धता कॉल क्लिपबोर्ड 
 msgid "Could not resolve pattern:"
 msgstr "पैटर्न हल नहीं हो सका:"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:499
 #: lib/localize_playground_web/live/numbers_live.ex:104
 #: lib/localize_playground_web/live/numbers_live.ex:132
 #: lib/localize_playground_web/live/page_live.ex:22
@@ -289,7 +290,7 @@ msgstr "तिथि (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
-#: lib/localize_playground_web/live/inputs/money_live.ex:315
+#: lib/localize_playground_web/live/inputs/money_live.ex:313
 #: lib/localize_playground_web/live/inputs/number_live.ex:245
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
@@ -307,6 +308,7 @@ msgid "Family"
 msgstr "परिवार"
 
 #: lib/localize_playground_web/components/inputs_components.ex:133
+#: lib/localize_playground_web/components/inputs_components.ex:151
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -381,15 +383,16 @@ msgid "Input mode"
 msgstr "इनपुट मोड"
 
 #: lib/localize_playground_web/components/inputs_components.ex:134
+#: lib/localize_playground_web/components/inputs_components.ex:152
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/date_live.ex:284
-#: lib/localize_playground_web/live/inputs/money_live.ex:278
+#: lib/localize_playground_web/live/inputs/money_live.ex:276
 #: lib/localize_playground_web/live/inputs/number_live.ex:215
 #: lib/localize_playground_web/live/inputs/number_live.ex:217
-#: lib/localize_playground_web/live/inputs/tables_live.ex:247
+#: lib/localize_playground_web/live/inputs/tables_live.ex:371
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
@@ -453,7 +456,7 @@ msgstr "अभी तक मान्य लोकेल नहीं:"
 msgid "Number"
 msgstr "संख्या"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:255
+#: lib/localize_playground_web/live/inputs/tables_live.ex:379
 #: lib/localize_playground_web/live/numbers_live.ex:231
 #: lib/localize_playground_web/live/numbers_live.ex:581
 #: lib/localize_playground_web/views/locale_view.ex:39
@@ -745,7 +748,7 @@ msgstr "दिनांक और समय अंतराल"
 msgid "Date interval"
 msgstr "दिनांक अंतराल"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:252
+#: lib/localize_playground_web/live/inputs/tables_live.ex:376
 #: lib/localize_playground_web/live/page_live.ex:17
 #, elixir-autogen, icu-format
 msgid "Decimal"
@@ -1059,6 +1062,7 @@ msgstr "ऊपरी घातांक"
 msgid "Suppress segmentation"
 msgstr "खंडन दबाएँ"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:380
 #: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
@@ -2551,7 +2555,7 @@ msgstr "संख्या इनपुट"
 #: lib/localize_playground_web/live/inputs/date_live.ex:403
 #: lib/localize_playground_web/live/inputs/date_live.ex:419
 #: lib/localize_playground_web/live/inputs/number_live.ex:351
-#: lib/localize_playground_web/live/inputs/tables_live.ex:248
+#: lib/localize_playground_web/live/inputs/tables_live.ex:372
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
@@ -2577,7 +2581,7 @@ msgstr "केवल वैज्ञानिक फ़ॉर्मैट"
 msgid "Sign display"
 msgstr "चिह्न प्रदर्शन"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:357
+#: lib/localize_playground_web/live/inputs/money_live.ex:355
 #: lib/localize_playground_web/live/inputs/number_live.ex:349
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
@@ -2602,7 +2606,7 @@ msgstr "अंत के शून्य का प्रदर्शन"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:408
 #: lib/localize_playground_web/live/inputs/date_live.ex:424
-#: lib/localize_playground_web/live/inputs/money_live.ex:368
+#: lib/localize_playground_web/live/inputs/money_live.ex:366
 #: lib/localize_playground_web/live/inputs/number_live.ex:356
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
@@ -2640,7 +2644,7 @@ msgstr "इनपुट के प्रकार"
 msgid "Locale and category"
 msgstr "लोकेल और श्रेणी"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:315
+#: lib/localize_playground_web/live/inputs/money_live.ex:313
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #, elixir-autogen, icu-format
 msgid "The field renders in en."
@@ -2666,65 +2670,66 @@ msgstr "लोकेल और श्रेणी के लिए {$function} �
 msgid "no unit is built until the amount parses to a number and a unit is chosen"
 msgstr "जब तक मात्रा संख्या के रूप में पार्स न हो और इकाई न चुनी जाए, कोई इकाई नहीं बनती"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:290
+#: lib/localize_playground_web/live/inputs/tables_live.ex:412
 #, elixir-autogen, icu-format
 msgid "(empty)"
 msgstr "(खाली)"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:322
-#: lib/localize_playground_web/live/inputs/tables_live.ex:226
+#: lib/localize_playground_web/live/inputs/money_live.ex:320
+#: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
 msgid "Amount"
 msgstr "राशि"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:249
+#: lib/localize_playground_web/live/inputs/tables_live.ex:373
 #, elixir-autogen, icu-format
 msgid "Canonical"
 msgstr "मानक रूप"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:221
+#: lib/localize_playground_web/live/inputs/tables_live.ex:335
 #, elixir-autogen, icu-format
 msgid "Cross-locale formatting"
 msgstr "सभी लोकेल में फ़ॉर्मेटिंग"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:210
+#: lib/localize_playground_web/live/inputs/tables_live.ex:320
 #, elixir-autogen, icu-format
 msgid "Cross-locale parsing"
 msgstr "सभी लोकेल में पार्सिंग"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:364
-#: lib/localize_playground_web/live/inputs/tables_live.ex:251
+#: lib/localize_playground_web/live/inputs/money_live.ex:362
+#: lib/localize_playground_web/live/inputs/tables_live.ex:375
 #, elixir-autogen, icu-format
 msgid "Formatted"
 msgstr "फ़ॉर्मेट किया गया"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:250
+#: lib/localize_playground_web/live/inputs/tables_live.ex:374
 #, elixir-autogen, icu-format
 msgid "Formatted back"
 msgstr "वापस फ़ॉर्मेट किया गया"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:253
+#: lib/localize_playground_web/live/inputs/tables_live.ex:377
 #, elixir-autogen, icu-format
 msgid "Group"
 msgstr "समूह"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:226
+#: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "मानक रूप में: दशमलव विभाजक के रूप में बिंदु और कोई समूहन नहीं, जैसे 1234567.89।"
 
 #: lib/localize_playground_web/components/inputs_components.ex:131
 #: lib/localize_playground_web/components/inputs_components.ex:140
+#: lib/localize_playground_web/components/inputs_components.ex:149
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "इनपुट"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:238
+#: lib/localize_playground_web/live/inputs/tables_live.ex:356
 #, elixir-autogen, icu-format
 msgid "Locale number data"
 msgstr "लोकेल का संख्या डेटा"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:254
+#: lib/localize_playground_web/live/inputs/tables_live.ex:378
 #, elixir-autogen, icu-format
 msgid "Minus"
 msgstr "ऋण चिह्न"
@@ -2735,41 +2740,42 @@ msgid "Pages"
 msgstr "पृष्ठ"
 
 #: lib/localize_playground_web/components/inputs_components.ex:132
+#: lib/localize_playground_web/components/inputs_components.ex:150
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "पार्स"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#: lib/localize_playground_web/live/inputs/tables_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Text to parse"
 msgstr "पार्स करने के लिए टेक्स्ट"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:231
+#: lib/localize_playground_web/live/inputs/tables_live.ex:349
 #, elixir-autogen, icu-format
 msgid "The amount is not in canonical form, so nothing is formatted."
 msgstr "राशि मानक रूप में नहीं है, इसलिए कुछ भी फ़ॉर्मेट नहीं होता।"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:223
+#: lib/localize_playground_web/live/inputs/tables_live.ex:337
 #, elixir-autogen, icu-format
 msgid "The same amount formatted in every locale with {$function}."
 msgstr "{$function} से हर लोकेल में फ़ॉर्मेट की गई वही राशि।"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:212
+#: lib/localize_playground_web/live/inputs/tables_live.ex:322
 #, elixir-autogen, icu-format
 msgid "The same text parsed under every locale with {$function}: the decimal and grouping separators mean different things in each."
 msgstr "{$function} से हर लोकेल में पार्स किया गया वही टेक्स्ट: दशमलव और समूह विभाजकों का अर्थ हर लोकेल में अलग होता है।"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#: lib/localize_playground_web/live/inputs/tables_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Try 1,234.56, 1.234,56, 1 234,56 or (1234.56)."
 msgstr "1,234.56, 1.234,56, 1 234,56 या (1234.56) आज़माएँ।"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:240
+#: lib/localize_playground_web/live/inputs/tables_live.ex:358
 #, elixir-autogen, icu-format
 msgid "What {$function} gives the input hook for each locale."
 msgstr "{$function} हर लोकेल के लिए इनपुट हुक को क्या देता है।"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:234
+#: lib/localize_playground_web/live/inputs/tables_live.ex:352
 #, elixir-autogen, icu-format
 msgid "The amount has more digits than Decimal reads, so nothing is formatted."
 msgstr "राशि में Decimal जितने अंक पढ़ता है उससे अधिक अंक हैं, इसलिए कुछ भी फ़ॉर्मेट नहीं होता।"
@@ -2784,18 +2790,18 @@ msgstr "एक LiveComponent जो अपना ग्रिड सर्वर
 msgid "A text field in the locale's date format with a popup grid. The grid follows the Gregorian months and takes its labels from the browser's Intl.DateTimeFormat in the chosen calendar. The field submits the text and an ISO 8601 carrier."
 msgstr "लोकेल के दिनांक प्रारूप में एक टेक्स्ट फ़ील्ड, पॉपअप ग्रिड के साथ। ग्रिड ग्रेगोरियन महीनों का अनुसरण करता है और चुने गए कैलेंडर में ब्राउज़र के Intl.DateTimeFormat से अपने लेबल लेता है। फ़ील्ड टेक्स्ट और एक ISO 8601 सहायक मान भेजता है।"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:274
+#: lib/localize_playground_web/live/inputs/money_live.ex:272
 #, elixir-autogen, icu-format
 msgid "An amount field formatted as you type in the locale's number format, with the currency's symbol beside it. With the picker on, the symbol opens a searchable list of currencies. The field submits the amount and the currency code."
 msgstr "एक राशि फ़ील्ड जो टाइप करते समय लोकेल के संख्या प्रारूप में फ़ॉर्मेट होता है, बगल में मुद्रा का चिह्न रहता है। पिकर चालू होने पर चिह्न मुद्राओं की खोजने योग्य सूची खोलता है। फ़ील्ड राशि और मुद्रा कोड भेजता है।"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:359
+#: lib/localize_playground_web/live/inputs/money_live.ex:357
 #, elixir-autogen, icu-format
 msgid "Cast"
 msgstr "रूपांतरण"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:309
-#: lib/localize_playground_web/live/inputs/money_live.ex:319
+#: lib/localize_playground_web/live/inputs/money_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Component"
 msgstr "कंपोनेंट"
@@ -2815,12 +2821,12 @@ msgstr "दिनांक सीमा इनपुट"
 msgid "Date range picker"
 msgstr "दिनांक सीमा पिकर"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:285
+#: lib/localize_playground_web/live/inputs/money_live.ex:283
 #, elixir-autogen, icu-format
 msgid "Default currency"
 msgstr "डिफ़ॉल्ट मुद्रा"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:311
+#: lib/localize_playground_web/live/inputs/money_live.ex:309
 #, elixir-autogen, icu-format
 msgid "Embed the currency picker in the field"
 msgstr "मुद्रा पिकर को फ़ील्ड में शामिल करें"
@@ -2835,12 +2841,12 @@ msgstr "ISO सहायक मान"
 msgid "Money"
 msgstr "धन"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:272
+#: lib/localize_playground_web/live/inputs/money_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Money input"
 msgstr "धन इनपुट"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:366
+#: lib/localize_playground_web/live/inputs/money_live.ex:364
 #, elixir-autogen, icu-format
 msgid "Number only"
 msgstr "केवल संख्या"
@@ -2850,7 +2856,7 @@ msgstr "केवल संख्या"
 msgid "One popup for the whole range: the first click sets the start, the second the end, and a third starts again."
 msgstr "पूरी सीमा के लिए एक पॉपअप: पहला क्लिक आरंभ तय करता है, दूसरा अंत, और तीसरा फिर से शुरू करता है।"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:297
+#: lib/localize_playground_web/live/inputs/money_live.ex:295
 #, elixir-autogen, icu-format
 msgid "Preferred currencies"
 msgstr "पसंदीदा मुद्राएँ"
@@ -2865,7 +2871,7 @@ msgstr "सीमा पिकर"
 msgid "Read the selection"
 msgstr "चयन पढ़ें"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:340
+#: lib/localize_playground_web/live/inputs/money_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Resolved locale data"
 msgstr "निर्धारित लोकेल डेटा"
@@ -2891,18 +2897,18 @@ msgstr "भेजा गया टेक्स्ट"
 msgid "Two date fields, each with its own popup, submitted as the name suffixed _from and _to with an ISO 8601 carrier for each."
 msgstr "दो दिनांक फ़ील्ड, हर एक का अपना पॉपअप, नाम के साथ _from और _to प्रत्यय लगाकर भेजे जाते हैं, हर एक के साथ एक ISO 8601 सहायक मान।"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:336
+#: lib/localize_playground_web/live/inputs/money_live.ex:334
 #, elixir-autogen, icu-format
 msgid "Type an amount to see what the server reads."
 msgstr "सर्वर क्या पढ़ता है, यह देखने के लिए कोई राशि टाइप करें।"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:342
+#: lib/localize_playground_web/live/inputs/money_live.ex:340
 #, elixir-autogen, icu-format
 msgid "What Money.Input.Currency.currency_for_locale/2 returns for this locale and currency: the data the hook reads from the field's data attributes."
 msgstr "इस लोकेल और मुद्रा के लिए Money.Input.Currency.currency_for_locale/2 क्या लौटाता है: वह डेटा जो हुक फ़ील्ड के data एट्रिब्यूट से पढ़ता है।"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:319
-#: lib/localize_playground_web/live/inputs/money_live.ex:335
+#: lib/localize_playground_web/live/inputs/money_live.ex:333
 #, elixir-autogen, icu-format
 msgid "What the server reads"
 msgstr "सर्वर क्या पढ़ता है"
@@ -2921,3 +2927,28 @@ msgstr "प्रति हज़ार इनपुट"
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45‰, and the parser returns the fraction, 0.045. The sign takes the place the locale's percent pattern gives the percent sign. Pasting 45‰ puts 45 in the field."
 msgstr "फ़ील्ड में अंक रहता है, 45‰ के लिए 45, और पार्सर भिन्न लौटाता है, 0.045। चिह्न वहीं आता है जहाँ लोकेल का प्रतिशत पैटर्न प्रतिशत चिह्न रखता है। 45‰ पेस्ट करने पर फ़ील्ड में 45 आता है।"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:382
+#, elixir-autogen, icu-format
+msgid "ISO digits"
+msgstr "ISO अंक"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:381
+#, elixir-autogen, icu-format
+msgid "Position"
+msgstr "स्थान"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:340
+#, elixir-autogen, icu-format
+msgid "The same amount of one currency formatted in every locale with {$function}: the symbol moves, and the digits follow the currency."
+msgstr "एक मुद्रा की वही राशि, हर लोकेल में {$function} से फ़ॉर्मैट की गई: चिह्न की जगह बदलती है, और दशमलव अंक मुद्रा के अनुसार होते हैं।"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:325
+#, elixir-autogen, icu-format
+msgid "The same text parsed under every locale with {$function}, as the money input's submission is: the separators mean different things in each, and a currency symbol or code in the text overrides the currency below."
+msgstr "वही टेक्स्ट हर लोकेल में {$function} से पार्स किया गया, जैसे मनी इनपुट का सबमिशन होता है: विभाजकों का अर्थ हर लोकेल में अलग है, और टेक्स्ट में मुद्रा चिह्न या कोड नीचे दी गई मुद्रा पर प्राथमिकता लेता है।"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:361
+#, elixir-autogen, icu-format
+msgid "What {$function} gives the money input's hook for each locale and the currency below."
+msgstr "{$function} हर लोकेल और नीचे दी गई मुद्रा के लिए मनी इनपुट के हुक को क्या देता है।"

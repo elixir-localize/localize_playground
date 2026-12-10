@@ -38,7 +38,8 @@ The number input is shown by all three, and the money input by two. The cost of 
 | inputs.elixir-localize.com/unit/input | /inputs/unit |
 | inputs.elixir-localize.com/money/input | /inputs/money |
 | elixir-money-input.fly.dev/input | /inputs/money |
-| elixir-money-input.fly.dev/parse, /format, /locale | /inputs/money/parse, /format, /locale |
+| elixir-money-input.fly.dev/parse, /format | /inputs/number/parse and /inputs/money/format by default, the other family when `mode` names it |
+| elixir-money-input.fly.dev/locale | /inputs/money/locale |
 
 Query parameters carry over unchanged where the new page takes the same one (`locale`, `currency`, `value`, the `fo_` formatter options), so a shared link keeps its state.
 
@@ -68,13 +69,13 @@ Query parameters carry over unchanged where the new page takes the same one (`lo
 
 * [x] **Inputs section with four families** — sub-navigation and the Number, Date, Unit and Money input pages, ported from the two visualizers. Landed 2026-12-10: `Inputs.NumberLive`, `Inputs.UnitLive`, `Inputs.DateLive` (input, range, range picker and the server-rendered `DatePickerLive` grid, with a calendar picker) and `Inputs.MoneyLive` (locale, default currency, embedded picker and preferred currencies). The range picker loses its popup after the first click in a `phx-change` form, a `localize_datetime_inputs` defect.
 
-* [ ] **Shared parse, format and locale tables** — one implementation with number and money modes, including the money currency table. Landed: `Inputs.TablesLive` at `/inputs/number/parse`, `/format` and `/locale`, keyed by live action so the money mode adds routes, with the text kept in the URL. The money mode waits on the second task.
+* [x] **Shared parse, format and locale tables** — one implementation with number and money modes, including the money currency table. Landed 2026-12-10: `Inputs.TablesLive` serves `/inputs/number/*` and `/inputs/money/parse`, `/format` and `/locale` (cast with `Money.Input.Cast`, `Money.to_string/2`, `Money.Input.Currency.currency_for_locale/2`), the text and currency kept in the URL, the currency defaulting to the locale's.
 
 * [ ] **Formatter options form on the Money page** — ported from `MoneyInputPlayground.Visualizer.FormatterOptionsForm`, reading the same `fo_` parameters.
 
 * [ ] **Plain-form page** — `/inputs/form`, controller-rendered, one input of each family.
 
-* [ ] **Redirects for the old paths** — every row of the URL map, with a test each. Landed: `/number`, `/number/input`, `/number/parse`, `/number/format`, `/number/locale`, `/unit` and `/unit/input`, each tested with and without a query string. Then `/date`, `/date/input`, `/date/range`, `/date/range-picker`, `/date/live`, `/money` and `/money/input`. `money_input_playground`'s own `/input`, `/parse`, `/format` and `/locale` move with the money tables.
+* [x] **Redirects for the old paths** — every row of the URL map, with a test each. Landed 2026-12-10: all of `localize_inputs_playground`'s number, date, unit and money paths, and `money_input_playground`'s `/input`, `/parse`, `/format` and `/locale`, `/parse` and `/format` following its `mode` parameter; its `/` stays the Locales page. Each is tested with and without a query string.
 
 * [ ] **Port the adversarial tests** — from both visualizers' test suites. Landed: `InputsRoutesTest` (every Inputs page and old path with hostile locales, text, amounts, categories and parameter shapes) and `AtomSafetyTest` (no atom-making calls in `lib/`). The date and money pages joined the matrix with their parameter names; the formatter-option cases join with that form.
 

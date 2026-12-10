@@ -54,6 +54,47 @@ defmodule LocalizePlaygroundWeb.Params do
   end
 
   @doc """
+  Returns the currency code Localize knows whose name is `value`.
+
+  The code is matched against `Localize.Currency.known_currency_codes/0`,
+  ignoring case and surrounding whitespace, so no atom is made from the
+  param.
+
+  ### Arguments
+
+  * `value` is the param as the client sent it, usually a string.
+
+  ### Returns
+
+  * `{:ok, currency_code}` when `value` names a known currency, or
+
+  * `:error` otherwise, including for `nil`, `""` and any value that is
+    not a string.
+
+  ### Examples
+
+      iex> LocalizePlaygroundWeb.Params.known_currency(" eur ")
+      {:ok, :EUR}
+
+      iex> LocalizePlaygroundWeb.Params.known_currency("XYZZY")
+      :error
+
+  """
+  @spec known_currency(term()) :: {:ok, atom()} | :error
+  def known_currency(value) when is_binary(value) do
+    code =
+      value
+      |> String.trim()
+      |> String.upcase()
+
+    known_atom(code, Localize.Currency.known_currency_codes())
+  end
+
+  def known_currency(_value) do
+    :error
+  end
+
+  @doc """
   Assigns each option whose param names one of its allowed atoms.
 
   ### Arguments

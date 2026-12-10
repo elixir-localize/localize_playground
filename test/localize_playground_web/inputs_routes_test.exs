@@ -17,10 +17,12 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
   @endpoint LocalizePlaygroundWeb.Endpoint
 
   @pages ~w(/inputs/number /inputs/unit /inputs/number/parse /inputs/number/format /inputs/number/locale
-             /inputs/date /inputs/date/range /inputs/date/range-picker /inputs/date/live /inputs/money)
+             /inputs/date /inputs/date/range /inputs/date/range-picker /inputs/date/live /inputs/money
+             /inputs/money/parse /inputs/money/format /inputs/money/locale)
 
   @redirects ~w(/inputs /number /number/input /number/parse /number/format /number/locale /unit /unit/input
-                 /date /date/input /date/range /date/range-picker /date/live /money /money/input)
+                 /date /date/input /date/range /date/range-picker /date/live /money /money/input
+                 /input /parse /format /locale)
 
   @bad_locales [
     "",
@@ -88,7 +90,7 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
     test "renders with a parameter of the wrong shape" do
       for page <- @pages,
           name <-
-            ~w(locale ui_locale category input amount calendar date trip trip_from event default_currency picker preferred money_input),
+            ~w(locale ui_locale category input amount currency calendar date trip trip_from event default_currency picker preferred money_input),
           shape <- @bad_shapes do
         conn = get(build_conn(), page <> "?ui_locale=en&" <> name <> shape)
 
@@ -115,6 +117,14 @@ defmodule LocalizePlaygroundWeb.InputsRoutesTest do
     test "render with a hostile amount to format" do
       for amount <- @bad_text do
         assert_renders("/inputs/number/format", [{"amount", amount}])
+      end
+    end
+
+    test "render the money tables with hostile text, amount and currency" do
+      for text <- @bad_text do
+        assert_renders("/inputs/money/parse", [{"input", text}, {"currency", text}])
+        assert_renders("/inputs/money/format", [{"amount", text}, {"currency", text}])
+        assert_renders("/inputs/money/locale", [{"currency", text}, {"locale", text}])
       end
     end
   end

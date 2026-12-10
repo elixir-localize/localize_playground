@@ -43,4 +43,28 @@ defmodule LocalizePlaygroundWeb.ParamsTest do
       refute Map.has_key?(socket.assigns, :width)
     end
   end
+
+  describe "known_currency/1" do
+    test "matches a known code whatever its case and surrounding space" do
+      assert {:ok, :JPY} = Params.known_currency("jpy")
+      assert {:ok, :CHF} = Params.known_currency(" CHF")
+    end
+
+    test "rejects unknown codes, blanks and values that are not strings" do
+      for value <- [
+            "",
+            " ",
+            "EURO",
+            "XYZZY",
+            String.duplicate("A", 500),
+            nil,
+            :EUR,
+            12,
+            %{},
+            ["EUR"]
+          ] do
+        assert :error = Params.known_currency(value), inspect(value)
+      end
+    end
+  end
 end

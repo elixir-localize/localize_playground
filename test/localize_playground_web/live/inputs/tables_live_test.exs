@@ -8,8 +8,12 @@ defmodule LocalizePlaygroundWeb.Inputs.TablesLiveTest do
   @endpoint LocalizePlaygroundWeb.Endpoint
 
   defp render_table(table, params) do
+    render_table("number", table, params)
+  end
+
+  defp render_table(family, table, params) do
     build_conn()
-    |> get("/inputs/number/#{table}", Map.put(params, "ui_locale", "en"))
+    |> get("/inputs/#{family}/#{table}", Map.put(params, "ui_locale", "en"))
     |> html_response(200)
   end
 
@@ -104,6 +108,57 @@ defmodule LocalizePlaygroundWeb.Inputs.TablesLiveTest do
     end
   end
 
+  describe "the money tables" do
+    test "mark their page within the Money family" do
+      html = render_table("money", "format", %{"locale" => "de"})
+
+      assert html =~ ~s(aria-current="page" href="/inputs/money?locale=de")
+      assert html =~ ~s(aria-current="page" href="/inputs/money/format?locale=de")
+      assert html =~ ~s(href="/inputs/money/parse?locale=de")
+    end
+
+    test "parse the text as money in each locale with the given currency" do
+      html = render_table("money", "parse", %{"input" => "1.234,56", "currency" => "EUR"})
+
+      assert row(html, "de") =~ "EUR 1234.56 1234.56"
+      assert row(html, "en") =~ "Unable to create money from :EUR"
+    end
+
+    test "take the currency from a symbol in the text" do
+      assert row(
+               render_table("money", "parse", %{"input" => "$12.50", "currency" => "EUR"}),
+               "en"
+             ) =~
+               "USD 12.5"
+    end
+
+    test "format a canonical amount in each locale to the currency's digits" do
+      html = render_table("money", "format", %{"amount" => "1234.5", "currency" => "JPY"})
+
+      # Half to even: 1234.5 yen is 1234.
+      assert row(html, "en") =~ "¥1,234"
+      assert row(html, "de") =~ "1.234\u00A0¥"
+    end
+
+    test "show the currency's symbol, position and digits for each locale" do
+      html = render_table("money", "locale", %{"currency" => "CHF"})
+
+      assert row(html, "de-CH") =~ "CHF"
+      assert row(html, "en") =~ "prefix"
+      assert row(html, "de") =~ "suffix"
+    end
+
+    test "default the currency to the locale's own, then to USD" do
+      assert render_table("money", "locale", %{"locale" => "ja"}) =~
+               ~s(<option value="JPY" selected)
+
+      assert render_table("money", "locale", %{}) =~ ~s(<option value="USD" selected)
+
+      assert render_table("money", "locale", %{"currency" => "nope"}) =~
+               ~s(<option value="USD" selected)
+    end
+  end
+
   describe "update events" do
     defp socket(live_action) do
       socket = %Phoenix.LiveView.Socket{assigns: %{__changed__: %{}, live_action: live_action}}
@@ -121,6 +176,11 @@ defmodule LocalizePlaygroundWeb.Inputs.TablesLiveTest do
     test "keep the text and the locale in the URL" do
       assert patched_to(socket(:inputs_number_parse), %{"input" => "1 234,5"}) ==
                "/inputs/number/parse?locale=fr&input=1+234%2C5"
+    end
+
+    test "keep the money table's currency in the URL" do
+      assert patched_to(socket(:inputs_money_format), %{"amount" => "5", "currency" => "GBP"}) ==
+               "/inputs/money/format?locale=fr&amount=5&currency=GBP"
     end
 
     test "drop parameters that are not strings or not the table's" do

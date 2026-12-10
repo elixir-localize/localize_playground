@@ -255,6 +255,7 @@ msgstr "將排序呼叫複製到剪貼簿"
 msgid "Could not resolve pattern:"
 msgstr "無法解析樣式："
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:499
 #: lib/localize_playground_web/live/numbers_live.ex:104
 #: lib/localize_playground_web/live/numbers_live.ex:132
 #: lib/localize_playground_web/live/page_live.ex:22
@@ -289,7 +290,7 @@ msgstr "日期 (YYYY-MM-DD)"
 #: lib/localize_playground_web/live/dates_live.ex:580
 #: lib/localize_playground_web/live/durations_live.ex:343
 #: lib/localize_playground_web/live/inputs/date_live.ex:305
-#: lib/localize_playground_web/live/inputs/money_live.ex:315
+#: lib/localize_playground_web/live/inputs/money_live.ex:313
 #: lib/localize_playground_web/live/inputs/number_live.ex:245
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #: lib/localize_playground_web/live/intervals_live.ex:247
@@ -307,6 +308,7 @@ msgid "Family"
 msgstr "系列"
 
 #: lib/localize_playground_web/components/inputs_components.ex:133
+#: lib/localize_playground_web/components/inputs_components.ex:151
 #: lib/localize_playground_web/live/dates_live.ex:500
 #: lib/localize_playground_web/live/durations_live.ex:288
 #: lib/localize_playground_web/live/durations_live.ex:300
@@ -381,15 +383,16 @@ msgid "Input mode"
 msgstr "輸入模式"
 
 #: lib/localize_playground_web/components/inputs_components.ex:134
+#: lib/localize_playground_web/components/inputs_components.ex:152
 #: lib/localize_playground_web/live/calendars_live.ex:258
 #: lib/localize_playground_web/live/collation_live.ex:343
 #: lib/localize_playground_web/live/dates_live.ex:415
 #: lib/localize_playground_web/live/durations_live.ex:244
 #: lib/localize_playground_web/live/inputs/date_live.ex:284
-#: lib/localize_playground_web/live/inputs/money_live.ex:278
+#: lib/localize_playground_web/live/inputs/money_live.ex:276
 #: lib/localize_playground_web/live/inputs/number_live.ex:215
 #: lib/localize_playground_web/live/inputs/number_live.ex:217
-#: lib/localize_playground_web/live/inputs/tables_live.ex:247
+#: lib/localize_playground_web/live/inputs/tables_live.ex:371
 #: lib/localize_playground_web/live/inputs/unit_live.ex:233
 #: lib/localize_playground_web/live/intervals_live.ex:157
 #: lib/localize_playground_web/live/lists_live.ex:183
@@ -453,7 +456,7 @@ msgstr "尚非有效的地區設定："
 msgid "Number"
 msgstr "數字"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:255
+#: lib/localize_playground_web/live/inputs/tables_live.ex:379
 #: lib/localize_playground_web/live/numbers_live.ex:231
 #: lib/localize_playground_web/live/numbers_live.ex:581
 #: lib/localize_playground_web/views/locale_view.ex:39
@@ -745,7 +748,7 @@ msgstr "日期時間區間"
 msgid "Date interval"
 msgstr "日期區間"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:252
+#: lib/localize_playground_web/live/inputs/tables_live.ex:376
 #: lib/localize_playground_web/live/page_live.ex:17
 #, elixir-autogen, icu-format
 msgid "Decimal"
@@ -1059,6 +1062,7 @@ msgstr "上標指數"
 msgid "Suppress segmentation"
 msgstr "抑制分段"
 
+#: lib/localize_playground_web/live/inputs/tables_live.ex:380
 #: lib/localize_playground_web/live/numbers_live.ex:604
 #: lib/localize_playground_web/views/collation_view.ex:483
 #, elixir-autogen, icu-format
@@ -2551,7 +2555,7 @@ msgstr "數字輸入"
 #: lib/localize_playground_web/live/inputs/date_live.ex:403
 #: lib/localize_playground_web/live/inputs/date_live.ex:419
 #: lib/localize_playground_web/live/inputs/number_live.ex:351
-#: lib/localize_playground_web/live/inputs/tables_live.ex:248
+#: lib/localize_playground_web/live/inputs/tables_live.ex:372
 #: lib/localize_playground_web/live/inputs/unit_live.ex:272
 #, elixir-autogen, icu-format
 msgid "Parsed"
@@ -2577,7 +2581,7 @@ msgstr "僅科學記號格式"
 msgid "Sign display"
 msgstr "正負號顯示"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:357
+#: lib/localize_playground_web/live/inputs/money_live.ex:355
 #: lib/localize_playground_web/live/inputs/number_live.ex:349
 #: lib/localize_playground_web/live/inputs/unit_live.ex:270
 #, elixir-autogen, icu-format
@@ -2602,7 +2606,7 @@ msgstr "尾隨零顯示"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:408
 #: lib/localize_playground_web/live/inputs/date_live.ex:424
-#: lib/localize_playground_web/live/inputs/money_live.ex:368
+#: lib/localize_playground_web/live/inputs/money_live.ex:366
 #: lib/localize_playground_web/live/inputs/number_live.ex:356
 #: lib/localize_playground_web/live/inputs/unit_live.ex:282
 #, elixir-autogen, icu-format
@@ -2640,7 +2644,7 @@ msgstr "輸入類型"
 msgid "Locale and category"
 msgstr "地區設定和類別"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:315
+#: lib/localize_playground_web/live/inputs/money_live.ex:313
 #: lib/localize_playground_web/live/inputs/unit_live.ex:248
 #, elixir-autogen, icu-format
 msgid "The field renders in en."
@@ -2666,65 +2670,66 @@ msgstr "{$function} 為該地區設定和類別傳回的內容:度量衡制、�
 msgid "no unit is built until the amount parses to a number and a unit is chosen"
 msgstr "在數量剖析為數字並選擇單位之前,不會建立單位"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:290
+#: lib/localize_playground_web/live/inputs/tables_live.ex:412
 #, elixir-autogen, icu-format
 msgid "(empty)"
 msgstr "(空)"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:322
-#: lib/localize_playground_web/live/inputs/tables_live.ex:226
+#: lib/localize_playground_web/live/inputs/money_live.ex:320
+#: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
 msgid "Amount"
 msgstr "金額"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:249
+#: lib/localize_playground_web/live/inputs/tables_live.ex:373
 #, elixir-autogen, icu-format
 msgid "Canonical"
 msgstr "標準形式"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:221
+#: lib/localize_playground_web/live/inputs/tables_live.ex:335
 #, elixir-autogen, icu-format
 msgid "Cross-locale formatting"
 msgstr "跨地區設定格式化"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:210
+#: lib/localize_playground_web/live/inputs/tables_live.ex:320
 #, elixir-autogen, icu-format
 msgid "Cross-locale parsing"
 msgstr "跨地區設定剖析"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:364
-#: lib/localize_playground_web/live/inputs/tables_live.ex:251
+#: lib/localize_playground_web/live/inputs/money_live.ex:362
+#: lib/localize_playground_web/live/inputs/tables_live.ex:375
 #, elixir-autogen, icu-format
 msgid "Formatted"
 msgstr "格式化結果"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:250
+#: lib/localize_playground_web/live/inputs/tables_live.ex:374
 #, elixir-autogen, icu-format
 msgid "Formatted back"
 msgstr "重新格式化"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:253
+#: lib/localize_playground_web/live/inputs/tables_live.ex:377
 #, elixir-autogen, icu-format
 msgid "Group"
 msgstr "分組符號"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:226
+#: lib/localize_playground_web/live/inputs/tables_live.ex:343
 #, elixir-autogen, icu-format
 msgid "In canonical form: a period as the decimal separator and no grouping, such as 1234567.89."
 msgstr "採用標準形式:以句點作小數分隔符號,不分組,例如 1234567.89。"
 
 #: lib/localize_playground_web/components/inputs_components.ex:131
 #: lib/localize_playground_web/components/inputs_components.ex:140
+#: lib/localize_playground_web/components/inputs_components.ex:149
 #, elixir-autogen, icu-format
 msgid "Input"
 msgstr "輸入"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:238
+#: lib/localize_playground_web/live/inputs/tables_live.ex:356
 #, elixir-autogen, icu-format
 msgid "Locale number data"
 msgstr "地區設定的數字資料"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:254
+#: lib/localize_playground_web/live/inputs/tables_live.ex:378
 #, elixir-autogen, icu-format
 msgid "Minus"
 msgstr "負號"
@@ -2735,41 +2740,42 @@ msgid "Pages"
 msgstr "頁面"
 
 #: lib/localize_playground_web/components/inputs_components.ex:132
+#: lib/localize_playground_web/components/inputs_components.ex:150
 #, elixir-autogen, icu-format
 msgid "Parse"
 msgstr "剖析"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#: lib/localize_playground_web/live/inputs/tables_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Text to parse"
 msgstr "要剖析的文字"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:231
+#: lib/localize_playground_web/live/inputs/tables_live.ex:349
 #, elixir-autogen, icu-format
 msgid "The amount is not in canonical form, so nothing is formatted."
 msgstr "金額不是標準形式,因此不進行格式化。"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:223
+#: lib/localize_playground_web/live/inputs/tables_live.ex:337
 #, elixir-autogen, icu-format
 msgid "The same amount formatted in every locale with {$function}."
 msgstr "用 {$function} 在每個地區設定中格式化同一金額。"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:212
+#: lib/localize_playground_web/live/inputs/tables_live.ex:322
 #, elixir-autogen, icu-format
 msgid "The same text parsed under every locale with {$function}: the decimal and grouping separators mean different things in each."
 msgstr "用 {$function} 在每個地區設定中剖析同一段文字:小數分隔符號和分組符號在各地區設定中意義不同。"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:215
+#: lib/localize_playground_web/live/inputs/tables_live.ex:328
 #, elixir-autogen, icu-format
 msgid "Try 1,234.56, 1.234,56, 1 234,56 or (1234.56)."
 msgstr "試試 1,234.56、1.234,56、1 234,56 或 (1234.56)。"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:240
+#: lib/localize_playground_web/live/inputs/tables_live.ex:358
 #, elixir-autogen, icu-format
 msgid "What {$function} gives the input hook for each locale."
 msgstr "{$function} 為每個地區設定提供給輸入掛鉤的內容。"
 
-#: lib/localize_playground_web/live/inputs/tables_live.ex:234
+#: lib/localize_playground_web/live/inputs/tables_live.ex:352
 #, elixir-autogen, icu-format
 msgid "The amount has more digits than Decimal reads, so nothing is formatted."
 msgstr "金額的位數超過 Decimal 能讀取的位數,因此不進行格式化。"
@@ -2784,18 +2790,18 @@ msgstr "一個在伺服器上按曆法本身的月份繪製網格的 LiveCompone
 msgid "A text field in the locale's date format with a popup grid. The grid follows the Gregorian months and takes its labels from the browser's Intl.DateTimeFormat in the chosen calendar. The field submits the text and an ISO 8601 carrier."
 msgstr "採用地區設定日期格式的文字欄位，附彈出式網格。網格依公曆月份排列，並在所選曆法中從瀏覽器的 Intl.DateTimeFormat 取得標籤。此欄位會送出文字和一個 ISO 8601 附帶值。"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:274
+#: lib/localize_playground_web/live/inputs/money_live.ex:272
 #, elixir-autogen, icu-format
 msgid "An amount field formatted as you type in the locale's number format, with the currency's symbol beside it. With the picker on, the symbol opens a searchable list of currencies. The field submits the amount and the currency code."
 msgstr "在輸入時依地區設定數字格式進行格式化的金額欄位，旁邊顯示貨幣符號。啟用選擇器後，點擊符號會開啟可搜尋的貨幣清單。此欄位會送出金額和貨幣代碼。"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:359
+#: lib/localize_playground_web/live/inputs/money_live.ex:357
 #, elixir-autogen, icu-format
 msgid "Cast"
 msgstr "轉換"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:309
-#: lib/localize_playground_web/live/inputs/money_live.ex:319
+#: lib/localize_playground_web/live/inputs/money_live.ex:317
 #, elixir-autogen, icu-format
 msgid "Component"
 msgstr "元件"
@@ -2815,12 +2821,12 @@ msgstr "日期範圍輸入"
 msgid "Date range picker"
 msgstr "日期範圍選擇器"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:285
+#: lib/localize_playground_web/live/inputs/money_live.ex:283
 #, elixir-autogen, icu-format
 msgid "Default currency"
 msgstr "預設貨幣"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:311
+#: lib/localize_playground_web/live/inputs/money_live.ex:309
 #, elixir-autogen, icu-format
 msgid "Embed the currency picker in the field"
 msgstr "在欄位中嵌入貨幣選擇器"
@@ -2835,12 +2841,12 @@ msgstr "ISO 附帶值"
 msgid "Money"
 msgstr "貨幣金額"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:272
+#: lib/localize_playground_web/live/inputs/money_live.ex:270
 #, elixir-autogen, icu-format
 msgid "Money input"
 msgstr "金額輸入"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:366
+#: lib/localize_playground_web/live/inputs/money_live.ex:364
 #, elixir-autogen, icu-format
 msgid "Number only"
 msgstr "僅數字"
@@ -2850,7 +2856,7 @@ msgstr "僅數字"
 msgid "One popup for the whole range: the first click sets the start, the second the end, and a third starts again."
 msgstr "整個範圍只用一個彈出視窗：第一次點擊設定開始，第二次設定結束，第三次重新開始。"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:297
+#: lib/localize_playground_web/live/inputs/money_live.ex:295
 #, elixir-autogen, icu-format
 msgid "Preferred currencies"
 msgstr "偏好貨幣"
@@ -2865,7 +2871,7 @@ msgstr "範圍選擇器"
 msgid "Read the selection"
 msgstr "讀取所選內容"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:340
+#: lib/localize_playground_web/live/inputs/money_live.ex:338
 #, elixir-autogen, icu-format
 msgid "Resolved locale data"
 msgstr "解析後的地區設定資料"
@@ -2891,18 +2897,18 @@ msgstr "送出的文字"
 msgid "Two date fields, each with its own popup, submitted as the name suffixed _from and _to with an ISO 8601 carrier for each."
 msgstr "兩個日期欄位，各有自己的彈出視窗，以名稱加 _from 和 _to 後綴送出，每個都附一個 ISO 8601 附帶值。"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:336
+#: lib/localize_playground_web/live/inputs/money_live.ex:334
 #, elixir-autogen, icu-format
 msgid "Type an amount to see what the server reads."
 msgstr "輸入金額即可查看伺服器讀取的內容。"
 
-#: lib/localize_playground_web/live/inputs/money_live.ex:342
+#: lib/localize_playground_web/live/inputs/money_live.ex:340
 #, elixir-autogen, icu-format
 msgid "What Money.Input.Currency.currency_for_locale/2 returns for this locale and currency: the data the hook reads from the field's data attributes."
 msgstr "Money.Input.Currency.currency_for_locale/2 針對此地區設定和貨幣傳回的內容：鉤子從欄位的 data 屬性中讀取的資料。"
 
 #: lib/localize_playground_web/live/inputs/date_live.ex:319
-#: lib/localize_playground_web/live/inputs/money_live.ex:335
+#: lib/localize_playground_web/live/inputs/money_live.ex:333
 #, elixir-autogen, icu-format
 msgid "What the server reads"
 msgstr "伺服器讀取的內容"
@@ -2921,3 +2927,28 @@ msgstr "千分比輸入"
 #, elixir-autogen, icu-format
 msgid "The field holds the figure, 45 for 45‰, and the parser returns the fraction, 0.045. The sign takes the place the locale's percent pattern gives the percent sign. Pasting 45‰ puts 45 in the field."
 msgstr "欄位中儲存數值（45‰ 對應 45），剖析器傳回分數 0.045。符號位於地區設定的百分比模式放置百分號的位置。貼上 45‰ 會在欄位中填入 45。"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:382
+#, elixir-autogen, icu-format
+msgid "ISO digits"
+msgstr "ISO 位數"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:381
+#, elixir-autogen, icu-format
+msgid "Position"
+msgstr "位置"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:340
+#, elixir-autogen, icu-format
+msgid "The same amount of one currency formatted in every locale with {$function}: the symbol moves, and the digits follow the currency."
+msgstr "同一種貨幣的同一金額，在每個地區設定中以 {$function} 格式化：符號位置會變，小數位數依貨幣而定。"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:325
+#, elixir-autogen, icu-format
+msgid "The same text parsed under every locale with {$function}, as the money input's submission is: the separators mean different things in each, and a currency symbol or code in the text overrides the currency below."
+msgstr "同一段文字在每個地區設定中以 {$function} 剖析，與金額輸入欄位送出的值相同：分隔符號在各地區設定中意義不同，文字中的貨幣符號或代碼優先於下方的貨幣。"
+
+#: lib/localize_playground_web/live/inputs/tables_live.ex:361
+#, elixir-autogen, icu-format
+msgid "What {$function} gives the money input's hook for each locale and the currency below."
+msgstr "{$function} 為每個地區設定和下方的貨幣提供給金額輸入欄位掛鉤的資料。"

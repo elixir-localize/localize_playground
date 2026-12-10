@@ -6,6 +6,11 @@ defmodule LocalizePlaygroundWeb.RedirectController do
   assigns (`assigns: %{to: "/inputs/number"}`). The request's query
   string is carried over unchanged, so a shared link keeps its state.
 
+  A route whose old page showed different tables by its `mode`
+  parameter also assigns `:modes`, a map from a `mode` value to the
+  path for it (`modes: %{"money" => "/inputs/money/parse"}`); `:to` is
+  the target for any other value and for none.
+
   """
 
   use Phoenix.Controller, formats: [:html]
@@ -17,10 +22,12 @@ defmodule LocalizePlaygroundWeb.RedirectController do
   ### Arguments
 
   * `conn` is the `Plug.Conn` for the request. Its assigns carry
-    `:to`, the path to redirect to.
+    `:to`, the path to redirect to, and optionally `:modes`, a map
+    from a `mode` parameter value to the path for it.
 
-  * `params` are the request parameters, which are not used: the
-    query string is carried over as it was sent.
+  * `params` are the request parameters. Only `mode` is read, and only
+    when the route assigns `:modes`; the query string is carried over
+    as it was sent.
 
   ### Returns
 
@@ -28,8 +35,19 @@ defmodule LocalizePlaygroundWeb.RedirectController do
 
   """
   @spec show(Plug.Conn.t(), map()) :: Plug.Conn.t()
-  def show(%Plug.Conn{assigns: %{to: to}, query_string: query_string} = conn, _params) do
-    redirect(conn, to: with_query(to, query_string))
+  def show(%Plug.Conn{assigns: %{to: to}, query_string: query_string} = conn, params) do
+    path = target(to, Map.get(conn.assigns, :modes, %{}), Map.get(params, "mode"))
+    redirect(conn, to: with_query(path, query_string))
+  end
+
+  # A forged `mode` (a list, a map, an unknown value) falls through to
+  # the default target.
+  defp target(to, modes, mode) when is_binary(mode) do
+    Map.get(modes, mode, to)
+  end
+
+  defp target(to, _modes, _mode) do
+    to
   end
 
   defp with_query(path, "") do
