@@ -56,6 +56,23 @@ defmodule LocalizePlaygroundWeb.Inputs.DateLiveTest do
       assert html =~ "~D[5786-05-10 Calendrical.Hebrew]"
     end
 
+    test "reads a Hebrew common year's numeric months from Adar on" do
+      for {text, date} <- [
+            {"10.06.5786 AM", "~D[5786-06-10 Calendrical.Hebrew]"},
+            {"10.07.5786 AM", "~D[5786-07-10 Calendrical.Hebrew]"},
+            {"10.12.5786 AM", "~D[5786-12-10 Calendrical.Hebrew]"}
+          ] do
+        html =
+          render_date("/inputs/date", %{
+            "locale" => "de",
+            "calendar" => "Calendrical.Hebrew",
+            "date" => text
+          })
+
+        assert html =~ date
+      end
+    end
+
     test "reads the ISO carrier" do
       html = render_date("/inputs/date", %{"date" => "May 17, 2026", "date_iso" => "2026-05-17"})
 
