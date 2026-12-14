@@ -36,7 +36,7 @@ defmodule LocalizePlayground.MixProject do
       {:ex_money, "~> 6.4"},
       # `Localize.Inputs.ValidationError` is matched on the Inputs page.
       {:localize_inputs_core, "~> 0.3"},
-      {:localize_web, "~> 1.7"},
+      {:localize_web, "~> 1.8"},
       {:calendrical, "~> 2.6"},
       {:mf2_wasm_editor, "~> 0.2"},
       {:phoenix, "~> 1.8"},
